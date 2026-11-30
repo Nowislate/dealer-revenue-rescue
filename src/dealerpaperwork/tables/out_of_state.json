@@ -1,0 +1,2421 @@
+{
+ "AK": {
+  "register": "docs/out-of-state-register/AK.md",
+  "document": "None named",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "AK-1",
+    "text": "Delivery cases (a) to (d): the state tax is zero in all four. The local tax is the only question. I found no Alaska rule that treats the four cases differently. Open item AK-1: whether any Alaska city or borough charges its sales tax on a vehicle sold to a buyer who registers out of state, and whether a bill of lading or out-of-state delivery removes it. No official source read answers this."
+   },
+   {
+    "key": "AK-2",
+    "text": "Registration tax: AS 28.10.431 is a municipal biennial motor vehicle registration tax. It \"is levied upon motor vehicles subject to the registration fee.\" It follows Alaska registration, so it does not reach a car registered elsewhere. This is my reading of the text. Open item AK-2: confirm with the DMV."
+   },
+   {
+    "key": "AK-3",
+    "text": "Alaska names no nonresident-sale affidavit. Dealer duties on a sale are title paperwork: \"Alaska law requires the dealer to apply for transfer of the title to the purchaser within 30 days from the date of purchase\" (DMV Dealer Titles). Open item AK-3: what the dealer files when the buyer titles in another state. AS 28.10.201 speaks only of Alaska titles."
+   },
+   {
+    "key": "AK-4",
+    "text": "Fee: none stated in any page read. Open item AK-4: the permit fee, if any."
+   },
+   {
+    "key": "AK-5",
+    "text": "Open item AK-5: whether a dealer may issue this permit to a buyer who will register in another state. The statute says \"the purchaser of a vehicle sold by the dealer\" and names no residency limit."
+   },
+   {
+    "key": "AK-6",
+    "text": "No state tax, so no state trade-in rule. Open item AK-6: local rules, if a local tax applies at all (see AK-1)."
+   },
+   {
+    "key": "AK-7",
+    "text": "Business buyers, military buyers and leases: no Alaska rule read. Open item AK-7: local tax on leases, since the state has none to apply."
+   }
+  ]
+ },
+ "AL": {
+  "register": "docs/out-of-state-register/AL.md",
+  "document": "Form DOC-1; out-of-state delivery certificate",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (dealer delivers by common carrier)"
+   },
+   "drive_out": {
+    "tax": "fixed",
+    "rate": "0.02",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "max_tax_for": {
+     "SC": "500"
+    },
+    "says": "None, or 2% state tax for 7 listed states; out in 72 hours"
+   },
+   "agent": {
+    "tax": "fixed",
+    "rate": "0.02",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "max_tax_for": {
+     "SC": "500"
+    },
+    "says": "Same as drives out (purchaser's agent)"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None, with the out-of-state delivery certificate"
+   }
+  },
+  "open_items": [
+   {
+    "key": "AL-1",
+    "text": "Open item AL-1: the Alabama temporary tag a dealer issues to a nonresident (term and fee) was not found in the sources read."
+   },
+   {
+    "key": "AL-2",
+    "text": "The guide: \"If a dealer allows a trade in on a wholesale, exempt, or out-of-state sale, the amount cannot be deducted on the sales tax return.\" Where 2% is still due, the guide says \"Dealers should follow the Alabama sales tax rules when calculating the tax\", so the Alabama trade credit applies. Open item AL-2: confirm how the cap at the home state's tax interacts with a trade."
+   },
+   {
+    "key": "AL-3",
+    "text": "ALDOR publishes the non-reciprocal list (r. 810-6-3-.42.03(7); the guide's table above): \"Sellers that have relied on list information that is later determined to be incorrect shall not be held liable.\" Open item AL-3: read the current year's list on ALDOR's site; the guide's table is the December 2026 edition."
+   }
+  ]
+ },
+ "AR": {
+  "register": "docs/out-of-state-register/AR.md",
+  "document": "None named",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "AR-1",
+    "text": "The Arkansas dealer does not collect the tax on a street vehicle at all; the buyer pays it to DFA when titling in Arkansas. A buyer who titles in another state never makes that Arkansas application, so no Arkansas sales tax arises at the sale. This is a reading of GR-12, not a sentence in it: Open item AR-1 asks DFA to confirm it."
+   },
+   {
+    "key": "AR-2",
+    "text": "Open item AR-2: any DFA form a dealer keeps for a sale to a buyer who will title out of state."
+   },
+   {
+    "key": "AR-3",
+    "text": "Open item AR-3: the Arkansas dealer temporary tag for a nonresident buyer (term and fee)."
+   },
+   {
+    "key": "AR-4",
+    "text": "Off-road vehicles (competition motorcycles, ATVs, motorized bicycles) are taxed by the seller \"on the full purchase price without regard to trade-in\" (GR-12(A)(3)-(4)). Open item AR-4: whether a nonresident ATV sale is exempt when delivered out of state."
+   }
+  ]
+ },
+ "AZ": {
+  "register": "docs/out-of-state-register/AZ.md",
+  "document": "Dealer certificates; $15 90-day nonresident permit",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the dealer ships; a carrier the buyer hires is not named",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "home",
+    "cap": "0.056",
+    "says": "None, or cut to the home state's tax, with the 90-day permit",
+    "alert": true
+   },
+   "agent": {
+    "tax": "home",
+    "cap": "0.056",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (dealer delivers out of state)"
+   }
+  },
+  "open_items": [
+   {
+    "key": "AZ-1",
+    "text": "(a) Carrier with a bill of lading: exempt under (A)(14)(a) when the dealer ships the car out of state. Open item AZ-1: a carrier the buyer hires is not named; whether it counts as the dealer shipping is not stated."
+   },
+   {
+    "key": "AZ-2",
+    "text": "(c) Picked up for the buyer: Open item AZ-2: the statute speaks of the purchaser; an agent's pickup is not addressed."
+   },
+   {
+    "key": "AZ-3",
+    "text": "Open item AZ-3: whether (A)(28) and (V) cut the county and city taxes as well as the state tax. A.R.S. 42-6103 makes the state's rules govern county excise tax; the Model City Tax Code was not read on this point."
+   },
+   {
+    "key": "AZ-4",
+    "text": "Open item AZ-4: ADOR's form numbers for these certificates (commonly 5010 and 5011) are unread."
+   },
+   {
+    "key": "AZ-5",
+    "text": "Open item AZ-5: how a trade is figured when (V) cuts the base to the home state's tax. Arizona's own trade rule (A.R.S. 42-5001) applies to a taxed sale."
+   },
+   {
+    "key": "AZ-6",
+    "text": "Open item AZ-6: ADOR's list of states that do and do not allow a corresponding exemption, and their rates, was not found in the sources read. Alabama's dealer guide lists Arizona among the states that do not give Alabama buyers a full exemption (see AL.md)."
+   }
+  ]
+ },
+ "CA": {
+  "register": "docs/out-of-state-register/CA.md",
+  "document": "Bill of lading; CDTFA-448",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "selling",
+    "says": "Full California rate"
+   },
+   "agent": {
+    "tax": "selling",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "CA-1",
+    "text": "(b) Buyer drives out: the buyer takes possession in California, so the sale is taxed as an in-state sale (the full rate of the dealer's district, as on any California sale). Open item CA-1: confirm in Regulation 1620 that no nonresident drive-out exemption exists."
+   },
+   {
+    "key": "CA-2",
+    "text": "(c) Picked up for the buyer: Open item CA-2: possession by the buyer's agent in California is not addressed in the text read; treated as (b) until sourced."
+   },
+   {
+    "key": "CA-3",
+    "text": "Publication 34 names a \"30-day in-transit permit\" (Vehicle Code 6700.1) only for export outside the United States. Open item CA-3: the DMV permit for a domestic out-of-state delivery or drive-out (term and fee)."
+   }
+  ]
+ },
+ "CO": {
+  "register": "docs/out-of-state-register/CO.md",
+  "document": "DR 0024 (how it marks the exemption is an open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (nonresident, use outside Colorado)"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None (nonresident, use outside Colorado)"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None; an agent's pickup is not named",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (sale takes place outside Colorado)"
+   }
+  },
+  "open_items": [
+   {
+    "key": "CO-1",
+    "text": "(c) Picked up for the buyer: exempt for a nonresident buying for use outside Colorado. Open item CO-1: the text does not name an agent's pickup."
+   },
+   {
+    "key": "CO-2",
+    "text": "Open item CO-2: the publication does not say what proof the dealer keeps that the buyer is a nonresident buying for use outside Colorado."
+   },
+   {
+    "key": "CO-3",
+    "text": "The publication \"does not apply to any city sales and use taxes administered by any self-collecting home-rule cities\". Open item CO-3: whether a home-rule city where the store sits taxes a sale to a nonresident."
+   },
+   {
+    "key": "CO-4",
+    "text": "\"The retailer must prepare a Standard Sales Tax Receipt for Vehicle Sales (DR 0024) for each motor vehicle sold\". Open item CO-4: whether a DR 0024 is prepared for an exempt sale to a nonresident who titles elsewhere, and how the exemption is marked on it."
+   },
+   {
+    "key": "CO-5",
+    "text": "Open item CO-5: the Colorado dealer temporary permit for a nonresident buyer, its term and fee. The DMV taxes and fees page read for the Colorado table does not cover it."
+   }
+  ]
+ },
+ "CT": {
+  "register": "docs/out-of-state-register/CT.md",
+  "document": "CERT-125",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None with CERT-125"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None with CERT-125"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None with CERT-125"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None with CERT-125"
+   }
+  },
+  "open_items": [
+   {
+    "key": "CT-1",
+    "text": "Open item CT-1: whether a sale delivered out of state by the dealer or a carrier is exempt on its own, without CERT-125. The sources read do not say."
+   },
+   {
+    "key": "CT-2",
+    "text": "Open item CT-2: no chart of other states' rates or credits was found in the DRS sources read."
+   },
+   {
+    "key": "CT-3",
+    "text": "Military: a qualifying nonresident active-duty member, or spouse, pays 4.5% (CERT-106 rate table). The form is CERT-135 (named in DRS guidance; open item CT-3: read CERT-135 itself)."
+   }
+  ]
+ },
+ "DC": {
+  "register": "docs/out-of-state-register/DC.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "DC-1",
+    "text": "Open item DC-1: confirm that the District's sales tax does not reach a dealer sale of a motor vehicle to a nonresident."
+   },
+   {
+    "key": "DC-2",
+    "text": "Open item DC-2: any DMV or OTR form a dealer keeps for a nonresident sale."
+   },
+   {
+    "key": "DC-3",
+    "text": "Open item DC-3: the DC DMV temporary tag for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "DE": {
+  "register": "docs/out-of-state-register/DE.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "DE-1",
+    "text": "Open item DE-1: the statute names a \"sale ... in this State\", but the DMV collects the fee when it titles the vehicle. Confirm that no fee is due on a Delaware dealer sale titled in another state."
+   },
+   {
+    "key": "DE-2",
+    "text": "Delivery method: open item DE-2. The same chapter exempts a trailer \"where the vendor thereof delivers the trailer outside the State to a nonresident\" and sales tax was paid there, which suggests delivery can matter. No such rule was found for motor vehicles."
+   },
+   {
+    "key": "DE-3",
+    "text": "Open item DE-3: any DMV form a dealer keeps for a nonresident sale."
+   },
+   {
+    "key": "DE-4",
+    "text": "Open item DE-4: the Delaware temporary tag for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "FL": {
+  "register": "docs/out-of-state-register/FL.md",
+  "document": "DR-123",
+  "methods": {
+   "carrier": {
+    "tax": "home",
+    "cap": "0.06",
+    "says": "Home-state rate, at most 6%, with DR-123",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "home",
+    "cap": "0.06",
+    "says": "Home-state rate, at most 6%, with DR-123"
+   },
+   "agent": {
+    "tax": "home",
+    "cap": "0.06",
+    "says": "Home-state rate, at most 6%, with DR-123"
+   },
+   "dealer_delivery": {
+    "tax": "home",
+    "cap": "0.06",
+    "says": "Home-state rate, at most 6%, with DR-123",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "FL-1",
+    "text": "Delivery method: under the partial exemption, \"If the nonresident purchaser licenses the motor vehicle in their home state within 45 days of the date of purchase, the vehicle is not required to be removed from Florida.\" The TIP gives no separate rule for cases (a) to (d). Open item FL-1: whether delivery by a carrier with a bill of lading, or by the dealer, out of state takes the sale out of Florida tax entirely is not stated in this TIP. It needs Fla. Stat. 212.05 and Rule 12A-1.007."
+   },
+   {
+    "key": "FL-2",
+    "text": "Local surtax: the TIP speaks of state sales tax only. Open item FL-2: whether Florida county surtax applies to a nonresident sale under DR-123."
+   },
+   {
+    "key": "FL-3",
+    "text": "Open item FL-3: the FLHSMV temporary tag for a nonresident buyer (term and fee)."
+   },
+   {
+    "key": "FL-4",
+    "text": "Open item FL-4: a home state marked \"none\" because it charges an excise or a titling tax instead (MD, NC, ND, NM, SD, IA, DE, GA). Read literally, the partial exemption collects 0% for those states. Confirm with the DOR before the app presets 0%."
+   }
+  ]
+ },
+ "GA": {
+  "register": "docs/out-of-state-register/GA.md",
+  "document": "ST-8",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "GA-1",
+    "text": "(c) Picked up for the buyer: open item GA-1. ST-8 is signed by the purchaser; the sources read do not cover an agent."
+   },
+   {
+    "key": "GA-2",
+    "text": "\"At the time of sale, a Georgia licensed motor vehicle dealer is required to issue one temporary operating permit (TOP) free of charge to the customer.\" The dealer may not extend it or issue a second one. The manual has the title applied for within \"25 days from date of purchase\", five days before the TOP expires, which puts the term at 30 days (inferred). Open item GA-2: whether a TOP is issued to a buyer registering in another state."
+   }
+  ]
+ },
+ "HI": {
+  "register": "docs/out-of-state-register/HI.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the dealer ships to the home state"
+   },
+   "drive_out": {
+    "tax": "selling",
+    "says": "Taxed, up to 4.712% (the buyer cannot drive out)"
+   },
+   "agent": {
+    "tax": "selling",
+    "says": "Taxed",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "HI-1",
+    "text": "(c) Picked up for the buyer: taxable when the agent takes delivery in Hawaii. Open item HI-1: whether delivery to the buyer's own shipper at a Hawaii port counts as delivery in Hawaii."
+   },
+   {
+    "key": "HI-2",
+    "text": "Tax Facts 37-1 points to Tax Information Release No. 98-5, \"General Excise Tax Exemption for Tangible Personal Property, Including Souvenirs and Gift Items, Shipped out of the State,\" and Form G-61, \"Export Exemption Certificate for General Excise and Liquor Taxes.\" Open item HI-2: neither was opened; whether G-61 is the form a dealer keeps for a shipped vehicle."
+   },
+   {
+    "key": "HI-3",
+    "text": "Open item HI-3: registration and permits are run by each county. No county source for a nonresident's permit was read."
+   },
+   {
+    "key": "HI-4",
+    "text": "Open item HI-4: leases to nonresidents, and military buyers stationed in Hawaii."
+   }
+  ]
+ },
+ "IA": {
+  "register": "docs/out-of-state-register/IA.md",
+  "document": "Signed invoice only",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, with a transit plate"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "Not addressed (filled as no tax)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "IA-1",
+    "text": "(a) Carrier with a bill of lading. No source addresses it. Open item IA-1: whether the exemption holds when the buyer never applies for a transit plate because a carrier moves the car. Read literally, the exemption needs the application. The fee falls on an Iowa registration, so the practical risk is the buyer's, not the dealer's. Confirm with the DOR."
+   },
+   {
+    "key": "IA-2",
+    "text": "(c) Picked up by someone else. Open item IA-2: the statute says \"purchased... by a nonresident\"; no source addresses an agent's pickup."
+   },
+   {
+    "key": "IA-3",
+    "text": "(d) Dealer delivers out of state. Open item IA-3: no source addresses it, and the dealer-plate rules for the dealer's own driver were not read."
+   },
+   {
+    "key": "IA-4",
+    "text": "Open item IA-4: whether the dealer must keep any record of the buyer's home state or identity, beyond the invoice and the permit entries."
+   },
+   {
+    "key": "IA-5",
+    "text": "Open item IA-5: which of the two a dealer should use on a nonresident sale. The statute lists both. Only the transit plate is named in the 321.105A exemption, so IA-1 applies to the dealer permit too."
+   },
+   {
+    "key": "IA-6",
+    "text": "Business buyers: Open item IA-6: no source read addresses a nonresident corporation with Iowa officers."
+   },
+   {
+    "key": "IA-7",
+    "text": "Military buyers: none found. Open item IA-7: confirm."
+   },
+   {
+    "key": "IA-8",
+    "text": "Leases: 321.105A(2)(c)(2) exempts certain vehicles bought for lease and leased for use outside Iowa, but \"except such vehicles... designed primarily for carrying persons.\" A passenger car lease out of state is not covered by it. Open item IA-8: how Iowa treats a lease of a passenger car to a nonresident."
+   }
+  ]
+ },
+ "ID": {
+  "register": "docs/out-of-state-register/ID.md",
+  "document": "ST-104NR",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None with ST-104NR"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None with ST-104NR"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None with ST-104NR"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None with ST-104NR"
+   }
+  },
+  "open_items": [
+   {
+    "key": "ID-1",
+    "text": "The exemption turns on the buyer, the form and the use, not on how the car leaves. Cases (a) to (d) are all exempt when the conditions hold and the buyer signs Form ST-104NR. Open item ID-1: whether a sale delivered out of state by a carrier or the dealer is exempt as an out-of-state delivery even without Form ST-104NR."
+   },
+   {
+    "key": "ID-2",
+    "text": "ITD: \"30-Day Temporary Registrations are now issued electronically through the Dealer Portal\", for dealers who provide \"30-day temporary registrations to out-of-state customers\". Paper books were expected to run out by March 2026. Open item ID-2: the fee for the 30-day temporary registration."
+   }
+  ]
+ },
+ "IL": {
+  "register": "docs/out-of-state-register/IL.md",
+  "document": "ST-588; ST-556",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (delivered out of state, ST-556 box F)"
+   },
+   "drive_out": {
+    "tax": "fixed",
+    "rates": {
+     "AZ": "0.056",
+     "CA": "0.0625",
+     "FL": "0.06",
+     "HI": "0.04",
+     "IN": "0.0625",
+     "MA": "0.0625",
+     "MI": "0.06",
+     "SC": "0.05"
+    },
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "HI",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "max_tax_for": {
+     "SC": "500"
+    },
+    "says": "None, or the ST-58 rate for 8 non-reciprocal states"
+   },
+   "agent": {
+    "tax": "fixed",
+    "rates": {
+     "AZ": "0.056",
+     "CA": "0.0625",
+     "FL": "0.06",
+     "HI": "0.04",
+     "IN": "0.0625",
+     "MA": "0.0625",
+     "MI": "0.06",
+     "SC": "0.05"
+    },
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "HI",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "max_tax_for": {
+     "SC": "500"
+    },
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (delivered out of state, ST-556 box F)"
+   }
+  },
+  "open_items": [
+   {
+    "key": "IL-1",
+    "text": "(c) Picked up for the buyer: Open item IL-1: an agent's pickup is not addressed; box A speaks of the purchaser taking possession."
+   },
+   {
+    "key": "IL-2",
+    "text": "Open item IL-2: whether the RTA or Metro-East district tax of the dealer's location applies on top of the ST-58 rate for a non-reciprocal buyer. ST-58 names one rate."
+   },
+   {
+    "key": "IL-3",
+    "text": "For box F, proof of the out-of-state delivery. Open item IL-3: the record IDOR expects (bill of lading or delivery receipt) is not named in the text read."
+   },
+   {
+    "key": "IL-4",
+    "text": "The drive-away permit is the Secretary of State's. Open item IL-4: its term and fee (ilsos.gov unread)."
+   },
+   {
+    "key": "IL-5",
+    "text": "Open item IL-5: ST-58 and the ST-556 instructions do not say whether the Illinois trade-in credit reduces Line 3 before the ST-58 rate is applied. ST-556's Line 3 is the price less the trade, which suggests it does; confirm."
+   }
+  ]
+ },
+ "IN": {
+  "register": "docs/out-of-state-register/IN.md",
+  "document": "ST-108NR",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the dealer hires the carrier; a buyer-hired carrier pays the home-state rate",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "home",
+    "cap": "0.07",
+    "says": "Home-state rate, at most 7%, with ST-108NR"
+   },
+   "agent": {
+    "tax": "home",
+    "cap": "0.07",
+    "says": "Home-state rate (not proven)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "IN-1",
+    "text": "(c) Picked up by someone else. Taxed, by the same logic: the buyer's agent takes possession in Indiana. No Indiana source names this case word for word. Open item IN-1: confirm with the DOR for a buyer's employee, family member or driver service."
+   },
+   {
+    "key": "IN-2",
+    "text": "(d) Dealer delivers out of state. No Indiana tax. The bulletin warns that \"delivery into another state for the purpose of tax avoidance is still subject to Indiana sales tax (e.g., delivery is made directly across the border).\" Open item IN-2: the bulletin gives no test for \"tax avoidance\" or distance."
+   },
+   {
+    "key": "IN-3",
+    "text": "The 30-day test. The home-state rate applies only if the buyer titles the car in the other state \"within 30 days.\" Open item IN-3: what a dealer must do when the buyer does not. The bulletins state no dealer duty to follow up."
+   },
+   {
+    "key": "IN-4",
+    "text": "Open item IN-4: whether a dealer may issue the interim plate to a buyer who will register in another state, and whether the other state accepts it. The statute says \"a person,\" with no residency limit."
+   },
+   {
+    "key": "IN-5",
+    "text": "Open item IN-5: the table is two years old. Each rate needs a check against the destination state's own revenue site before the app presets it."
+   },
+   {
+    "key": "IN-6",
+    "text": "Leases: the dealer's lease bulletin #28L is in the cache but was not read for this question. Open item IN-6: a lease to a nonresident."
+   },
+   {
+    "key": "IN-7",
+    "text": "Military buyers: none found. Open item IN-7: confirm."
+   }
+  ]
+ },
+ "KS": {
+  "register": "docs/out-of-state-register/KS.md",
+  "document": "ST-8B",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None, out of Kansas in 10 days, with ST-8B"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, out of Kansas in 10 days, with ST-8B"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None, out of Kansas in 10 days, with ST-8B"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None, out of Kansas in 10 days, with ST-8B"
+   }
+  },
+  "open_items": [
+   {
+    "key": "KS-1",
+    "text": "Open item KS-1: KS-1526 refers to Revised Notice 04-13; read it for any state that Kansas treats differently (the guide notes \"some states that require sales tax be paid ... even when the motor vehicle will be removed from their state\", in the text on Kansas residents buying elsewhere)."
+   },
+   {
+    "key": "KS-2",
+    "text": "The ST-8B itself is \"commonly referred to as a 10-day drive out permit\". Open item KS-2: confirm with the Division of Vehicles whether the ST-8B alone authorizes driving, or a separate temporary tag is needed, and any fee."
+   }
+  ]
+ },
+ "KY": {
+  "register": "docs/out-of-state-register/KY.md",
+  "document": "51A270 when taxed",
+  "methods": {
+   "carrier": {
+    "tax": "fixed",
+    "rate": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC",
+     "WA"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "6% for 8 listed states; none for others"
+   },
+   "drive_out": {
+    "tax": "fixed",
+    "rate": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC",
+     "WA"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "6% for 8 listed states; none for others"
+   },
+   "agent": {
+    "tax": "fixed",
+    "rate": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC",
+     "WA"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "6% for 8 listed states; none for others"
+   },
+   "dealer_delivery": {
+    "tax": "fixed",
+    "rate": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC",
+     "WA"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "6% for 8 listed states; none for others"
+   }
+  },
+  "open_items": [
+   {
+    "key": "KY-1",
+    "text": "Delivery method: the statute turns on the home state, not delivery. Open item KY-1: whether cases (a) to (d) change anything for a buyer from the eight states."
+   },
+   {
+    "key": "KY-2",
+    "text": "Open item KY-2: the list is from the 11-22 form. Home-state rules have changed since (for example Massachusetts exempts dealer delivery out of state). Confirm the list with the DOR."
+   },
+   {
+    "key": "KY-3",
+    "text": "Open item KY-3: confirm that no usage tax is due when the vehicle is never registered in Kentucky (KRS 138.460 text)."
+   },
+   {
+    "key": "KY-4",
+    "text": "When tax is due, the dealer gives the customer Form 51A270, Certificate of Sales Tax Paid on the Purchase of a Motor Vehicle, and files Form 51A135, Kentucky Sales Tax Motor Vehicle Sales Supplementary Schedule (103 KAR 28:150). Open item KY-4: any form for an exempt nonresident sale."
+   },
+   {
+    "key": "KY-5",
+    "text": "Open item KY-5: the Kentucky temporary tag for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "LA": {
+  "register": "docs/out-of-state-register/LA.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "LA-1",
+    "text": "Open item LA-1: confirm with LDR or OMV that a Louisiana dealer collects nothing from a nonresident who titles elsewhere, including when the buyer drives the car out. The statute text read has no nonresident sentence."
+   },
+   {
+    "key": "LA-2",
+    "text": "Open item LA-2: any LDR or OMV form a dealer keeps for a nonresident sale."
+   },
+   {
+    "key": "LA-3",
+    "text": "Open item LA-3: the Louisiana dealer temporary marker for a nonresident buyer. The Louisiana table's research found a \"Dealer temporary marker $4.00\" (OMV Policy 69.00); its use for a buyer leaving the state is unread."
+   }
+  ]
+ },
+ "MA": {
+  "register": "docs/out-of-state-register/MA.md",
+  "document": "Delivery proof; ST-7R if taxed",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the dealer is obliged to deliver"
+   },
+   "drive_out": {
+    "tax": "selling",
+    "says": "6.25%"
+   },
+   "agent": {
+    "tax": "selling",
+    "says": "6.25%"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "MA-1",
+    "text": "When Massachusetts tax applies, the Massachusetts dealer rule applies: the price is reduced by the trade-in if the buyer paid tax on the trade or it was exempt (830 CMR 64H.25.1(5)(c)1). Open item MA-1: how that test reads for a trade titled in another state."
+   },
+   {
+    "key": "MA-2",
+    "text": "None published in the sources read. Open item MA-2."
+   }
+  ]
+ },
+ "MD": {
+  "register": "docs/out-of-state-register/MD.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "MD-1",
+    "text": "Open item MD-1: the manual does not say outright that no Maryland excise is due when the vehicle is titled elsewhere. Confirm in Transportation Article 13-809 and 13-810."
+   },
+   {
+    "key": "MD-2",
+    "text": "Open item MD-2: whether delivery cases (a) to (d) change anything."
+   },
+   {
+    "key": "MD-3",
+    "text": "Open item MD-3: whether a nonresident sale needs a buyer affidavit or a delivery document."
+   },
+   {
+    "key": "MD-4",
+    "text": "The MVA fee page lists a non-resident permit at $27 and a temporary registration at $50. Open item MD-4: which one a dealer issues to a nonresident buyer, and for how long."
+   }
+  ]
+ },
+ "ME": {
+  "register": "docs/out-of-state-register/ME.md",
+  "document": "ST-A-106 or ST-A-107",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None with ST-A-106"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None with ST-A-107"
+   }
+  },
+  "open_items": [
+   {
+    "key": "ME-1",
+    "text": "(c) Picked up for the buyer: open item ME-1. 1760(23-C) speaks of the vehicle being \"driven or transported\" out; it does not name who drives."
+   },
+   {
+    "key": "ME-2",
+    "text": "Open item ME-2: the Maine temporary or in-transit plate for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "MI": {
+  "register": "docs/out-of-state-register/MI.md",
+  "document": "RD-108; $10 60-day in-transit permit",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None by a common carrier; a carrier the buyer hires is not proven",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "home",
+    "cap": "0.06",
+    "none_for": [
+     "AK",
+     "DE",
+     "MT",
+     "NH",
+     "NM",
+     "OR",
+     "AR",
+     "DC",
+     "GA",
+     "MD",
+     "MS",
+     "NE",
+     "NC",
+     "OK",
+     "SC",
+     "SD",
+     "WV"
+    ],
+    "says": "Lesser of home tax or 6% for reciprocal states; none for others"
+   },
+   "agent": {
+    "tax": "home",
+    "cap": "0.06",
+    "none_for": [
+     "AK",
+     "DE",
+     "MT",
+     "NH",
+     "NM",
+     "OR",
+     "AR",
+     "DC",
+     "GA",
+     "MD",
+     "MS",
+     "NE",
+     "NC",
+     "OK",
+     "SC",
+     "SD",
+     "WV"
+    ],
+    "says": "Same as drives out"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "MI-1",
+    "text": "...urchaser's representative who will arrange shipment to a foreign destination\" owes tax, because \"the transfer of ownership of the vehicle has taken place within the boundaries of Michigan.\" Open item MI-1: the manual words that rule for export to another country. Form 485 says either the purchaser or the seller may arrange the carrier. Confirm that a buyer-hired carrier loading at the dealer is exempt for a destination inside the US. If not, the buyer's carrier is a \"designee\" taking delivery in Michigan...."
+   },
+   {
+    "key": "MI-2",
+    "text": "Local tax: none stated. Michigan has no local sales tax on a car in the sources read. Open item MI-2: confirm, since the sources are silent."
+   },
+   {
+    "key": "MI-3",
+    "text": "Export or out-of-state delivery: RD-108 remarks \"TAX-EXEMPT – FOR EXPORT\" with the port of exit (8-4.2b). Open item MI-3: the manual gives that wording for export to another country. It gives no remark wording for a delivery to another US state. Form 485 says only to document the sale on the RD-108."
+   },
+   {
+    "key": "MI-4",
+    "text": "Form 3372 (Sales and Use Tax Certificate of Exemption) is an exemption certificate that dealers keep in the deal jacket (8-2.10c). The sources do not use it for a nonresident sale. Open item MI-4: whether any nonresident case needs a 3372."
+   },
+   {
+    "key": "MI-5",
+    "text": "BFS-4 temporary registration: the dealer may issue it for 30 days \"when an out-of-state customer purchases a vehicle and Michigan Secretary of State offices are closed,\" then send the RD-108 and title copy to the branch at once and mail the permit to the buyer. Not needed when the permit is processed through CVR. Open item MI-5: the BFS-4 fee, if any."
+   },
+   {
+    "key": "MI-6",
+    "text": "Out-of-state leasing company (8-2.5c): no tax \"if the leasing company has a tax registration from its home state and the vehicle will not be leased in Michigan. The company must purchase a 60-day in-transit permit to be tax-exempt.\" Otherwise tax is due on the full price. Retail leases to a nonresident individual: Open item MI-6: not read."
+   },
+   {
+    "key": "MI-7",
+    "text": "Business buyers: Open item MI-7: the sources read do not address a nonresident corporation with Michigan officers. Form 485 has no such rule."
+   }
+  ]
+ },
+ "MN": {
+  "register": "docs/out-of-state-register/MN.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (a local $20 fee is not proven)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, plus a local $20 in some areas",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None, plus a local $20 in some areas",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (a local $20 fee is not proven)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "MN-1",
+    "text": "(a) Carrier with a bill of lading | None | Open item MN-1: \"receives\" in a Minnesota excise area, or not |"
+   },
+   {
+    "key": "MN-2",
+    "text": "Open item MN-2: the record a dealer keeps to show the vehicle will not be registered in Minnesota. No Department of Revenue form was found."
+   },
+   {
+    "key": "MN-3",
+    "text": "Minn. Stat. 168.092 (amended 2024) is a \"60-DAY TEMPORARY VEHICLE PERMIT\" for a \"Resident buyer\". Open item MN-3: the permit a Minnesota dealer gives an out-of-state buyer (term and fee). Older guides speak of a 21-day resident permit and a 31-day nonresident permit; neither matches the current statute."
+   },
+   {
+    "key": "MN-4",
+    "text": "Leases: 297B.13 sends leasing to the general sales tax. Open item MN-4: the lease rule for a nonresident lessee."
+   }
+  ]
+ },
+ "MO": {
+  "register": "docs/out-of-state-register/MO.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "MO-1",
+    "text": "Open item MO-1: for a dealer authorized under 144.070.10, whether a sale to a nonresident who titles elsewhere is exempt, and on what document. The statute text read does not say."
+   },
+   {
+    "key": "MO-2",
+    "text": "Open item MO-2: whether the modernized system under 144.070.11 is live, which would make every dealer a collector."
+   },
+   {
+    "key": "MO-3",
+    "text": "Open item MO-3: any DOR form for a sale to a nonresident (the text read names none)."
+   },
+   {
+    "key": "MO-4",
+    "text": "Open item MO-4: the Missouri temporary permit for a nonresident buyer. The Missouri table's research lists a temporary permit at $5 plus a $9 processing fee at a license office; whether a dealer issues one to a nonresident, and for how long, is unread."
+   }
+  ]
+ },
+ "MS": {
+  "register": "docs/out-of-state-register/MS.md",
+  "document": "Delivery proof (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the contract makes the dealer ship"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None if out of Mississippi in 48 hours",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Same as drives out",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "MS-1",
+    "text": "Open item MS-1: whether a buyer pickup in Mississippi (cases b and c) is exempt only under the 48-hour rule, or whether the FAQ's \"picked up ... in Mississippi\" sentence makes it taxable regardless. The rules do not reconcile them."
+   },
+   {
+    "key": "MS-2",
+    "text": "Open item MS-2: what proof of delivery the DOR accepts for a car. Rule 101 requires proof but names no document. A bill of lading, a delivery receipt, and the other state's registration are candidates. None is named."
+   },
+   {
+    "key": "MS-3",
+    "text": "Open item MS-3: the rule says seven working days and the form says seven days. Treat the shorter reading (seven calendar days) as the limit until the DOR confirms."
+   },
+   {
+    "key": "MS-4",
+    "text": "If the sale is exempt, no Mississippi tax is computed, so the trade-in does not matter. If it is taxable, Mississippi allows a full trade-in deduction (rule 35.IV.11.02-103, \"taxed on the difference in the sales price and the amount allowed for a trade-in\"). Open item MS-4: whether the home state's rule or Mississippi's controls the trade-in on a nonresident sale. No Mississippi source says."
+   },
+   {
+    "key": "MS-5",
+    "text": "The rules name no special treatment for a nonresident business buyer, a military buyer, or a lease. Open item MS-5: confirm each with the DOR before the app treats them as exempt. Mobile homes and airplanes do not qualify for the 48-hour rule (FAQ)."
+   }
+  ]
+ },
+ "MT": {
+  "register": "docs/out-of-state-register/MT.md",
+  "document": "None named",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "MT-1",
+    "text": "Delivery method changes nothing in Montana. It matters only to the home state. Open item MT-1: no Montana source states the four cases. The answer rests on no tax existing, not on a delivery rule."
+   },
+   {
+    "key": "MT-2",
+    "text": "The Dealer Guidelines: \"If your purchaser lives out of state, check their state rules for submitting title work.\" Montana names no affidavit for a nonresident sale. Title work for a Montana buyer goes to the buyer's county treasurer, never to the buyer. Open item MT-2: whether Montana requires any nonresident-sale record. None found."
+   },
+   {
+    "key": "MT-3",
+    "text": "Open item MT-3: the statute does not say outright that a dealer permit to a nonresident costs $24.50 instead of $19.50. Subsection (5)(b)(ii) points to $24.50. Confirm with MVD Dealer Services."
+   },
+   {
+    "key": "MT-4",
+    "text": "Open item MT-4: whether the dealer must be an authorized agent. MCA 61-4-111(2) says a permit may be issued \"if the dealer is an authorized agent.\""
+   },
+   {
+    "key": "MT-5",
+    "text": "Open item MT-5: leases. No Montana source read on a lease to a nonresident."
+   }
+  ]
+ },
+ "NC": {
+  "register": "docs/out-of-state-register/NC.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "NC-1",
+    "text": "Open item NC-1: confirm that North Carolina sales tax does not reach the sale instead. Motor vehicles are exempt from sales tax because they pay the highway use tax (G.S. 105-164.13; not read)."
+   },
+   {
+    "key": "NC-2",
+    "text": "Open item NC-2: a lien recorded through a North Carolina title would issue a title. Whether that triggers the tax for a nonresident."
+   },
+   {
+    "key": "NC-3",
+    "text": "Open item NC-3: any NCDMV or DOR form for a sale titled out of state."
+   },
+   {
+    "key": "NC-4",
+    "text": "Open item NC-4: the NCDMV dealer temporary tag for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "ND": {
+  "register": "docs/out-of-state-register/ND.md",
+  "document": "None named",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "ND-1",
+    "text": "Open item ND-1: no North Dakota source says what a dealer must keep to show a car left for registration elsewhere. The statute and manuals name no affidavit."
+   },
+   {
+    "key": "ND-2",
+    "text": "Open item ND-2: the manuals say permits are bought online. They do not say whether a dealer may buy one for the buyer. The dealer manual's link to its own text was not saved."
+   },
+   {
+    "key": "ND-3",
+    "text": "Open item ND-3: the guideline says \"If a motor vehicle is not required to be registered in North Dakota for use on public roads, like youth all-terrain vehicles (ATVs) or dirt bikes, state and local sales and use tax will be due.\" It does not say whether that reaches a car sold to a nonresident who registers it elsewhere. Confirm with the Tax Commissioner before the app presets 0%."
+   },
+   {
+    "key": "ND-4",
+    "text": "The excise-tax rule is the only one in the chapter. 57-40.3-01(5): \"the credit or trade-in value allowed by the person selling the motor vehicle shall be deducted from the total selling price.\" It matters only if North Dakota tax applies. Open item ND-4: whose trade-in rule governs a nonresident sale. No North Dakota source says."
+   },
+   {
+    "key": "ND-5",
+    "text": "Open item ND-5: the sources name no rule for a nonresident corporation buyer. Confirm with the Tax Commissioner."
+   }
+  ]
+ },
+ "NE": {
+  "register": "docs/out-of-state-register/NE.md",
+  "document": "Form 6, category 12",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, with a 30-day plate"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None, with a 30-day plate"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "NE-1",
+    "text": "(a) Carrier with a bill of lading: the buyer never registers in Nebraska, so no county treasurer collects the tax. Open item NE-1: whether a dealer must still issue Form 6 with an exemption category for a car shipped out; no category names out-of-state delivery."
+   },
+   {
+    "key": "NE-2",
+    "text": "The 30-day plate named in category 12. Open item NE-2: its fee and who issues it (DMV pages not read)."
+   }
+  ]
+ },
+ "NH": {
+  "register": "docs/out-of-state-register/NH.md",
+  "document": "DSMV 938 if no temporary plate",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "NH-1",
+    "text": "Open item NH-1: no sales tax is shown by an official page read in full. The statute's findings section was read in part. Read the Revenue FAQ before relying on it."
+   },
+   {
+    "key": "NH-2",
+    "text": "Open item NH-2: no New Hampshire source states the four cases. The answer rests on no tax existing."
+   },
+   {
+    "key": "NH-3",
+    "text": "Open item NH-3: this is the rule text as the compilation shows it. Confirm the current adopted version and form revision. Proposed dealer rules dated January 2026 exist and were not read."
+   },
+   {
+    "key": "NH-4",
+    "text": "Open item NH-4: the fee. A search listing of the DMV page showed $20.00, but the page returned 403. Confirm which is current."
+   },
+   {
+    "key": "NH-5",
+    "text": "Open item NH-5: whether a dealer may use the in-transit registration for a dealer sale. The DMV page ties it to private sales. It was not read."
+   },
+   {
+    "key": "NH-6",
+    "text": "Open item NH-6: which states \"recognize\" a New Hampshire temporary plate. No list found."
+   },
+   {
+    "key": "NH-7",
+    "text": "Open item NH-7: leases. No source read on a lease to a nonresident."
+   }
+  ]
+ },
+ "NJ": {
+  "register": "docs/out-of-state-register/NJ.md",
+  "document": "ST-10",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None with ST-10"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None with ST-10"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None with ST-10"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None with ST-10"
+   }
+  },
+  "open_items": [
+   {
+    "key": "NJ-1",
+    "text": "Open item NJ-1: whether an out-of-state delivery by the dealer is exempt for a buyer who fails the residence test. The sources read do not say."
+   }
+  ]
+ },
+ "NM": {
+  "register": "docs/out-of-state-register/NM.md",
+  "document": "Title-only transaction",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "NM-1",
+    "text": "Delivery cases (a) to (d): MVET follows New Mexico registration, not the way the car leaves. No MVD or TRD page read treats the four cases differently for MVET. Open item NM-1: this is my reading of 7-14-3. Confirm with TRD that no MVET applies to a nonresident sale in each of cases (a) to (d)."
+   },
+   {
+    "key": "NM-2",
+    "text": "...der Section 66-3-16 ... and vehicles exempt from the motor vehicle excise tax pursuant to Subsection F of Section 7-14-6.\" A car sold to a buyer who registers elsewhere has no MVET imposed. Open item NM-2: whether this exemption covers that sale, or whether GRT applies (and which delivery cases or deductions remove it). 3.2.109.8 NMAC says a vehicle outside the MVET gets GRT: \"not subject to any taxes imposed upon the issuance of a certificate of title ... and are therefore subject to gross receipts tax\" (it speaks of vehicles excepted from registration). The compilation read is undated...."
+   },
+   {
+    "key": "NM-3",
+    "text": "No New Mexico affidavit for a nonresident sale was found. The MVD title route is the title-only transaction above. The dealer's purchase agreement must show date, buyer, vehicle, trade-in, gross and net price (MVD Ch. 3). Open item NM-3: any New Mexico form the dealer keeps to prove the sale was to a nonresident."
+   },
+   {
+    "key": "NM-4",
+    "text": "Open item NM-4: who issues the out-of-state permit (MVD, an agent or the dealer), the exact term, and the fee. The manual page does not say and its own heading is unsure."
+   },
+   {
+    "key": "NM-5",
+    "text": "New Mexico's rule applies only when New Mexico taxes the sale: \"The value of any vehicle traded in on the purchase of another vehicle may be deducted (3.11.4.13 NMAC)\" (MVD Ch. 6). For a nonresident sale the home state's rule governs its own tax. GRT treatment of a trade-in: open item NM-5."
+   },
+   {
+    "key": "NM-6",
+    "text": "Military and leases: MVD exempts some NM-resident veterans (7-14-6). I read no rule for out-of-state military buyers or for leases. Open item NM-6."
+   }
+  ]
+ },
+ "NV": {
+  "register": "docs/out-of-state-register/NV.md",
+  "document": "Notarized affidavit; $8.50 drive-away permit",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, out of Nevada in 15 days"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "NV-1",
+    "text": "(a) Carrier, (c) picked up for the buyer, (d) dealer delivers: Open item NV-1. The guide describes only the drive-away case. Whether a carrier or dealer delivery needs the same affidavit, and what proof replaces the drive-away permit, is not stated. The regulation the Department's dealer packet cites, NAC 372.708, was not opened."
+   },
+   {
+    "key": "NV-2",
+    "text": "The notarized \"drive away affidavit\" (Affidavit of Purchaser): \"It must be completed in full and customer's signature must be notarized at time of sale.\" The dealer keeps \"Affidavits and Drive-away permits\" for four years. Open item NV-2: the affidavit's form number."
+   },
+   {
+    "key": "NV-3",
+    "text": "Sales to border-state employees appear on the guide's exempt list. Open item NV-3: that exemption's conditions, and leases to nonresidents."
+   }
+  ]
+ },
+ "NY": {
+  "register": "docs/out-of-state-register/NY.md",
+  "document": "DTF-820",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None with DTF-820"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None with DTF-820"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None with DTF-820"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None with DTF-820"
+   }
+  },
+  "open_items": [
+   {
+    "key": "NY-1",
+    "text": "Delivery method: the exemption turns on residence and registration, not on how the car leaves. Cases (a) to (d) are all exempt with a DTF-820 and no New York temporary registration. Open item NY-1: whether a sale delivered out of state by a carrier or the dealer, without a DTF-820, is exempt as an out-of-state delivery."
+   },
+   {
+    "key": "NY-2",
+    "text": "The DMV in-transit permit (Form MV-82ITP). Its lienholder section applies unless the \"vehicle will be transported out-of-state (in that case, DEALER ...)\". Open item NY-2: the permit's term and fee. The DMV page with the fee table sits behind a bot check and was not read."
+   },
+   {
+    "key": "NY-3",
+    "text": "Open item NY-3: TSB-M-95(2)S is from 1995. It is the newest memo found on this rule. Confirm it with the Tax Department's current motor vehicle bulletin."
+   },
+   {
+    "key": "NY-4",
+    "text": "NY-1 to NY-3 above. Also NY-4: the statute itself, Tax Law § 1117, was not read (the Senate site refused the fetch); the rule above comes from the Tax Department memo and form. Each one is a certifier alert until it is sourced."
+   }
+  ]
+ },
+ "OH": {
+  "register": "docs/out-of-state-register/OH.md",
+  "document": "STEC-NR",
+  "methods": {
+   "carrier": {
+    "tax": "home",
+    "cap": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "None, or lesser of 6% or home tax for 7 states",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "home",
+    "cap": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "None, or lesser of 6% or home tax for 7 states"
+   },
+   "agent": {
+    "tax": "home",
+    "cap": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "Same as drives out"
+   },
+   "dealer_delivery": {
+    "tax": "home",
+    "cap": "0.06",
+    "only_for": [
+     "AZ",
+     "CA",
+     "FL",
+     "IN",
+     "MA",
+     "MI",
+     "SC"
+    ],
+    "otherwise": {
+     "tax": "none"
+    },
+    "says": "None, or lesser of 6% or home tax for 7 states",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "OH-1",
+    "text": "Delivery method: the release ties the rule to a nonresident \"who removes the vehicle from Ohio\". It gives no separate rule for cases (a) to (d) on a nonresident sale. For an Ohio resident, dealer delivery out of state is a sale in interstate commerce on Form STEC IC, with no Ohio tax. Open item OH-1: whether a nonresident sale shipped by a carrier or the dealer to one of the seven states is also interstate commerce, with no Ohio tax, instead of the lesser-of rule."
+   },
+   {
+    "key": "OH-2",
+    "text": "R.C. 4503.182(A): a temporary registration \"is valid for a period of forty-five days from date of issuance and is not transferable or renewable\". The fee is \"two dollars plus a service fee equal to the amount established under section 4503.038\", plus \"a fee of thirteen dollars\" under division (D). It is not issued to a buyer who can legally transfer a plate. Open item OH-2: the current R.C. 4503.038 service fee, so the total can be built in. Open item OH-3: whether an Ohio temporary tag on a nonresident sale changes the tax, as it does in New York. The release does not say."
+   },
+   {
+    "key": "OH-3",
+    "text": "R.C. 4503.182(A): a temporary registration \"is valid for a period of forty-five days from date of issuance and is not transferable or renewable\". The fee is \"two dollars plus a service fee equal to the amount established under section 4503.038\", plus \"a fee of thirteen dollars\" under division (D). It is not issued to a buyer who can legally transfer a plate. Open item OH-2: the current R.C. 4503.038 service fee, so the total can be built in. Open item OH-3: whether an Ohio temporary tag on a nonresident sale changes the tax, as it does in New York. The release does not say."
+   },
+   {
+    "key": "OH-4",
+    "text": "The release's chart, as printed (March 2023): Arizona 5.60%, California 7.5%, Florida 6.00%, Indiana 7.00%, Massachusetts 6.25%, Michigan 6.00%, South Carolina 5.00% with a $500 cap. \"Rebates or other cash back offers paid by someone other than a dealer do not reduce the tax base, except in South Carolina.\" Open item OH-4: the chart says rates \"may be subject to change\". California's rate is 7.25% in Florida's February 2026 chart (TIP 26A01-01), not 7.5%. Confirm each rate before the app builds the lesser-of figure. Open item OH-5: Michigan's trade-in cap for the year of the sale."
+   },
+   {
+    "key": "OH-5",
+    "text": "The release's chart, as printed (March 2023): Arizona 5.60%, California 7.5%, Florida 6.00%, Indiana 7.00%, Massachusetts 6.25%, Michigan 6.00%, South Carolina 5.00% with a $500 cap. \"Rebates or other cash back offers paid by someone other than a dealer do not reduce the tax base, except in South Carolina.\" Open item OH-4: the chart says rates \"may be subject to change\". California's rate is 7.25% in Florida's February 2026 chart (TIP 26A01-01), not 7.5%. Confirm each rate before the app builds the lesser-of figure. Open item OH-5: Michigan's trade-in cap for the year of the sale."
+   }
+  ]
+ },
+ "OK": {
+  "register": "docs/out-of-state-register/OK.md",
+  "document": "None named",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the contract makes the dealer ship"
+   },
+   "drive_out": {
+    "tax": "selling",
+    "says": "Taxed (the rate is not proven)",
+    "alert": true
+   },
+   "agent": {
+    "tax": "selling",
+    "says": "Taxed (the rate is not proven)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None if the contract makes the dealer deliver"
+   }
+  },
+  "open_items": [
+   {
+    "key": "OK-1",
+    "text": "Excise tax (68 O.S. 2103): \"there shall be levied an excise tax upon the transfer of legal ownership of any vehicle registered in this state and upon the use of any vehicle registered in this state and upon the use of any vehicle registered for the first time in this state.\" It follows Oklahoma registration. A buyer who registers elsewhere is outside the text. The HB 1604 text is a bill that restates the section; it is not the codified statute. Open item OK-1: confirm the current 68 O.S. 2103 and that no excise tax applies to a nonresident sale. oscn.net blocked the fetch."
+   },
+   {
+    "key": "OK-2",
+    "text": "Sales tax, the 1.25% piece: OAC 710:65-19-215(a): \"Vehicle sales ... which are subject to vehicle excise tax ... will also be subject to state sales/use tax at a rate of 1.25%.\" 68 O.S. 1355(2) (SB 984) exempts vehicle sales \"on which the Oklahoma Motor Vehicle Excise Tax ... has been, or will be paid, all but a portion ... equal to one and twenty-five-hundredths percent (1.25%).\" A sale with no Oklahoma excise tax is outside this special rule. Open item OK-2: which state sales tax rate, if any, applies to such a sale. The general rate (4.5% per the OTC) plus local tax could apply. No vehicle-specific OTC rule read says."
+   },
+   {
+    "key": "OK-3",
+    "text": "Any case: taxed if the car \"is to be brought back into this State for use.\" The rule text is the 2022 version. Open item OK-3: confirm 710:65-15-1 is unchanged today, and that OTC applies it to motor vehicles. The only exception, 710:65-13-152.1, is cited in the rule for manufacturers."
+   },
+   {
+    "key": "OK-4",
+    "text": "No Oklahoma affidavit for a nonresident vehicle sale was found. The Service Oklahoma SOP lists a Purchase Agreement or Bill of Sale, a federal odometer disclosure statement, and Form 701-31 (Motor Vehicle Sales Tax Exemption Certificate) for listed exemptions. The bill of lading or the contract term in OAC 710:65-15-1(b)(2) is the proof the rule names. Open item OK-4: whether Form 701-31, or any form, documents a nonresident sale."
+   },
+   {
+    "key": "OK-5",
+    "text": "Open item OK-5: the fee, and whether the dealer may issue this plate when the buyer registers in another state. The rule says \"purchase of a vehicle from a licensed Oklahoma dealer\" and names no residency limit."
+   },
+   {
+    "key": "OK-6",
+    "text": "OTC 710:65-19-215(d) says \"before any credit or discount is allowed for a vehicle trade-in\", which conflicts with 1355(2). Open item OK-6: the two texts disagree. A nonresident sale may follow neither (see OK-2)."
+   },
+   {
+    "key": "OK-7",
+    "text": "Business buyers, military buyers and leases: no rule read for the nonresident case. The SB 984 text exempts leases of 12 months or more where the owner paid excise tax, which needs Oklahoma registration. Open item OK-7: treatment of a nonresident lease and of a nonresident business buyer."
+   }
+  ]
+ },
+ "OR": {
+  "register": "docs/out-of-state-register/OR.md",
+  "document": "Proof of residence",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "OR-1",
+    "text": "Open item OR-1: how a dealer proves the buyer is a nonresident. The statute says only \"not a resident.\" No Department of Revenue rule or form was read."
+   },
+   {
+    "key": "OR-2",
+    "text": "Open item OR-2: how a dealer proves a business buyer's use is \"primarily outside this state.\" No rule read."
+   },
+   {
+    "key": "OR-3",
+    "text": "Open item OR-3: used cars. The tax applies only to cars never registered in Oregon with 7,500 miles or less. A used car over 7,500 miles has no privilege tax. Dealer demonstrators count as \"never registered\" (320.405(2)(b)(B))."
+   },
+   {
+    "key": "OR-4",
+    "text": "For a recreational vehicle, the handbook requires the buyer to \"indicate on the purchase agreement that they intend to title the vehicle in a state other than Oregon.\" Open item OR-4: whether Oregon prescribes a form for the nonresident exemption. Ask DOR. None found."
+   },
+   {
+    "key": "OR-5",
+    "text": "Open item OR-5: the 21-day permit is limited to vehicles of 10,000 lb registration weight or less. Heavier vehicles need the heavy trip permit (10 days, $43 on the fee page). The handbook's rule for heavy permits was not read."
+   },
+   {
+    "key": "OR-6",
+    "text": "Oregon has no sales tax, so a trade changes nothing on a nonresident sale. The privilege tax is on the retail sales price, \"exclusive of the amount of any excise, privilege or use tax\" (ORS 320.400(2)). Open item OR-6: no statute read says whether a trade-in reduces the retail sales price. Moot for a nonresident, since no privilege tax is due."
+   },
+   {
+    "key": "OR-7",
+    "text": "Open item OR-7: leases and military buyers. No Oregon source read on either."
+   }
+  ]
+ },
+ "PA": {
+  "register": "docs/out-of-state-register/PA.md",
+  "document": "Delivery records",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None if registered elsewhere within 20 days"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Same as drives out (open item PA-1)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "PA-1",
+    "text": "Open item PA-1: agent pickup. § 32.5(b) taxes delivery in Pennsylvania to the buyer's agent. § 32.5(c)(3)(ii) exempts a vehicle registered in another state within 20 days. The sources read do not say which governs when an agent picks the car up. The register follows (c)(3)(ii); the certifier confirms it on every agent pickup."
+   },
+   {
+    "key": "PA-2",
+    "text": "§ 32.5(d): the seller keeps \"documents evidencing the delivery ... to a destination outside this Commonwealth\", such as \"waybills, bills of lading ... shipping orders or other data\". Open item PA-2: the Department of Revenue form, if any, a dealer keeps for a drive-out sale under § 32.5(c)(3)(ii), and the proof of out-of-state registration within 20 days."
+   },
+   {
+    "key": "PA-3",
+    "text": "PennDOT agents, including dealers, issue in-transit registration plates to out-of-state residents. Open item PA-3: the term and fee of the in-transit plate. The statute page did not render and no PennDOT fee page was read."
+   },
+   {
+    "key": "PA-4",
+    "text": "Open item PA-4: Pennsylvania's reciprocity chart (REV-227) for tax paid to other states. It matters only when a Pennsylvania resident buys out of state, so it is not needed when Pennsylvania is the selling state."
+   },
+   {
+    "key": "PA-5",
+    "text": "Leases: open item PA-5. § 32.5(c)(3)(ii) speaks of a \"sale at retail or use\", and the lease rule in 61 Pa. Code § 47.17 was not read."
+   }
+  ]
+ },
+ "RI": {
+  "register": "docs/out-of-state-register/RI.md",
+  "document": "Dealer affidavit",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None, or the home-state rate up to 7% for a state with no like exemption (list not found)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, or the home-state rate up to 7% for a state with no like exemption (list not found)",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None, or the home-state rate up to 7% for a state with no like exemption (list not found)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None, or the home-state rate up to 7% for a state with no like exemption (list not found)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "RI-1",
+    "text": "Open item RI-1: which home states \"do not allow a like exemption\". The Division of Taxation list was not found in the sources read."
+   },
+   {
+    "key": "RI-2",
+    "text": "The tax administrator \"may require\" dealer records, \"including the affidavit of a licensed motor vehicle dealer that the purchaser of the motor vehicle was the holder of, and had in his or her possession a valid out-of-state motor vehicle registration or a valid out-of-state driver's license.\" Open item RI-2: the form number of that affidavit."
+   },
+   {
+    "key": "RI-3",
+    "text": "Open item RI-3: the Rhode Island DMV temporary or in-transit plate for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "SC": {
+  "register": "docs/out-of-state-register/SC.md",
+  "document": "ST-385 (notarized)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "home",
+    "cap": "0.05",
+    "max_tax": "500",
+    "says": "Lesser of home tax or 5%, at most $500"
+   },
+   "agent": {
+    "tax": "home",
+    "cap": "0.05",
+    "max_tax": "500",
+    "says": "Same as drives out",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "SC-1",
+    "text": "Open item SC-1, case (c): pick-up by someone else for the buyer. The guide does not say; read literally, it is a delivery in South Carolina and takes the capped tax."
+   },
+   {
+    "key": "SC-2",
+    "text": "Form ST-385, Affidavit for Intent to License Motor Vehicle, Trailer, Semitrailer or Pole Trailer Purchased in South Carolina in Purchaser's State of Residence. It gives the purchaser's \"notarized statement of ... intent to license the vehicle, within ten days, in [his] state of residence\" (12-36-930). For an out-of-state delivery, keep proof of delivery. Open item SC-2: the delivery document 12-36-2120(36) requires."
+   },
+   {
+    "key": "SC-3",
+    "text": "Open item SC-3: the SCDMV temporary plate for a nonresident buyer (term and fee)."
+   },
+   {
+    "key": "SC-4",
+    "text": "Open item SC-4: whether the nonresident tax is figured after the trade-in, and on whose rule. The guide defines fair market value for the fee as \"total purchase price less any trade-in\" (56-3-627), but does not say so for the nonresident sales tax."
+   },
+   {
+    "key": "SC-5",
+    "text": "The DOR \"periodically surveys other states to determine the 'amount equal to the sales tax, which would be imposed in the purchaser's state of residence.' The results of the most recent survey have been published by the department in SC Information Letter #98-17.\" Open item SC-5: that letter is from 1998. Confirm each home state's rate before the app presets it."
+   }
+  ]
+ },
+ "SD": {
+  "register": "docs/out-of-state-register/SD.md",
+  "document": "Delivery address record",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "Not stated (filled as no tax)",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not stated (filled as no tax)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "SD-1",
+    "text": "Open item SD-1: the Tax Fact does not say whether a car picked up in South Dakota by a buyer who registers elsewhere owes South Dakota sales tax. The Tax Fact is about dealers and carries no nonresident example. Confirm with the DOR."
+   },
+   {
+    "key": "SD-2",
+    "text": "No affidavit or form is named for a nonresident sale. The Tax Fact requires the seller to \"keep documentation of the address used to determine tax.\" Open item SD-2: which document the DOR accepts for a car (bill of lading, delivery receipt, buyer's out-of-state address on the contract)."
+   },
+   {
+    "key": "SD-3",
+    "text": "Open item SD-3: no fee is stated for the dealer's 45-day permit. The manual says the private seller's permit has no fee. It does not say the same for a dealer."
+   },
+   {
+    "key": "SD-4",
+    "text": "Open item SD-4: whether another state accepts the South Dakota permit for the trip home. That is the registration state's rule."
+   },
+   {
+    "key": "SD-5",
+    "text": "South Dakota deducts \"the credit or trade-in value allowed by the dealer\" from the excise-tax price (SDCL 32-5B-4). Open item SD-5: whose trade-in rule governs when the car is registered elsewhere. No South Dakota source says."
+   },
+   {
+    "key": "SD-6",
+    "text": "Open item SD-6: the sources name no rule for a nonresident business, military buyer, or lease. Confirm with the DOR."
+   }
+  ]
+ },
+ "TN": {
+  "register": "docs/out-of-state-register/TN.md",
+  "document": "3-Day Affidavit; Interstate Delivery certificate",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "Not proven (3-day rule; filled as drives out)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, out of Tennessee in 3 days"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "TN-1",
+    "text": "(a) Carrier with a bill of lading: Open item TN-1. The sales tax exemption for delivery names only \"the dealer, or one of its employees\". A carrier delivery reads as the 3-day removal case, with the 3-Day Affidavit naming the destination. The manual's business tax section treats delivery \"by the taxpayer or a common carrier, before a customer obtains possession\" as interstate commerce, but that is the business tax, not the sales tax."
+   },
+   {
+    "key": "TN-2",
+    "text": "(c) Picked up for the buyer: Open item TN-2. Not named. It reads as the 3-day case."
+   },
+   {
+    "key": "TN-3",
+    "text": "Open item TN-3: the two forms' numbers."
+   },
+   {
+    "key": "TN-4",
+    "text": "\"Temporary dealer drive out tags are valid for 60 days. The state fee for a dealer drive out tag is $6.50 plus a $2.00 EZ tag processing fee.\" Open item TN-4: whether a buyer under the 3-Day Affidavit gets the same 60-day drive-out tag."
+   },
+   {
+    "key": "TN-5",
+    "text": "Leases: the 3-day exemption covers a lease (\"purchase or lease\"). The manual also says lease tax applies to property \"delivered to a lessee or renter in Tennessee, regardless of where the lessee or renter will ultimately take or use the property.\" Open item TN-5: how the two rules meet for a nonresident lease."
+   }
+  ]
+ },
+ "TX": {
+  "register": "docs/out-of-state-register/TX.md",
+  "document": "Form 14-312",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None with 14-312"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None with 14-312"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None with 14-312"
+   }
+  },
+  "open_items": [
+   {
+    "key": "TX-1",
+    "text": "34 Tex. Admin. Code 3.90. Read through the Cornell LII copy, https://www.law.cornell.edu/regulations/texas/34-Tex-Admin-Code-SS-3-90. That copy is not official. Open item TX-1: the official Texas Register page would not load."
+   },
+   {
+    "key": "TX-2",
+    "text": "Local tax: the sources say nothing about local tax on this sale. Open item TX-2: confirm no city or county tax applies. Texas motor vehicle tax is remitted to the county tax assessor-collector, which does not prove it is state-only."
+   },
+   {
+    "key": "TX-3",
+    "text": "Cases (a) to (d). No Texas source separates these four cases for a buyer who takes the car out of Texas. Rule 3.90(a) and the form cover all of them: the car leaves Texas before any Texas use, and the buyer signs Form 14-312. No source says a bill of lading replaces the form. Open item TX-3: whether case (c), pickup by someone other than the buyer, qualifies. Form 14-312 is signed by \"the purchaser\" and the sources do not mention an agent."
+   },
+   {
+    "key": "TX-4",
+    "text": "(d) Dealer delivers out of state. Same form. Open item TX-4: whether a dealer driver needs a plate, and which. The dealer plate guidance says dealer temporary plates \"should not be used to deliver vehicles to buyers.\""
+   },
+   {
+    "key": "TX-5",
+    "text": "Who keeps it: the form says: \"This certificate should be furnished to, and retained by, the seller. Do not send the completed certificate to the Texas Comptroller.\" The Dealer Manual (4.34e) says the opposite: the form \"must be completed, signed, and sent to the Comptroller.\" Open item TX-5: the two official sources conflict. The form is the later document and the dealer's own record either way."
+   },
+   {
+    "key": "TX-6",
+    "text": "Open item TX-6: the 30-day and one-trip fee amounts. No page read gives them."
+   },
+   {
+    "key": "TX-7",
+    "text": "Car carried on a transport: the Dealer Manual says, for wholesale sales, that a car \"carried by a transport... then no plate is required.\" Open item TX-7: whether this also holds for a retail sale shipped by carrier."
+   },
+   {
+    "key": "TX-8",
+    "text": "Military buyers and business buyers: Open item TX-8: no source read addresses either. Rule 3.90 has no separate test."
+   },
+   {
+    "key": "TX-9",
+    "text": "Title papers: give the buyer the title papers within 30 days, or register the car for the buyer within 30 days (Dealer Manual 4.34d). The summary line says \"30 working days.\" Open item TX-9: which is right."
+   }
+  ]
+ },
+ "UT": {
+  "register": "docs/out-of-state-register/UT.md",
+  "document": "TC-721A or TC-757",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the dealer delivers; a carrier the buyer hires is not proven",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None with TC-721A"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None with TC-757"
+   }
+  },
+  "open_items": [
+   {
+    "key": "UT-1",
+    "text": "(a) Carrier with a bill of lading: Interstate Sales: \"Sales to consumers are exempt from Utah sales tax when a vehicle ... is delivered by a Utah dealer to an out-of-Utah location. Delivery must be made by the dealer or by common carrier.\" Open item UT-1: the Out-of-Utah Deliveries section adds that \"the seller must be required by the sales contract to physically deliver the vehicle across a state border\" and \"The seller must make the delivery\" (Rule R865-19S-44). A carrier the buyer hires may not meet that test."
+   },
+   {
+    "key": "UT-2",
+    "text": "(c) Picked up for the buyer: Open item UT-2. Publication 5 does not name an agent pickup. It reads as case (b) when the agent drives the vehicle straight to the border, under TC-721A."
+   },
+   {
+    "key": "UT-3",
+    "text": "DMV: \"96-Hour permit - $2.50\" and \"Standard permit - $6.00\". Open item UT-3: which permit a Utah dealer gives a buyer who drives out under TC-721A, and its term."
+   },
+   {
+    "key": "UT-4",
+    "text": "Open item UT-4: leases to nonresidents, and a nonresident business with Utah officers. Publication 5 does not name either."
+   }
+  ]
+ },
+ "VA": {
+  "register": "docs/out-of-state-register/VA.md",
+  "document": "None named",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "VA-1",
+    "text": "Open item VA-1: whether Virginia's retail sales tax (chapter 6) reaches a dealer sale to a nonresident. Motor vehicles are normally under chapter 24 only; confirm."
+   },
+   {
+    "key": "VA-2",
+    "text": "No affidavit found for an untitled nonresident sale. Open item VA-2."
+   },
+   {
+    "key": "VA-3",
+    "text": "Dealer-issued PoD temporary plate. \"A temporary plate is valid for 30 calendar days from the date of issue. This allows time for the customer to obtain valid license plates from DMV or from the out-of-state jurisdiction where the vehicle is to be registered.\" A second and a third plate may be issued \"for vehicles being titled and registered out-of-state ONLY.\" The dealer must first confirm the buyer's liability insurance. Open item VA-3: the PoD plate fee."
+   }
+  ]
+ },
+ "VT": {
+  "register": "docs/out-of-state-register/VT.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None (not proven)",
+    "alert": true
+   }
+  },
+  "open_items": [
+   {
+    "key": "VT-1",
+    "text": "Open item VT-1: confirm no Vermont sales and use tax (32 V.S.A. chapter 233) reaches a dealer sale of a motor vehicle to a nonresident."
+   },
+   {
+    "key": "VT-2",
+    "text": "Open item VT-2: whether a Vermont title issued only to record a lien triggers the tax. 8903 makes a Vermont registration or title \"conclusive evidence\" that the tax applies, except as 8911 provides."
+   },
+   {
+    "key": "VT-3",
+    "text": "Open item VT-3: any DMV form a dealer keeps for a nonresident sale."
+   },
+   {
+    "key": "VT-4",
+    "text": "Open item VT-4: the Vermont temporary plate for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "WA": {
+  "register": "docs/out-of-state-register/WA.md",
+  "document": "Buyer declaration; seller certificate",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None if the dealer is the consignor; otherwise not proven",
+    "alert": true
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, with a trip permit or home registration"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "Not addressed (filled as drives out)",
+    "alert": true
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "WA-1",
+    "text": "(a) Carrier with a bill of lading: exempt when the carrier is \"acting as the seller's agent\". The seller keeps \"A signed copy of the bill of lading issued by the carrier. The bill of lading must show the seller as the consignor\" (WAC 458-20-177(5)(c)). Open item WA-1: a carrier the buyer hires, with the buyer as consignor, is not the seller's delivery; it is treated as in-state delivery (case b) until sourced."
+   },
+   {
+    "key": "WA-2",
+    "text": "(c) Picked up for the buyer: Open item WA-2: an agent's pickup is not named; the exemption speaks of the vehicle leaving \"directly\" under a trip permit, which an agent can carry."
+   },
+   {
+    "key": "WA-3",
+    "text": "Open item WA-3: RCW 82.08.0264 names the tax \"levied by RCW 82.08.020\"; confirm the local sales taxes (chapter 82.14) follow the same exemption."
+   },
+   {
+    "key": "WA-4",
+    "text": "RCW 46.16A.320(3)(a): \"Each trip permit authorizes the operation of a single vehicle ... for a period of three consecutive days beginning with the day of first use.\" The fee is set in RCW 46.17.400(1)(h). Open item WA-4: read that fee."
+   },
+   {
+    "key": "WA-5",
+    "text": "Not applicable on an exempt sale. Open item WA-5: none of the text read addresses a taxed nonresident sale with a trade."
+   }
+  ]
+ },
+ "WI": {
+  "register": "docs/out-of-state-register/WI.md",
+  "document": "S-211 or e-MV11 section E",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None if the only use in Wisconsin is removal"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None if the only use in Wisconsin is removal"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "WI-1",
+    "text": "Open item WI-1: the Wisconsin temporary plate for an out-of-state buyer (term and fee). A search summary of a WisDOT page said $3 for 30 days; the page itself was not read."
+   },
+   {
+    "key": "WI-2",
+    "text": "Open item WI-2: Pub 202 is dated 5/17. Confirm Part V.F and V.H against the current edition."
+   }
+  ]
+ },
+ "WV": {
+  "register": "docs/out-of-state-register/WV.md",
+  "document": "Not named (open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None"
+   }
+  },
+  "open_items": [
+   {
+    "key": "WV-1",
+    "text": "Open item WV-1: confirm in W. Va. Code 11-15-3c that the consumers sales tax does not reach the sale instead."
+   },
+   {
+    "key": "WV-2",
+    "text": "Open item WV-2: any form a dealer keeps for a nonresident sale."
+   },
+   {
+    "key": "WV-3",
+    "text": "Open item WV-3: the West Virginia temporary plate for a nonresident buyer (term and fee)."
+   }
+  ]
+ },
+ "WY": {
+  "register": "docs/out-of-state-register/WY.md",
+  "document": "Residency declaration (which form is an open item)",
+  "methods": {
+   "carrier": {
+    "tax": "none",
+    "says": "None, out of Wyoming in 30 days"
+   },
+   "drive_out": {
+    "tax": "none",
+    "says": "None, out of Wyoming in 30 days"
+   },
+   "agent": {
+    "tax": "none",
+    "says": "None, out of Wyoming in 30 days"
+   },
+   "dealer_delivery": {
+    "tax": "none",
+    "says": "None, out of Wyoming in 30 days"
+   }
+  },
+  "open_items": [
+   {
+    "key": "WY-1",
+    "text": "Delivery method: the exemption turns on residence and removal within 30 days. Cases (a) to (d) are all exempt when the buyer signs the declaration and the vehicle leaves within 30 days. Wyoming's general sourcing rule (W.S. 39-15-104(f)(i)) sends a sale not received at the seller's place of business to the place of receipt. Open item WY-1: whether that rule alone takes a carrier or dealer delivery out of Wyoming tax without the declaration."
+   },
+   {
+    "key": "WY-2",
+    "text": "The Excise Tax Division lists \"Affidavit Exclusive Use of MV Outside WY (105a)\" and a \"Statement of Residency for Motor Vehicles\". Open item WY-2: which of the two is the \"form prescribed by the department\" under 39-15-105(a)(ix)(B). Neither form was opened."
+   },
+   {
+    "key": "WY-3",
+    "text": "W.S. 31-2-201(a)(ii)(A) gives a buyer sixty days to register \"if transferred and temporary license permits issued by a licensed dealer\". The fee is \"Cost\" (W.S. 31-3-102(a)(x)). Open item WY-3: the permit a Wyoming dealer gives an out-of-state buyer, and its cost."
+   },
+   {
+    "key": "WY-4",
+    "text": "Open item WY-4: a nonresident business with Wyoming officers, and leases. Neither is named in 39-15-105(a)(ix)(B)."
+   }
+  ]
+ }
+}

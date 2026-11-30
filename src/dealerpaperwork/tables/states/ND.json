@@ -1,0 +1,158 @@
+{
+ "state": "ND",
+ "name": "North Dakota",
+ "good_from": "2025-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories"
+  ],
+  "lease_tax": "upfront_total"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5",
+ "state_rate_source": "nd_excise",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "nd_excise",
+   "title": "N.D.C.C. ch. 57-40.3: \"There is hereby imposed an excise tax at the rate of five percent on the purchase price of any motor vehicle purchased or acquired either in or outside of the state of North Dakota\" (57-40.3-02); \"The purchase price excludes the amount of a manufacturer's incentive or discount that reduces the amount paid by the purchaser to the seller at the time of purchase\"; trade-in: \"the credit or trade-in value allowed by the person selling the motor vehicle shall be deducted from the total selling price to establish the purchase price\" (57-40.3-01); lease: all receipts for the lease term \"are deemed to have been paid or given and are subject to tax\" (57-40.3-02.1)",
+   "url": "https://ndlegis.gov/cencode/t57c40-3.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nd_guideline",
+   "title": "ND Office of State Tax Commissioner, Motor Vehicle Excise Tax Guideline (revised 10-2026): \"The taxable purchase price is the total selling price of the vehicle, including all charges for accessories, dealer preparation, freight, and delivery, less any qualified discounts, such as an auction fee, a manufacturer's rebate, or a trade-in allowance.\"; \"Title, registration, license, and document fees are not part of the taxable purchase price\"; \"A cash payment to an individual for their motor vehicle is not a trade-in credit\"; extended warranty, maintenance or service contract charges \"not included in the taxable purchase price\"; \"No local tax applies to the purchase or transfer of a motor vehicle.\"",
+   "url": "https://www.tax.nd.gov/sites/www/files/documents/guidelines/business/sales-use/gl-21963.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nd_title",
+   "title": "N.D.C.C. 39-05-05(5): \"Each application must be accompanied by a fee of five dollars, which is in addition to any fee charged for the registration of the vehicle.\"",
+   "url": "https://ndlegis.gov/cencode/t39c05.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nd_reg",
+   "title": "N.D.C.C. 39-04-19(2)(a): passenger motor vehicles pay annual fees by gross weight and years registered (1st through 6th years: less than 3,200 lb $73; 3,200-4,499 $93; 4,500-4,999 $111; 5,000-5,999 $142; 6,000-6,999 $175; 7,000-7,999 $208; 8,000-8,999 $241; 9,000 and over $274); 39-04-21: a vehicle first registered during the year pays \"one-twelfth of the annual registration fee for each calendar month or fraction thereof\"; 39-04-19.2: electric vehicle road use fee $120, plug-in hybrid $50; 39-04-36: \"paying a five dollar fee\" to transfer registration credit to a replacement vehicle",
+   "url": "https://ndlegis.gov/cencode/t39c04.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nd_manual",
+   "title": "NDDOT Motor Vehicle Registration Manual MV1012 (Rev. 07/25), Passenger: \"License fee is an annual fee, based on year first registered and weight of the vehicle.\" \"Certificate of title fee is $5.\" \"Abandoned motor vehicle disposal fee of $1.50 applies upon initial application for North Dakota certificate of title.\" \"Motor vehicle excise tax (5%) must be remitted when applying for a certificate of title.\" SUVs such as Blazer, Tahoe, Suburban \"shall be registered as a passenger vehicle\"",
+   "url": "https://www.dot.nd.gov/sites/www/files/documents/Motor%20Vehicle%20Services/registration-manual.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "North Dakota's trade-in credit is the value the seller allows, and the traded item must be a vehicle or other property that is itself subject to sales or use tax when resold. A cash payment to an individual for their vehicle is not a trade-in credit. The statute names no owner-match or one-trade condition, and a total-loss insurance statement can also act as a credit (57-40.3-01).",
+  "dealer_fee_prep": "The dealer fee is left untaxed because the Tax Commissioner's guideline says \"document fees are not part of the taxable purchase price\". The same guideline taxes \"dealer preparation\" charges, so a fee that is really preparation must be added to the taxable amount.",
+  "rebate_rule": "Only a manufacturer's rebate or incentive applied at the time of sale reduces the price. The sheet takes the rebate off before tax.",
+  "products_untaxed": "Extended warranty, maintenance and service contracts are left out of the taxed amount, per the guideline.",
+  "ev_fees": "Electric ($120) and plug-in hybrid ($50) vehicles owe a yearly road use fee at registration (39-04-19.2). The deal does not say the fuel type yet, so it is not built.",
+  "registration_schedule": "North Dakota's annual registration fee is by gross weight and the years since first registration; a new vehicle pays the 1st-6th year column, built here at the full year. A vehicle first registered mid-year pays one-twelfth per calendar month remaining (39-04-21) and the registration period is not printed in the sources read; an older vehicle pays less (7th year and later columns). Pickups use their gross vehicle weight rating on the same schedule; other trucks use the truck schedule (not built). Check weight and age on the NDDOT calculator.",
+  "plate_transfer_credit": "Moving a plate to a replacement vehicle costs $5 and earns credit for the unused part of the old registration (one-twelfth of the annual fee per remaining month). The app does not know the old registration, so the registration fee still shows in full; the certifier applies the credit.",
+  "abandoned_vehicle_fee": "The $1.50 abandoned motor vehicle disposal fee applies on the first North Dakota title application (all new vehicles, and used ones coming from out of state), not on a used vehicle already titled in North Dakota.",
+  "no_lien_fee": "The NDDOT sources read show no separate fee to record a lien on a new title; the $5 title fee covers it. No plate fee is charged for first-time plates in the sources read.",
+  "lease_not_built": "A lease of a year or more is taxed at 5% up front on all lease receipts and consideration (57-40.3-02.1), which includes more than the sum of payments; a lease deal stops here.",
+  "dealer_collects": "The Tax Commissioner's guideline says the NDDOT collects the tax and dealers remit it \"as a customer service\"; the buyer may pay the NDDOT directly."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "dealer_fee_prep",
+  "rebate_rule",
+  "products_untaxed",
+  "ev_fees",
+  "dealer_collects",
+  "no_lien_fee"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title fee",
+   "kind": "flat",
+   "amount": "5.00",
+   "source": "nd_title"
+  },
+  {
+   "key": "disposal",
+   "name": "Abandoned motor vehicle disposal fee (new vehicles, first North Dakota title)",
+   "kind": "flat",
+   "amount": "1.50",
+   "when": [
+    "new"
+   ],
+   "source": "nd_manual",
+   "unverified": "abandoned_vehicle_fee"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Plate and registration transfer fee",
+   "kind": "flat",
+   "amount": "5.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "nd_reg",
+   "unverified": "plate_transfer_credit"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, annual, passenger by gross weight (1st-6th year)",
+   "kind": "weight",
+   "source": "nd_reg",
+   "unverified": "registration_schedule",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "3199",
+      "amount": "73.00"
+     },
+     {
+      "low": "3200",
+      "high": "4499",
+      "amount": "93.00"
+     },
+     {
+      "low": "4500",
+      "high": "4999",
+      "amount": "111.00"
+     },
+     {
+      "low": "5000",
+      "high": "5999",
+      "amount": "142.00"
+     },
+     {
+      "low": "6000",
+      "high": "6999",
+      "amount": "175.00"
+     },
+     {
+      "low": "7000",
+      "high": "7999",
+      "amount": "208.00"
+     },
+     {
+      "low": "8000",
+      "high": "8999",
+      "amount": "241.00"
+     },
+     {
+      "low": "9000",
+      "high": null,
+      "amount": "274.00"
+     }
+    ]
+   }
+  }
+ ]
+}

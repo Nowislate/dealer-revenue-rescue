@@ -1,0 +1,110 @@
+{
+ "state": "AK",
+ "name": "Alaska",
+ "good_from": "2025-09-02",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "none",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [],
+  "lease_tax": "none"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "0",
+ "state_rate_source": "ak_taxable",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "ak_taxable",
+   "title": "Alaska Department of Commerce, Community, and Economic Development, Alaska Taxable 2024 (January 2025), Municipal Sales, Use and Excise Taxation: \"Alaska Statutes 29.45.650 - 29.45.710 authorizes the levy of sales and use taxes at the municipal level\"; the sales tax is a city or borough tax, so a store's buyer may owe a local sales tax; the Division's sales tax page (not readable by this tool, 403) says the state levies no sales tax",
+   "url": "https://www.commerce.alaska.gov/web/Portals/4/pub/OSA/2024%20Alaska%20Taxable%20Report.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ak_chart",
+   "title": "Alaska DMV, Registration Fees and Biennial MVRT chart for vehicles with an expiration date of 2026 (revised 09/2/2025): \"Passenger, MH, Pickups & Cargo Van, APV 100 Biennial (13-24 months)\"; miscellaneous fees \"Title Issuance 15; Lien Recording on Title 15; DMV In-Person Renewal 10; Specialty Plate Transfer 5\"; the motor vehicle registration tax (MVRT) is listed by taxable location and model year",
+   "url": "https://dmv.alaska.gov/media/lknb3cwi/2026-mvrt-by-location.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ak_421",
+   "title": "Alaska Statutes 28.10.421 (b)(1)(A): biennial registration fee for a \"passenger vehicle, low-speed vehicle, pick-up truck, truck, or van not used or maintained for the transportation of persons or property for hire or for other commercial use and not registered in the name of a company or business ..... $100\" for a vehicle not exceeding 10,000 pounds unladen weight; (a)(2): \"an additional fee of $10 shall be added to the registration fee ... for registration not conducted by mail, on the department's Internet website, or at an emissions inspection station or contract office\"; business or commercial vehicles are charged under (c) and (h)",
+   "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.10.421&secEnd=28.10.421",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ak_431",
+   "title": "Alaska Statutes 28.10.431: \"There is levied a motor vehicle registration tax within each municipality that elects, by passage of an appropriate ordinance, to come under this section\"; the biennial tax \"is based on the age of vehicles as determined by model year\"; a municipality may raise the scheduled amount; the tax is collected \"in the same manner as ... the registration fees\"",
+   "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.10.431&secEnd=28.10.431",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ak_dmv_lien",
+   "title": "Alaska DMV, Lienholder Information and New Vehicle: \"$15 lien recording fee; $15 title fee\"; the $15.00 title fee and $15.00 lien recording fee are waived when the DMV issues a registration only and no title",
+   "url": "https://dmv.alaska.gov/vehicle-services/lienholder-information/",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "local_sales_tax": "Alaska has no state sales tax, but cities and boroughs may levy their own (about 110 of 162 municipalities, 1% to 7%, by the Division of Community and Regional Affairs). Whether a local tax reaches a vehicle, and any cap, depends on the buyer's municipality. The built-in table adds none; the certifier adds the local sales tax for the buyer's city or borough.",
+  "mvrt": "A municipality that elects it charges a biennial motor vehicle registration tax at registration, by vehicle type and model year (for example Anchorage or Mat-Su $150 on a current-year car on the 2024 chart; Juneau $70; Kodiak $300; no tax in many areas). The DMV collects it with the registration. It is not built in; the certifier adds the amount from the DMV's chart for the buyer's residence.",
+  "in_person_fee": "The $10 added fee applies to registration not done by mail, on the DMV website, or at an emissions station or contract office. A dealer that submits by mail or online may not owe it.",
+  "business_reg": "The $100 biennial fee is for a personal passenger vehicle, pickup or van of 10,000 pounds or less. A vehicle registered to a business or company, or used commercially, pays a weight-based fee ($180 to $662 biennial, or annual under 28.10.421(h)).",
+  "title_waiver": "The $15 title fee and the $15 lien recording fee are waived when the DMV issues a registration only (a title held outside Alaska). The table charges both.",
+  "no_plate_fee": "A standard plate has no fee on the DMV chart. A specialty plate transfer is $5 and special request plates cost more; the table adds none.",
+  "lease_not_built": "The sources read do not set out how a lease is treated here (local sales taxes can reach lease payments), so a lease deal is a stop."
+ },
+ "nuances": [
+  "local_sales_tax",
+  "mvrt",
+  "business_reg",
+  "no_plate_fee"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "ak_chart",
+   "unverified": "title_waiver"
+  },
+  {
+   "key": "lien",
+   "name": "Lien recording fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "when": [
+    "financed"
+   ],
+   "source": "ak_chart",
+   "unverified": "title_waiver"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, two years (personal passenger, pickup or van, 10,000 lb or less)",
+   "kind": "weight",
+   "source": "ak_421",
+   "unverified": "business_reg",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "10000",
+      "amount": "100.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "in_person",
+   "name": "DMV in-person registration fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "source": "ak_421",
+   "unverified": "in_person_fee"
+  }
+ ]
+}

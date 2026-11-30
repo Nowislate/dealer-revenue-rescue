@@ -508,9 +508,16 @@ if TK_AVAILABLE:
             self._radio_row(
                 "7. Trade-in credit against tax", "rules_trade",
                 ((sr.TRADE_FULL, "Full"), (sr.TRADE_NONE, "None"),
-                 (sr.TRADE_CAPPED, "Up to a dollar limit")), t.trade_credit)
+                 (sr.TRADE_CAPPED, "Up to a dollar limit"),
+                 (sr.TRADE_NEW_ONLY, "New vehicle only")), t.trade_credit)
             self._field("Trade credit limit $", "rules_trade_cap",
                         "" if t.trade_credit_cap is None else str(t.trade_credit_cap))
+            self._field("Trade credit lowers only this part of the rate %",
+                        "rules_trade_rate",
+                        "" if t.trade_credit_rate is None
+                        else format((t.trade_credit_rate * 100).normalize(), "f"))
+            self._note("Blank means the credit lowers the whole rate. "
+                       "Oklahoma: 1.25.", fg="#444444")
             self._radio_row(
                 "8. Is the manufacturer rebate taken off before tax?",
                 "rules_rebate", (("yes", "Yes"), ("no", "No")),
@@ -602,6 +609,9 @@ if TK_AVAILABLE:
                 max_tax=dollars("rules_max_tax", "Most tax per deal"),
                 trade_credit=v("rules_trade") or sr.TRADE_FULL,
                 trade_credit_cap=dollars("rules_trade_cap", "Trade-in credit limit"),
+                trade_credit_rate=mc.parse_percent(
+                    v("rules_trade_rate"), label="Part of the rate the trade-in credit lowers")
+                if v("rules_trade_rate") else None,
                 rebate_before_tax=v("rules_rebate") == "yes",
                 taxed=frozenset(c for c, var in self.taxed_vars.items() if var.get()),
                 lease_tax=v("rules_lease_tax") or sr.LEASE_MONTHLY,

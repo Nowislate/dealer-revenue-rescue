@@ -1,0 +1,165 @@
+{
+ "state": "OR",
+ "name": "Oregon",
+ "good_from": "2026-11-30",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "none",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [],
+  "lease_tax": "none"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "0",
+ "state_rate_source": "or_dor",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "or_dor",
+   "title": "Oregon Department of Revenue, Sales Tax in Oregon: \"Oregon doesn't have a general sales or use/transaction tax.\"",
+   "url": "https://www.oregon.gov/dor/programs/businesses/pages/sales-tax.aspx",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ors_320",
+   "title": "ORS 320.405: \"The privilege tax shall be computed at the rate of 0.5 percent of the retail sales price of the taxable motor vehicle\"; due on a vehicle \"never been registered in this state\"; \"A vehicle dealer may collect the amount of the privilege tax ... from the purchaser\"; ORS 320.400(2): retail sales price \"means the total price paid at retail for a taxable vehicle, exclusive of the amount of any excise, privilege or use tax\"; (5) taxable motor vehicle has 7,500 miles or less",
+   "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors320.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "odot_fees",
+   "title": "Oregon DMV, Vehicle Title, Registration and Permit Fees: title \"combined rating of 20 - 39 MPG, the fee is $106\"; registration, two years \"20 - 39 MPG, the fee is $136\"; \"NEW PASSENGER VEHICLE with a Manufacturer's Certificate of Origin: Receives four-year registration. Double the Registration/Renewal AND any county fees.\"; \"new license plates ... at initial registration, the fee is $26\"; \"moving Oregon plates onto another vehicle, the fee is $30\"; Multnomah County fee $112; Washington or Clackamas County $60; \"If you live in, and/or the vehicle stays in, Multnomah County, the county fee is $112\"; \"Washington or Clackamas County, the county fee is $60\"; a new vehicle with a Manufacturer's Certificate of Origin: \"Double the Registration/Renewal AND any county fees\"",
+   "url": "https://www.oregon.gov/odot/dmv/pages/fees/vehicle.aspx",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "no_sales_tax": "Oregon has no general sales tax, so no sales tax is figured on the price, the dealer fee or the trade.",
+  "privilege_tax": "A new vehicle owes the 0.5% vehicle privilege tax on the retail sales price, which the dealer may collect from the buyer (ORS 320.405). It is built in as a fee on the selling price, not taxed further. The statute defines the price as the total price paid at retail and does not say whether a trade-in allowance lowers it; the app uses the selling price. It also applies to a used vehicle never registered in Oregon with 7,500 miles or less; the app applies it to new vehicles only.",
+  "mpg_tier": "Oregon sets the title and registration fee by the vehicle's combined MPG (title $101, $106, $116, electric $192; two-year registration $126, $136, $216, electric $376). The deal does not carry MPG. The built-in amounts are for the 20 to 39 MPG tier, the common one. Change the fee for a car under 20 MPG, 40 MPG or higher, or electric.",
+  "new_four_year": "A new vehicle with a manufacturer's certificate of origin gets four-year registration at double the two-year fee ($272). A used vehicle pays the two-year fee ($136).",
+  "county_fee": "The county fee follows where the buyer lives or the vehicle stays (DMV). The DMV fee page lists only Multnomah ($112), Washington and Clackamas ($60) for two years, doubled for a new vehicle's four-year registration.",
+  "lien": "The DMV fee page lists no separate lien fee, so none is built in.",
+  "plate_transfer_reg": "Moving plates costs $30. The registration fee is still owed if the buyer does not own the vehicle the plates came from. The app always charges the registration fee.",
+  "late_title": "A title application more than 30 days after the sale adds $25, or $50 after 60 days. Not built in.",
+  "date": "The DMV page shows no effective date, so the table starts on the date it was read."
+ },
+ "nuances": [
+  "no_sales_tax",
+  "mpg_tier",
+  "late_title",
+  "date",
+  "lien"
+ ],
+ "fees": [
+  {
+   "key": "privilege_tax",
+   "name": "Vehicle privilege tax, 0.5% of the retail price (new vehicle)",
+   "kind": "value",
+   "percent": "0.5",
+   "value_of": "price",
+   "when": [
+    "new"
+   ],
+   "source": "ors_320",
+   "unverified": "privilege_tax"
+  },
+  {
+   "key": "title",
+   "name": "Title fee (passenger vehicle, 20 to 39 MPG)",
+   "kind": "flat",
+   "amount": "106.00",
+   "source": "odot_fees",
+   "unverified": "mpg_tier"
+  },
+  {
+   "key": "registration_new",
+   "name": "Registration, four years (new vehicle, 20 to 39 MPG)",
+   "kind": "flat",
+   "amount": "272.00",
+   "when": [
+    "new"
+   ],
+   "source": "odot_fees",
+   "unverified": "new_four_year"
+  },
+  {
+   "key": "registration_used",
+   "name": "Registration, two years (used vehicle, 20 to 39 MPG)",
+   "kind": "flat",
+   "amount": "136.00",
+   "when": [
+    "used"
+   ],
+   "source": "odot_fees",
+   "unverified": "mpg_tier"
+  },
+  {
+   "key": "plates",
+   "name": "New license plates at initial registration",
+   "kind": "flat",
+   "amount": "26.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "odot_fees"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Moving Oregon plates onto another vehicle",
+   "kind": "flat",
+   "amount": "30.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "odot_fees",
+   "unverified": "plate_transfer_reg"
+  },
+  {
+   "key": "county_fee_new",
+   "name": "County registration fee, four years (new vehicle)",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "new"
+   ],
+   "source": "odot_fees",
+   "unverified": "county_fee",
+   "by_county": {
+    "Multnomah": {
+     "amount": "224.00"
+    },
+    "Washington": {
+     "amount": "120.00"
+    },
+    "Clackamas": {
+     "amount": "120.00"
+    }
+   }
+  },
+  {
+   "key": "county_fee_used",
+   "name": "County registration fee, two years (used vehicle)",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "used"
+   ],
+   "source": "odot_fees",
+   "unverified": "county_fee",
+   "by_county": {
+    "Multnomah": {
+     "amount": "112.00"
+    },
+    "Washington": {
+     "amount": "60.00"
+    },
+    "Clackamas": {
+     "amount": "60.00"
+    }
+   }
+  }
+ ]
+}

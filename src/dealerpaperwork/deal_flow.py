@@ -47,7 +47,9 @@ from enum import Enum
 from pathlib import Path
 from typing import Optional, Union
 
-from . import fl_tables
+from . import fl_tables, us_tables
+from . import out_of_state
+from . import zip_preset_deal as zp
 from .audit import (
     EVENT_CERTIFICATION_INVALIDATED,
     EVENT_DEAL_CERTIFIED,
@@ -285,7 +287,7 @@ def preset_from_setup_file(setup_path: Union[str, Path]) -> Preset:
     return preset_from_dict(preset_data)
 
 
-class DealSession:
+class DealSession(zp.ZipPresetMixin):
     """One deal, walked from buyer entry to certification.
 
     Construct directly when you already hold an approved ``Preset``
@@ -359,13 +361,18 @@ class DealSession:
         self.created_by = user.username
         self.created_at = _now_iso()
         self.current_step: DealStep = DealStep.BUYER
-        self.inputs = DealInputs()
+        # A new deal's buyer registers in the store's own state until
+        # the clerk says otherwise: another state is an out-of-state
+        # deal (decision 33), so the default must never be a guess.
+        self.inputs = DealInputs(buyer=Buyer(state=zp.store_state(preset)))
         self.worksheet_result: Optional[DealResult] = None
         self.financing: Optional[FinancingBreakdown] = None
         self._worksheet_fingerprint: Optional[str] = None
         self.warnings_acknowledged_by: Optional[str] = None
         self.warnings_acknowledged_at: Optional[str] = None
         self.certification: Optional[CertificationRecord] = None
+        # Decision 33: the buyer's registration ZIP preset.
+        self.zip = zp.ZipState()
 
     @classmethod
     def start(
@@ -680,22 +687,33 @@ class DealSession:
     def _fingerprint(self) -> str:
         """A stable string for the current inputs, used to detect a
         worksheet computed from older inputs."""
-        return json.dumps(
-            _inputs_to_dict(self.inputs), sort_keys=True, default=str
-        )
+        data = _inputs_to_dict(self.inputs)
+        if self.zip.delivery or self.zip.home_rate is not None:
+            data = dict(data, out_of_state=[self.zip.delivery, str(self.zip.home_rate)])
+        return json.dumps(data, sort_keys=True, default=str)
 
     def compute_worksheet(self) -> DealResult:
         """Run the Stage 1 engine on the current inputs and compute the
         financing section on top of its result."""
         county = self.inputs.buyer.residence_county.strip()
-        try:
-            # Decision 22: the rule sheet says whose place picks the rate.
-            self.inputs.county_surtax_rate = self.preset.local_rate_for(county)
-        except KeyError as exc:
-            raise DealFlowError(str(exc.args[0])) from None
+        tax_preset = self.preset
+        oos = self.out_of_state() if self.preset is not None else None
+        if oos is not None:
+            # Decision 33: the selling state's out-of-state rule for the
+            # way the car leaves sets the tax; no local tax is built.
+            if oos.problems:
+                raise DealFlowError(oos.problems[0])
+            tax_preset = out_of_state.tax_preset(self.preset, oos)
+            self.inputs.county_surtax_rate = ZERO
+        else:
+            try:
+                # Decision 22: the rule sheet says whose place picks the rate.
+                self.inputs.county_surtax_rate = self.preset.local_rate_for(county)
+            except KeyError as exc:
+                raise DealFlowError(str(exc.args[0])) from None
         try:
             self.worksheet_result = calculate_retail_deal(
-                self.inputs, preset=self.preset, certify=False
+                self.inputs, preset=tax_preset, certify=False
             )
         except TaxInputError as exc:
             raise DealFlowError(str(exc)) from None
@@ -726,6 +744,22 @@ class DealSession:
         self.warnings_acknowledged_at = _now_iso()
         self.save()
 
+    # -- the ZIP preset (decision 33): see zip_preset_deal.ZipPresetMixin -----------
+
+    def _zip_money(self):
+        i = self.inputs
+        return i.buyer, i.vehicle, i.selling_price, i.term_months is not None, False
+
+    def _zip_has_trade(self) -> bool:
+        trade = self.inputs.trade
+        return bool(trade is not None and trade.allowance)
+
+    def _zip_fees(self) -> Decimal:
+        return self.inputs.government_fees
+
+    def _set_zip_fees(self, total: Decimal) -> None:
+        self.inputs.government_fees = total
+
     # -- certification ---------------------------------------------------------------
 
     def _products_mismatch(self) -> Optional[str]:
@@ -755,6 +789,7 @@ class DealSession:
                 "The worksheet carries a warning that must be "
                 "acknowledged by the certifying user before certifying."
             )
+        problems.extend(self._zip_problems(self.current_user.username))
         if check_permission and not has_permission(
             self.current_user, ACTION_CERTIFY_DEAL
         ):
@@ -794,6 +829,10 @@ class DealSession:
         mismatch = self._products_mismatch()
         if mismatch:
             raise CertificationError(mismatch)
+        zip_problems = self._zip_problems(actor.username)
+        if zip_problems:
+            raise CertificationError(
+                "The ZIP preset needs the certifier: " + " ".join(zip_problems))
         # Certification always runs on a worksheet computed from the
         # inputs as they stand now.
         self.compute_worksheet()
@@ -827,6 +866,8 @@ class DealSession:
                 "total_tax": str(self.worksheet_result.total_tax),
                 "amount_financed": str(self.financing.amount_financed),
                 "warnings_acknowledged": bool(self.warnings),
+                "zip_alerts": {a.key: a.action for a in self.zip.answers.values()
+                               if a.certifier == actor.username},
             },
         )
         self.save()
@@ -884,7 +925,10 @@ class DealSession:
                 if self.certification is None
                 else _certification_to_dict(self.certification)
             ),
-        }
+        } | ({} if self.zip == zp.ZipState() else
+             # Left out until used, so a deal saved before decision 33
+             # saves, and fingerprints, exactly as it did.
+             {"zip_preset": zp.state_to_dict(self.zip)})
 
     def _restore(self, data: dict) -> None:
         self.packaging_details = dict(data.get('packaging_details', {}))
@@ -901,6 +945,7 @@ class DealSession:
             self.financing = _financing_from_dict(data["financing"])
         self.warnings_acknowledged_by = data.get("warnings_acknowledged_by")
         self.warnings_acknowledged_at = data.get("warnings_acknowledged_at")
+        self.zip = zp.state_from_dict(data.get("zip_preset"))
         if data.get("certification") is not None:
             self.certification = _certification_from_dict(data["certification"])
             self.current_step = DealStep.CERTIFIED

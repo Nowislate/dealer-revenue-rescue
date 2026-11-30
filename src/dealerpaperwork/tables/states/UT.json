@@ -1,0 +1,143 @@
+{
+ "state": "UT",
+ "name": "Utah",
+ "good_from": "2026-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "products",
+   "tag_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4.85",
+ "state_rate_source": "ut_code_103",
+ "local_rates": "county",
+ "local_rates_file": "ut_local_rates.json",
+ "sources": [
+  {
+   "key": "ut_code_103",
+   "title": "Utah Code 59-12-103 (version effective 7/1/2026): \"a state tax imposed on the transaction at a tax rate equal to the sum of: (A) 4.70%; (B) the rate specified in Subsection (6)(a); and (C) the tax rate the state imposes in accordance with Part 20, Supplemental State Sales and Use Tax Act, if the location of the transaction\" qualifies; \"(6)(a) The rate specified in this Subsection (6) is 0.15%.\" 4.70% + 0.15% = 4.85%, the state rate the Tax Commission's charts use",
+   "url": "https://le.utah.gov/xcode/Title59/Chapter12/C59-12-S103_2026050620260701.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ut_pub5",
+   "title": "Utah State Tax Commission, Publication 5 (Rev. 7/26), Sales Tax Information for Vehicle & Watercraft Dealers: \"The sales tax rate is based on the dealer's location when a vehicle is bought from a dealer\"; taxable: \"Vehicle purchase price, after subtracting any trade-in or rebate credit\", \"Dealer preparation, commissions and similar fees\", \"Service plans and extended warranties\", \"Document service fees\", \"Electronic registration processing fee (if registration fees are listed separately)\"; nontaxable: \"Manufacturer's rebates, whether paid to the buyer or kept by the dealer as a down payment\", \"Charges for Guaranteed Auto Protection (GAP) coverage plans\", \"Amounts paid to the Tax Commission on behalf of customers for titles, registrations, fee-in-lieu of property tax, license plates and temporary permits\"; vehicles \"are exempt from the resort communities tax and the correctional facility tax\"; Trade-in Exemption: \"the trade-in must be part of a single transaction between only two parties. A customer who trades in a leased vehicle must first buy the vehicle and pay any sales or use tax due on that purchase before receiving a trade-in credit\"; \"Trades of services ... equity in real property, and items taken for sale on consignment do not qualify\"",
+   "url": "https://files.tax.utah.gov/tax/forms/pubs/pub-05.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ut_rate_chart",
+   "title": "Utah State Tax Commission, Rates Applied to Certain Transactions, \"Rates In effect as of October 1, 2026\" (and January 1, 2027 at 27q1simple.pdf): Combined Sales and Use rate by location with a Resort Exempt rate; \"Sales of motor vehicles ... are exempt from the resort communities tax\"",
+   "url": "https://files.tax.utah.gov/tax/salestax/rate/26q4simple.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ut_dmv_common",
+   "title": "Utah DMV, Summary of Common Fees: \"New title - $6.00\"; \"96-Hour permit - $2.50\"; \"Standard permit - $6.00\"",
+   "url": "https://dmv.utah.gov/register/registration-taxes-fees/summary-of-common-fees/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ut_code_1206",
+   "title": "Utah Code 41-1a-1206 (version effective 10/1/2026): registration fee \"$44 for each motor vehicle of 14,000 pounds or less gross combined weight rating, excluding motorcycles\"; in addition \"$21.75 for each hybrid electric motor vehicle\" and \"$56.50 for each plug-in hybrid electric motor vehicle\", and the road usage charge cap for each electric motor vehicle",
+   "url": "https://le.utah.gov/xcode/Title41/Chapter1A/C41-1a-S1206_2026050620261001.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ut_dmv_reg",
+   "title": "Utah DMV, Registration Taxes & Fees: Corridor Fee \"$10 on each motor vehicle registration\" in Salt Lake, Davis, Utah, Weber, Summit, Wasatch, Iron, Box Elder, Washington, Tooele and Morgan counties; Air Pollution Control fee Salt Lake $3.00, Davis $3.00, Cache $3.00, Utah $2.00, Weber $2.00; Automobile Driver Education Fee \"$2.50 upon registration of each motor vehicle, except motorcycles and vehicles with a Purple Heart plate\"; Uninsured Motorist Identification Fee \"$1.00 per year, upon registration of each motor vehicle\"",
+   "url": "https://dmv.utah.gov/register/registration-taxes-fees/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ut_dmv_uniform",
+   "title": "Utah DMV, Uniform Fees, 2026 Uniform Age-based Fee Tables (Utah Code 59-2-405): Passenger Cars, Light Trucks, Sport Utility Vehicles, and Vans: model years 2024-2026 $150, 2021-2023 $110, 2018-2020 $80, 2015-2017 $50, 2014 & Older $10; medium and heavy duty trucks pay 1.5% of fair market value instead",
+   "url": "https://dmv.utah.gov/register/registration-taxes-fees/uniform-fees/",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_single_transaction": "The trade-in credit applies only when the trade and the purchase are one transaction between only two parties, on the same contract and buyer's order (Publication 5). Trades of services, real estate equity and consignment items earn no credit.",
+  "trade_leased": "A customer who trades in a leased vehicle must first buy it and pay its sales tax before the trade-in credit applies (Publication 5).",
+  "trade_not_owner": "A trade whose titled owner is not the buyer may still earn the credit, but the Tax Commission follows up and may assess the buyer tax on acquiring it (Publication 5).",
+  "gap_not_taxed": "The built-in sheet taxes optional products because service plans and extended warranties are taxed. GAP coverage is not taxed (Publication 5). Take GAP out of the taxed products.",
+  "correctional_facility": "Vehicles are exempt from the correctional facility tax as well as the resort communities tax (Publication 5). The rate chart takes out only the resort tax. A store in a location with a correctional facility tax checks its vehicle rate with the Tax Commission.",
+  "rate_location": "The store's location must match the chart's location name exactly (a city, town, county area or district such as UIPA or MIDA). The built-in rate is the chart's Resort Exempt rate where the location has one, otherwise its combined rate, less the 4.85% state rate.",
+  "title_amount": "$6.00 is the new title fee (DMV Summary of Common Fees).",
+  "registration_class": "$44 is the fee for a motor vehicle of 14,000 pounds or less (Utah Code 41-1a-1206(1)(b)). A hybrid adds $21.75, a plug-in hybrid $56.50, and an electric vehicle the road usage charge cap. Heavier vehicles and motorcycles pay other amounts. A six-month registration costs less.",
+  "uniform_fee_table": "The age-based uniform fee uses the DMV's 2026 table for passenger cars, light trucks, SUVs and vans by model year (2024-2026 $150, 2021-2023 $110, 2018-2020 $80, 2015-2017 $50, 2014 and older $10). A 2027 model year is not in the 2026 table and is filled at $150. Medium and heavy trucks pay 1.5% of fair market value instead.",
+  "county_fees": "The $10 corridor fee (Salt Lake, Davis, Utah, Weber, Summit, Wasatch, Iron, Box Elder, Washington, Tooele, Morgan) and the air pollution control fee ($3 Salt Lake, Davis, Cache; $2 Utah, Weber) follow the county where the vehicle registers. They are not built in. Add them for a buyer in those counties.",
+  "plate_fee": "A new license plate fee is set by the fee schedule under Utah Code 63J-1-504 and is not built in. Type it when the buyer gets a new plate.",
+  "temporary_permit": "A standard temporary permit is $6.00 and a 96-hour permit $2.50 (DMV). Neither is built in."
+ },
+ "trade_nuances": [
+  "trade_single_transaction",
+  "trade_leased",
+  "trade_not_owner"
+ ],
+ "nuances": [
+  "gap_not_taxed",
+  "correctional_facility",
+  "rate_location",
+  "county_fees",
+  "plate_fee",
+  "temporary_permit"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title",
+   "kind": "flat",
+   "source": "ut_dmv_common",
+   "amount": "6.00",
+   "unverified": "title_amount"
+  },
+  {
+   "key": "registration",
+   "name": "Registration fee (motor vehicle, 14,000 lbs or less)",
+   "kind": "flat",
+   "source": "ut_code_1206",
+   "amount": "44.00",
+   "unverified": "registration_class"
+  },
+  {
+   "key": "uniform_fee",
+   "name": "Uniform age-based fee (passenger car, light truck, SUV, van)",
+   "kind": "age",
+   "source": "ut_dmv_uniform",
+   "unverified": "uniform_fee_table",
+   "schedule": {
+    "any": [
+     {"low": "0", "high": "2", "amount": "150.00"},
+     {"low": "3", "high": "5", "amount": "110.00"},
+     {"low": "6", "high": "8", "amount": "80.00"},
+     {"low": "9", "high": "11", "amount": "50.00"},
+     {"low": "12", "high": null, "amount": "10.00"}
+    ]
+   }
+  },
+  {
+   "key": "driver_education",
+   "name": "Automobile driver education fee",
+   "kind": "flat",
+   "source": "ut_dmv_reg",
+   "amount": "2.50"
+  },
+  {
+   "key": "uninsured_motorist",
+   "name": "Uninsured motorist identification fee",
+   "kind": "flat",
+   "source": "ut_dmv_reg",
+   "amount": "1.00"
+  }
+ ]
+}

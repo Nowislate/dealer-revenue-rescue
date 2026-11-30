@@ -1,0 +1,142 @@
+{
+ "state": "OH",
+ "name": "Ohio",
+ "good_from": "2026-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "new_only",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "upfront_total"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5.75",
+ "state_rate_source": "odt_sut",
+ "local_rates": "county",
+ "local_rates_file": "oh_local_rates.json",
+ "sources": [
+  {
+   "key": "odt_sut",
+   "title": "Ohio Department of Taxation, Sales and Use Tax: the state rate is 5.75%; counties and transit authorities add local tax",
+   "url": "https://tax.ohio.gov/business/sales-and-use-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "odt_finder",
+   "title": "Ohio Department of Taxation, The Finder, County Rate Table by Zip Code (combined state, county and transit rate by county)",
+   "url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "oac_5703_9_36",
+   "title": "Ohio Adm.Code 5703-9-36 (eff. 2024-04-15): \"For used-vehicle sales, sales tax is calculated on the total vehicle price as Ohio law does not allow a deduction from price for the value of a trade-in. For new-vehicle sales, sales tax is calculated by subtracting the applicable trade-in allowance from the total vehicle price\"",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/5703/0/9/5703-9-36_20240415.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "bmv_fees",
+   "title": "Ohio BMV, Fees (last updated 1/5/2026): \"Passenger $36.00\" (excluding the Deputy Registrar fee and permissive tax); \"Permissive tax cannot exceed $30.00 per vehicle\"; \"Plate / Registration Transfer $9.00\" (DR fee included); \"The $18 title fee applies statewide. In some counties, the fee may be $23\"",
+   "url": "https://www.bmv.ohio.gov/doc-fees.aspx",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "bmv_title_by_county",
+   "title": "Ohio BMV, Vehicle Title Fees By County (March 2026): Certificate of Title and Lien Notation with Title Transfer $18.00 in every county except Columbiana, Crawford, Lake and Noble, which charge $23.00",
+   "url": "https://dam.assets.ohio.gov/image/upload/publicsafety.ohio.gov/Vehicle-Title-Fees-by-County.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "bmv_taxing_districts",
+   "title": "Ohio BMV, Taxing District Code Book: each county lists its municipalities and townships with \"Dollar amount represents permissive tax fee to be paid\"; the amount differs between the cities and townships inside one county",
+   "url": "https://dam.assets.ohio.gov/image/upload/publicsafety.ohio.gov/Taxing-District-Code-Book.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "split_counties": "Delaware, Fairfield, Licking, Union and Wood counties have no built-in rate: part of each pays an added transit tax (COTA or TARTA). Type the buyer's rate from The Finder.",
+  "dealer_fee_taxed": "The built-in sheet taxes the dealer's documentary fee. No Ohio source in this table proves it yet.",
+  "rebate": "The built-in sheet taxes the price before the manufacturer's rebate. No Ohio source in this table proves it yet.",
+  "permissive_tax": "Registration adds the local permissive tax (BMV), $0 to $30 a vehicle. It is set by the city or township, not the county (BMV Taxing District Code Book), so it is not built in. Type the amount for the buyer's taxing district. The Deputy Registrar fee is not built in either.",
+  "county_title_fee": "The title and lien notation fees follow the county where the title is issued (BMV title fees by county). The built-in figure uses the buyer's county."
+ },
+ "nuances": [
+  "split_counties",
+  "dealer_fee_taxed",
+  "rebate"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title fee",
+   "kind": "flat",
+   "source": "bmv_title_by_county",
+   "amount": "18.00",
+   "unverified": "county_title_fee",
+   "by_county": {
+    "Columbiana": {
+     "amount": "23.00"
+    },
+    "Crawford": {
+     "amount": "23.00"
+    },
+    "Lake": {
+     "amount": "23.00"
+    },
+    "Noble": {
+     "amount": "23.00"
+    }
+   }
+  },
+  {
+   "key": "lien",
+   "name": "Lien notation with title transfer",
+   "kind": "flat",
+   "source": "bmv_title_by_county",
+   "when": [
+    "financed"
+   ],
+   "amount": "18.00",
+   "unverified": "county_title_fee",
+   "by_county": {
+    "Columbiana": {
+     "amount": "23.00"
+    },
+    "Crawford": {
+     "amount": "23.00"
+    },
+    "Lake": {
+     "amount": "23.00"
+    },
+    "Noble": {
+     "amount": "23.00"
+    }
+   }
+  },
+  {
+   "key": "registration",
+   "name": "Passenger registration, one year",
+   "kind": "flat",
+   "source": "bmv_fees",
+   "when": [
+    "new_plate"
+   ],
+   "amount": "36.00",
+   "unverified": "permissive_tax"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Plate and registration transfer (DR fee included)",
+   "kind": "flat",
+   "source": "bmv_fees",
+   "when": [
+    "plate_transfer"
+   ],
+   "amount": "9.00"
+  }
+ ]
+}

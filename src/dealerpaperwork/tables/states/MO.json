@@ -1,0 +1,105 @@
+{
+ "state": "MO",
+ "name": "Missouri",
+ "good_from": "2026-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4.225",
+ "state_rate_source": "mo_buying",
+ "local_rates": "place",
+ "local_rates_file": "mo_local_rates.json",
+ "zip_areas_file": "mo_zip_areas.json",
+ "sources": [
+  {
+   "key": "mo_buying",
+   "title": "Missouri DOR, Buying a Vehicle: \"State sales tax of 4.225 percent, plus your local sales tax on the purchase price, less trade-in allowance, if any\"; \"$8.50 title fee\"; \"$9 title processing fee\"; \"You have 30 days from the date of purchase to title and pay sales tax\"",
+   "url": "https://dor.mo.gov/motor-vehicle/titling-registration/buying-vehicle.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsmo_144_069",
+   "title": "RSMo 144.069: \"All sales taxes associated with the titling of motor vehicles ... shall be imposed at the rate in effect at the location of the address of the owner thereof ... and all applicable sales taxes levied by any political subdivision shall be collected and remitted ... by the state department of revenue\"",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=144.069",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsmo_144_025",
+   "title": "RSMo 144.025.1: tax \"shall be computed only on that portion of the purchase price which exceeds the actual allowance made for the article or articles traded in\"; a rebate \"from the seller or manufacturer\" also comes off; annotation (Kehlenbrink v. Director of Revenue, 2019): \"the sale proceeds of only one vehicle\" count as a credit",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=144.025",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mo_matrix",
+   "title": "Missouri DOR Audit Services, New and Used Motor Vehicle Dealerships Tax Matrix (effective 10-24-2022): \"Documentation fee - Taxable\"; \"Separately stated fees, which include etching service, extended warranty, vehicle service contract ... - Exempt\"; \"Titling fee - Exempt\", \"Registration & renewal fee - Exempt\"",
+   "url": "https://dor.mo.gov/taxation/business/documents/NewandUsedMotorVehicleDearlerships_000.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mo_rate_files",
+   "title": "Missouri DOR, Q4 2026 jurisdiction and total rate file and boundary database (every address range, ZIP+4 and ZIP to its jurisdiction code)",
+   "url": "https://dor.mo.gov/taxation/business/tax-types/sales-use/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsmo_301_190",
+   "title": "RSMo 301.190.5: \"The fee for each original certificate so issued shall be eight dollars and fifty cents\"",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=301.190",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsmo_136_055",
+   "title": "RSMo 136.055.1: processing fees of nine dollars for each application or transfer of title and for each one-year registration",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=136.055",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsmo_301_140",
+   "title": "RSMo 301.140: a plate moves to the owner's next vehicle on a \"transfer fee of two dollars\", plus the difference when the new vehicle has more taxable horsepower",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=301.140",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mo_fees",
+   "title": "Missouri DOR, Motor Vehicle Fees: passenger registration by taxable horsepower, one year $18.25 (under 12 HP) to $51.25 (72 HP and over)",
+   "url": "https://dor.mo.gov/motor-vehicle/titling-registration/fees.html",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "buyer_pays_at_license_office": "Missouri buyers pay the state and local sales tax at the license office when they title the car, not to the dealer (RSMo 144.069, DOR). A dealer collects it only with DOR's authority (RSMo 144.070.10). The figure here is what the buyer will owe.",
+  "trade_conditions": "Missouri's trade-in credit counts the sale proceeds of only one vehicle (Kehlenbrink, 2019), needs a bill of sale or record of the allowance, and the trade must be one on which tax was paid or which was exempt. A vehicle the buyer sells privately within 180 days before or after earns the credit at the license office (RSMo 144.025).",
+  "rebate": "A rebate from the seller or manufacturer comes off the taxed price when the bill of sale shows it (RSMo 144.025.1).",
+  "gap": "The DOR matrix exempts separately stated service contracts and similar products but does not name GAP. The built-in sheet leaves all optional products untaxed.",
+  "registration_by_horsepower": "Missouri registration is by taxable horsepower ($18.25 to $51.25 a year; DOR's page is $0.25 a tier above the statute's figures). The deal does not carry horsepower, so registration is not built in. Type it from the DOR fee page.",
+  "registration_processing_term": "The registration processing fee is $9 for a one-year registration and $18 for two years. The built-in figure is one year.",
+  "plate_transfer_difference": "A plate moved to a vehicle with more taxable horsepower also pays the difference in registration.",
+  "zip_crossing": "Most Missouri ZIPs hold several jurisdictions with different district taxes. Each area name carries DOR's jurisdiction code; pick the one for the buyer's street address."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "buyer_pays_at_license_office",
+  "rebate",
+  "gap",
+  "registration_by_horsepower",
+  "zip_crossing"
+ ],
+ "fees": [
+  {"key": "title", "name": "Title fee", "kind": "flat", "amount": "8.50", "source": "rsmo_301_190"},
+  {"key": "title_processing", "name": "Title processing fee", "kind": "flat", "amount": "9.00", "source": "rsmo_136_055"},
+  {"key": "registration_processing", "name": "Registration processing fee (one year)", "kind": "flat", "amount": "9.00", "source": "rsmo_136_055", "unverified": "registration_processing_term"},
+  {"key": "plate_transfer", "name": "Plate transfer fee", "kind": "flat", "amount": "2.00", "when": ["plate_transfer"], "source": "rsmo_301_140", "unverified": "plate_transfer_difference"}
+ ]
+}

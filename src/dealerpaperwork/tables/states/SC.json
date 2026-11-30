@@ -1,0 +1,77 @@
+{
+ "state": "SC",
+ "name": "South Carolina",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "max_tax": "500",
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5",
+ "state_rate_source": "sc_code_56_3_627",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "sc_code_56_3_627",
+   "title": "S.C. Code § 56-3-627(B), Infrastructure maintenance fee: \"If upon purchasing or leasing the item from a dealer, the owner or lessee first registers the item in this State, then the fee equals five percent, not to exceed five hundred dollars, of the gross proceeds of sales, or sales price, as those terms are defined in Chapter 36, Title 12\"; the dealer \"must collect the fee\"",
+   "url": "https://www.scstatehouse.gov/code/t56c003.php",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sc_code_12_36_90",
+   "title": "S.C. Code § 12-36-90(2), \"Gross proceeds of sales\" does not include \"(a) a cash discount allowed and taken on sales\" or \"(c) the value allowed for secondhand property transferred to the vendor as a trade-in\"",
+   "url": "https://www.scstatehouse.gov/code/t12c036.php",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "scdmv_fees",
+   "title": "SCDMV, Fees: \"Title ... $15\"; \"Most passenger cars $40\"; \"Hybrids $60 + registration fee\"; \"Electric vehicles $120 + registration fee\"; \"Infrastructure Maintenance Fee (IMF) 5% of the purchase price, but no more than $500\"; \"The majority of registration fees (not including title fees or IMF) above are paid once every two years or 'biennially.'\"; people 64 pay $38, 65 or older or with a disability $36",
+   "url": "https://www.dmv.sc.gov/fees",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "rebate": "South Carolina leaves a cash discount and the trade-in out of the fee's base. A manufacturer rebate is not named; the app figures the fee before the rebate.",
+  "trade_secondhand": "The trade-in credit is the value allowed for secondhand property traded to the dealer (§ 12-36-90). The $500 cap still applies after the trade.",
+  "dealer_fee_in_price": "The app counts the dealer's doc fee and add-ons in the gross proceeds.",
+  "registration_term": "The $40 passenger registration is for two years. Owners 64 pay $38, and 65 or older or with a disability pay $36.",
+  "hybrid_ev": "Hybrids owe $60 and electric vehicles $120 on top of the registration fee. The deal does not say the fuel type yet."
+ },
+ "trade_nuances": [
+  "trade_secondhand"
+ ],
+ "nuances": [
+  "rebate",
+  "dealer_fee_in_price",
+  "hybrid_ev"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "scdmv_fees"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, passenger car, two years",
+   "kind": "flat",
+   "amount": "40.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "scdmv_fees",
+   "unverified": "registration_term"
+  }
+ ]
+}

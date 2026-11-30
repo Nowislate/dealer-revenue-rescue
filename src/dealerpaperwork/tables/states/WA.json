@@ -1,0 +1,264 @@
+{
+ "state": "WA",
+ "name": "Washington",
+ "good_from": "2026-10-01",
+ "good_through": "2027-03-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "products"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "7.0",
+ "state_rate_source": "rcw_82_08_020",
+ "local_rates": "place",
+ "local_rates_file": "wa_local_rates.json",
+ "zip_areas_file": "wa_zip_areas.json",
+ "sources": [
+  {
+   "key": "rcw_82_08_020",
+   "title": "RCW 82.08.020(1): \"a tax equal to six and five-tenths percent of the selling price on each retail sale\"; (3): \"an additional tax of five-tenths of one percent of the selling price on each retail sale of a motor vehicle\"",
+   "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=82.08.020",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_mv_tax",
+   "title": "Washington DOR, Motor vehicle sales/use tax: \"Effective Jan. 1, 2026, the rate is 0.5% (0.005)\"; not subject to it: \"Sales of maintenance agreements and warranties by dealers and other third parties\"",
+   "url": "https://dor.wa.gov/taxes-rates/other-taxes/motor-vehicle-salesuse-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wac_458_20_145",
+   "title": "WAC 458-20-145(301), Example 21: \"Ben, a Federal Way purchaser, buys a car from a dealer in Fife ... Conclusion: The seller must source the sale to Fife, the dealer's location from which the car was delivered.\"",
+   "url": "https://app.leg.wa.gov/wac/default.aspx?cite=458-20-145",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_mv_rates",
+   "title": "Washington DOR, Car Dealers and Leasing Companies Local Sales & Use Tax Rates, effective October 1 - December 31, 2026 and January 1 - March 31, 2027: vehicle local rates without the public safety tax (RCW 82.14.450(4))",
+   "url": "https://dor.wa.gov/taxes-rates/sales-use-tax-rates/local-sales-use-tax/local-sales-use-tax-rate-history-motor-vehicle-sales-or-leases",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_trade",
+   "title": "Washington DOR, Auto dealers: Trade-ins: \"More than one trade-in is allowed, if the property fits the same generic classification as the item sold\"; \"Cash back to the customer for all or a part of the trade-in value does not constitute a trade-in for tax reduction\"",
+   "url": "https://dor.wa.gov/education/industry-guides/auto-dealers/trade-ins",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_rebates",
+   "title": "Washington DOR, Auto dealers: Discounts and rebates: \"Rebates from the manufacturer or distributor are part of the selling price of the vehicle. The amount of the rebate may not be deducted from the selling price before retail sales tax is charged\"",
+   "url": "https://dor.wa.gov/education/industry-guides/auto-dealers/discountsrebates",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_misc",
+   "title": "Washington DOR, Auto dealers: Miscellaneous: \"Effective July 1, 2022, a dealer can charge up to $200. Document service fees are not subject to sales tax.\"",
+   "url": "https://dor.wa.gov/education/industry-guides/auto-dealers/miscellaneous",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_warranties",
+   "title": "Washington DOR, Auto dealers: Warranties: \"A separate charge for an extended warranty sold to a consumer is subject to the Retailing B&O and retail sales taxes\"",
+   "url": "https://dor.wa.gov/education/industry-guides/auto-dealers/warranties",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_luxury",
+   "title": "Washington DOR, Luxury motor vehicle tax: \"Starting Jan. 1, 2026, it is an 8% tax on the sale or lease of a new or used motor vehicle priced at more than $100,000\"; deduction \"July 1, 2026 – June 30, 2027 $102,000\"",
+   "url": "https://dor.wa.gov/taxes-rates/other-taxes/luxury-motor-vehicle-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rcw_46_17",
+   "title": "Chapter 46.17 RCW (certified 7/15/2026): 46.17.100 \"Through December 31, 2036, the fee is $40 upon the execution of a retail sale or lease agreement\" by a dealer; 46.17.005 \"$6 filing fee\" for registration and \"$6.50 filing fee\" for title; 46.17.015 \"25 cent license plate technology fee\"; 46.17.025 license service fee; 46.17.110 \"six dollar and fifty cent emergency medical services fee\" on \"All retail sales or leases of any new or used motor vehicles\"; 46.17.200 \"for each license plate\": \"Original issue $50.00\", \"Reflectivity $2.00\", and \"A $10 license plate transfer fee\"; 46.17.350 auto license fee $30.00; 46.17.365 weight fee by scale weight \"4,000 pounds $35.00\", \"6,000 pounds $65.00\", \"8,000 pounds $82.50\", \"16,000 pounds and over $96.00\", rounded \"to the next highest weight\"; 46.17.355 trucks by declared gross weight, \"In lieu of\" the 46.17.350 fee: 4,000 lb $53.00, 6,000 $80.00, 8,000 $110.00, 10,000 $140.00, 12,000 $147.85, \"adjusted annually\"",
+   "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2046%20%20TITLE/RCW%20%2046%20.%2017%20%20CHAPTER/RCW%20%2046%20.%2017%20%20COMBINEDCHAPTER.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dol_fees",
+   "title": "Washington DOL, vehicle fees: \"Title - Application for a certificate of title for a dealership sale $40\"; \"Filing fee ... $12.50 for title with registration\"; \"Service fees $11 for registration $18 for title transactions $29 for title with registration\"; \"A $10 additional weight fee will be applied to ... All vehicles subject to motor vehicle weight fees including passenger vehicles\"",
+   "url": "https://dol.wa.gov/node/273",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "dealer_area": "Washington taxes a dealer's sale at the dealership's local rate, even when the car is delivered to the buyer (WAC 458-20-145, Example 21). The store names its own location code at setup. Vehicles use DOR's car dealer rates, which leave out the public safety tax.",
+  "luxury_tax": "An 8% luxury tax applies when the price is over $102,000 (July 1, 2026 to June 30, 2027). It is figured on the selling price plus the trade, less $102,000. It is not built in.",
+  "warranty_add_on": "Extended warranties and service contracts pay the 6.5% state tax and local tax but not the 0.5% vehicle add-on. The built-in sheet taxes optional products at the full 7%. GAP is not named in DOR's guide.",
+  "trade_conditions": "Washington's trade credit has no cap and more than one trade may count. The trade's value must be on the agreement; a payoff does not reduce it, and cash back to the buyer cancels that part of the credit. Credit above the price is limited to the price.",
+  "rebate_taxed": "A manufacturer or distributor rebate does not lower the taxed price; a dealer rebate is a discount and does.",
+  "service_fee": "DOL lists a $29 service fee for a title with registration. RCW 46.17.040 names $18 for title changes and $11 for registration. The built-in figure is DOL's.",
+  "truck_license_adjustment": "A truck's license fee is set by declared gross weight and rises each July 1 by RCW 46.17.355(8). DOL prints no current table, so the built-in figures are the statute's base amounts. The declared gross weight covers the truck plus its heaviest load.",
+  "additional_weight_fee": "DOL charges a $10 additional weight fee on passenger vehicles and on trucks up to 12,000 lb. The statute names it only for trucks (RCW 46.17.355(7)).",
+  "rta_mvet": "Buyers inside the Sound Transit district (parts of King, Pierce and Snohomish counties) pay a regional transit excise tax at registration: 1.1% of the depreciated MSRP, by the buyer's address. It is not built in.",
+  "arbitration_fee": "A new vehicle may also carry the $3 new motor vehicle arbitration fee (RCW 19.118). It is not built in."
+ },
+ "nuances": [
+  "dealer_area",
+  "luxury_tax",
+  "warranty_add_on",
+  "rebate_taxed",
+  "rta_mvet",
+  "arbitration_fee"
+ ],
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee (dealer sale)",
+   "kind": "flat",
+   "amount": "40.00",
+   "source": "rcw_46_17"
+  },
+  {
+   "key": "filing",
+   "name": "Filing fees (title and registration)",
+   "kind": "flat",
+   "amount": "12.50",
+   "source": "dol_fees"
+  },
+  {
+   "key": "service",
+   "name": "Service fee (title with registration)",
+   "kind": "flat",
+   "amount": "29.00",
+   "source": "dol_fees",
+   "unverified": "service_fee"
+  },
+  {
+   "key": "license",
+   "name": "License fee",
+   "kind": "weight",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "amount": "30.00"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "4000",
+      "amount": "53.00"
+     },
+     {
+      "low": "4000.01",
+      "high": "6000",
+      "amount": "80.00"
+     },
+     {
+      "low": "6000.01",
+      "high": "8000",
+      "amount": "110.00"
+     },
+     {
+      "low": "8000.01",
+      "high": "10000",
+      "amount": "140.00"
+     },
+     {
+      "low": "10000.01",
+      "high": "12000",
+      "amount": "147.85"
+     }
+    ]
+   },
+   "source": "rcw_46_17",
+   "unverified": "truck_license_adjustment"
+  },
+  {
+   "key": "weight",
+   "name": "Motor vehicle weight fee",
+   "kind": "weight",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "high": "4000",
+      "amount": "35.00"
+     },
+     {
+      "low": "4000.01",
+      "high": "6000",
+      "amount": "65.00"
+     },
+     {
+      "low": "6000.01",
+      "high": "8000",
+      "amount": "82.50"
+     },
+     {
+      "low": "8000.01",
+      "amount": "96.00"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "amount": "0.00"
+     }
+    ]
+   },
+   "source": "rcw_46_17"
+  },
+  {
+   "key": "additional_weight",
+   "name": "Additional weight fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "source": "dol_fees",
+   "unverified": "additional_weight_fee"
+  },
+  {
+   "key": "plates",
+   "name": "License plates (two, with reflectivity)",
+   "kind": "flat",
+   "amount": "104.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "rcw_46_17"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "License plate transfer fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "rcw_46_17"
+  },
+  {
+   "key": "plate_technology",
+   "name": "License plate technology fee",
+   "kind": "flat",
+   "amount": "0.25",
+   "source": "rcw_46_17"
+  },
+  {
+   "key": "license_service",
+   "name": "License service fee",
+   "kind": "flat",
+   "amount": "0.75",
+   "source": "rcw_46_17"
+  },
+  {
+   "key": "ems",
+   "name": "Emergency medical services fee",
+   "kind": "flat",
+   "amount": "6.50",
+   "source": "rcw_46_17"
+  }
+ ]
+}

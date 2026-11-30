@@ -36,6 +36,7 @@ from typing import Optional, Union
 from .deal_flow import DEFAULT_DEALS_DIR, DealSession
 from .models import Buyer, TradeIn, Vehicle
 from .presets import Preset
+from .zip_preset_deal import store_state
 
 DEFAULT_DRILL_RUNS_PATH = Path("data") / "drill_runs.json"
 
@@ -96,7 +97,7 @@ def start_drill(
             full_name=SAMPLE_BUYER_NAME,
             street_address="100 Sample Street",
             city="Sample City",
-            state="FL",
+            state=store_state(preset_obj),
             zip_code="00000",
             residence_county=_fixture_county(preset_obj),
         )

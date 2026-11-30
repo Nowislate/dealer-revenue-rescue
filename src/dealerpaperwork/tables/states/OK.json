@@ -1,0 +1,170 @@
+{
+ "state": "OK",
+ "name": "Oklahoma",
+ "good_from": "2023-11-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "trade_credit_rate": "0.0125",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4.5",
+ "state_rate_source": "ok_sb984",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "ok_excise",
+   "title": "Oklahoma 68 O.S. 2103 (as printed in Engrossed HB 1604, 2025, which restates the section): \"The excise tax for new vehicles shall be levied at three and one-fourth percent (3 1/4%) of the value of each new vehicle\"; used vehicles: \"Twenty Dollars ($20.00) on the first One Thousand Five Hundred Dollars ($1,500.00) or less of value of such vehicle, and three and one-fourth percent (3 1/4%) of the remaining value\"; \"the amount collected shall be rounded to the nearest dollar\"",
+   "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB1604%20ENGR.PDF",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ok_otc60",
+   "title": "Oklahoma Tax Commission, OAC 710:60-7-1 (Motor Vehicle Excise Tax, taxable value; now Service Oklahoma 260:135-7-242): \"the actual sales price of a vehicle excluding any consideration given for a trade-in\"; \"No consideration for a vehicle trade-in, either debit or credit, is to be included\"; \"It is not to include any fee ... related to a service provided by the seller ... (i.e. documentary fee; financing fee; insurance coverage fee; maintenance agreement fee)\"; 710:60-7-2: a new vehicle sold by a dealer for the first time is always assessed the new vehicle rate",
+   "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/motor-vehicle-policy/Chapter60-MotorVehicles.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ok_sb984",
+   "title": "Oklahoma SB 984 (2023), enrolled, amending 68 O.S. 1355 and 1404, effective November 1, 2023: motor vehicles on which the excise tax is paid are taxed at \"one and twenty-five-hundredths percent (1.25%) of the gross receipts\"; \"if the sale of a motor vehicle includes a trade-in, gross receipts shall be calculated based only on the difference between the value of the trade-in vehicle and the actual sales price\"; \"the sale of motor vehicles shall not be subject to any sales and use taxes levied by cities, counties, or other jurisdictions\"; Service Oklahoma SOP G.02 (3-18-2025) lists \"Excise Tax 3.25%\" and \"Sales Tax 1.25% of the actual purchase price\"",
+   "url": "https://www.oklegislature.gov/cf_pdf/2023-24%20ENR/SB/SB984%20ENR.PDF",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ok_tax_rule",
+   "title": "Oklahoma Tax Commission rule 710:65-19-215(d), as proposed for amendment (notice of rulemaking, comment period to January 6, 2026): \"If the transaction includes a trade-in, the taxable gross receipts shall be calculated on the difference between the actual sales price of the purchased vehicle and the value of the trade-in vehicle\"; the rule summary says the amendment reflects SB 984 (2023); the current rule text still reads \"before any credit or discount is allowed for a vehicle trade-in\"",
+   "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/notices/Chapter-65-NRI-Rules-RIS.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ok_fees",
+   "title": "Service Oklahoma, Fees: standard vehicle full-year registration \"1st - 4th year $96.00; 5th - 8th year $86.00; 9th - 12th year $66.00; 13th - 16th year $46.00; 17th year + $26.00\"; additional initial registration fees \"Vehicle Title Fee $11.00; Transfer Fee $17.00; Insurance Fee $1.50; VIN Inspection Fee $4.00; Tire Tax varies by vehicle\"",
+   "url": "https://oklahoma.gov/service/all-services/auto-vehicle/fees.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ok_sop",
+   "title": "Service Oklahoma SOP G.02, Title Transfers (effective 3-18-2025), Appendix B, Standard Fees: \"Title Fee $11.00; Transfer Fee $17.00; Lien Filing $10.00; HB1357 $3.00; Insurance $1.50; Waste Tire Auto: $2.90 per tire; Auto Rim Size over 19.5 inches: $5.50 per tire\"; registration \"will vary based on the model year of the vehicle and the assignment date on the title\"",
+   "url": "https://oklahoma.gov/content/dam/service-oklahoma/intranet/job-resources/sops/g--motor-vehicles/G.02%20-%20Title%20Transfers.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_two_taxes": "Oklahoma charges two taxes on a vehicle with different trade-in rules. The 3.25% excise tax gets no trade-in credit (rule 260:135-7-242). The 1.25% sales tax is figured on the price minus the trade-in (SB 984, effective November 1, 2023). The table taxes the whole price at 4.5% and takes the trade-in credit off the 1.25% part only. The Tax Commission's own rule text still reads the older way (see rule_conflict); confirm the store figures the sales tax after the trade-in.",
+  "used_excise": "A used vehicle's excise tax is $20 on the first $1,500 of value plus 3.25% of the rest, which is 3.25% of the value minus $28.75. The built-in table taxes every vehicle at 3.25% excise plus 1.25% sales tax, so a used vehicle worth $1,500 or more is taxed $28.75 too high. The certifier overrides the tax on a used vehicle.",
+  "excise_rounding": "Oklahoma rounds the excise tax to the nearest dollar. The engine figures to the cent, so the excise part can differ by up to 50 cents.",
+  "price_range_rule": "The price used must be within 20% of the average retail value in the reference book the state prescribes (the state sets a taxable value if it is not). The engine taxes the selling price.",
+  "doc_fee": "The excise tax leaves out a documentary fee. The sales tax rule text read here does not say how the fee is treated; the table leaves the dealer fee out of both. Confirm with the Tax Commission if the store's fee is taxed as a sale.",
+  "rebate": "The sources read do not say whether a manufacturer rebate lowers the price taxed. The table does not take it off.",
+  "rule_conflict": "The Tax Commission's own sales tax rule text (710:65-19-215(d)) still says \"before any credit or discount is allowed for a vehicle trade-in\" while SB 984 (2023), the newer statute, allows the trade-in. The table follows the statute.",
+  "reg_year": "Registration is $96 for the 1st to 4th year, then steps down. Service Oklahoma counts the year by model year and the title assignment date; the table counts the deal year minus the model year (0 to 3 is the first four years).",
+  "transfer_fee_new": "The $17 transfer fee is listed with the standard title fees. The sources read do not say whether it is charged on a new vehicle with an MSO. The table charges it on every deal.",
+  "hb1357": "A $3.00 \"HB1357\" fee is on the Service Oklahoma standard fee list. The sources read do not say what it covers or when it is waived.",
+  "tire_count": "The waste tire fee is $2.90 per tire ($5.50 per tire with a rim over 19.5 inches). The table charges four tires at $2.90 ($11.60). Change it if the vehicle has other tires.",
+  "lease_not_built": "Leases of 12 months or more are exempt from sales tax when the owner paid the excise tax (68 O.S. 1355). Who pays and on what is not built in this table."
+ },
+ "trade_nuances": [
+  "trade_two_taxes",
+  "rule_conflict"
+ ],
+ "nuances": [
+  "used_excise",
+  "excise_rounding",
+  "price_range_rule",
+  "doc_fee",
+  "rebate"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Vehicle title fee",
+   "kind": "flat",
+   "amount": "11.00",
+   "source": "ok_fees"
+  },
+  {
+   "key": "transfer",
+   "name": "Transfer fee",
+   "kind": "flat",
+   "amount": "17.00",
+   "source": "ok_fees",
+   "unverified": "transfer_fee_new"
+  },
+  {
+   "key": "lien",
+   "name": "Lien filing fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "financed"
+   ],
+   "source": "ok_sop"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, full year (by vehicle age: 1st to 4th year $96)",
+   "kind": "age",
+   "source": "ok_fees",
+   "unverified": "reg_year",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "3",
+      "amount": "96.00"
+     },
+     {
+      "low": "4",
+      "high": "7",
+      "amount": "86.00"
+     },
+     {
+      "low": "8",
+      "high": "11",
+      "amount": "66.00"
+     },
+     {
+      "low": "12",
+      "high": "15",
+      "amount": "46.00"
+     },
+     {
+      "low": "16",
+      "high": null,
+      "amount": "26.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "insurance",
+   "name": "Insurance verification fee",
+   "kind": "flat",
+   "amount": "1.50",
+   "source": "ok_fees"
+  },
+  {
+   "key": "hb1357",
+   "name": "HB1357 fee",
+   "kind": "flat",
+   "amount": "3.00",
+   "source": "ok_sop",
+   "unverified": "hb1357"
+  },
+  {
+   "key": "waste_tire",
+   "name": "Waste tire fee (four tires at $2.90)",
+   "kind": "flat",
+   "amount": "11.60",
+   "source": "ok_sop",
+   "unverified": "tire_count"
+  }
+ ]
+}

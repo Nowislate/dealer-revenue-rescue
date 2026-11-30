@@ -1,0 +1,88 @@
+{
+ "state": "KY",
+ "name": "Kentucky",
+ "good_from": "2025-06-28",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6",
+ "state_rate_source": "krs_138_460",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "krs_138_460",
+   "title": "KRS 138.460(1): \"A tax levied upon its retail price at the rate of six percent (6%) shall be paid on the use in this state of every motor vehicle\"",
+   "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=44482",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_mvut_guide",
+   "title": "Kentucky Department of Revenue, Motor Vehicle Usage Tax (2025) clerk guide: new vehicles, \"The value of the purchased motor vehicle offered for registration and the value of the vehicle offered in trade shall be attested to in a notarized affidavit\"; without one, \"retail price shall be 90% of manufacturer's suggested retail price (MSRP)\"; \"Rebates cannot be deducted from MSRP\"; trade-ins: \"must be presented at time of purchase\", a trade not on a Kentucky title counts if \"registered in the purchaser's name\", \"Vehicles that are leased and not in an individual name do not qualify\", \"There is no statutory limit to the number of trades allowed\"; used vehicles: total consideration less the trade, \"provided that the selling price is not less than fifty percent (50%) of the difference\" in trade-in values; example: $20,000 new vehicle with a $5,000 trade, tax $900",
+   "url": "https://revenue.ky.gov/ClerkNetwork/Documents/Motor%20Vehicle%20Usage%20Tax%20(2025).pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "clerk_fees",
+   "title": "McCracken County Clerk (Kentucky), New Vehicle: \"A 6% Kentucky road usage tax will be collected on purchase price\"; FEES \"$21.00 Plate fee\" (\"License fee is pro-rated to customers birth month\"), \"$22.00 Lien filing fee, if applicable\", \"$ 9.00 Title fee\", \"$ 2.00 Clerk notarization fee\"",
+   "url": "https://mccrackencountyclerk.ky.gov/motor/new-vehicle/",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "affidavit": "Kentucky taxes a new vehicle on the price and trade in a notarized affidavit signed by buyer and seller. Without the affidavit, the tax is on 90% of MSRP with the trade at book value.",
+  "used_floor": "A used vehicle's taxable price may not be less than half the difference between the book trade-in values of the vehicle bought and the vehicle traded. Check the floor on a used deal priced well under book.",
+  "trade_conditions": "The trade must be a motor vehicle presented at the time of purchase and registered in the buyer's name; a leased vehicle not in an individual's name does not count. Kentucky sets no limit on the number of trades.",
+  "dealer_fee_in_price": "Kentucky taxes the total consideration. The app counts the dealer's doc fee and add-ons in it.",
+  "plate_prorated": "The $21 plate fee is pro-rated to the buyer's birth month, so the first registration may differ.",
+  "clerk_extras": "The clerk may add a $2 notarization fee, and a lien statement dated more than 20 to 30 days before filing owes a $2 penalty."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "affidavit",
+  "used_floor",
+  "dealer_fee_in_price",
+  "clerk_extras"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "9.00",
+   "source": "clerk_fees"
+  },
+  {
+   "key": "lien",
+   "name": "Lien filing fee",
+   "kind": "flat",
+   "amount": "22.00",
+   "when": [
+    "financed"
+   ],
+   "source": "clerk_fees"
+  },
+  {
+   "key": "registration",
+   "name": "Plate fee (registration)",
+   "kind": "flat",
+   "amount": "21.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "clerk_fees",
+   "unverified": "plate_prorated"
+  }
+ ]
+}

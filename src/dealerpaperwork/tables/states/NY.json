@@ -1,0 +1,1100 @@
+{
+ "state": "NY",
+ "name": "New York",
+ "good_from": "2025-03-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "products"
+  ],
+  "lease_tax": "upfront_total"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4",
+ "state_rate_source": "nys_pub718",
+ "local_rates": "county",
+ "local_rates_file": "ny_local_rates.json",
+ "sources": [
+  {
+   "key": "nys_pub718",
+   "title": "New York State Department of Taxation and Finance, Publication 718 (2/25), Sales and Use Tax Rates by Jurisdiction, effective March 1, 2025: \"New York State only 4\"; combined state and local rate by county and city",
+   "url": "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nys_tb_st_590",
+   "title": "NYS Tax Bulletin TB-ST-590, Motor Vehicles and Boats: \"a special rule applies to sales (including leases) of motor vehicles, vessels, and trailers, which provides that the sales tax is imposed based on the tax rate in effect where the purchaser resides\"",
+   "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/motor_vehicles_and_boats.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nys_pub838",
+   "title": "NYS Publication 838, A Dealer's Guide to Sales Tax: the amount subject to tax includes \"warranty fees\" and \"dealer-installed optional equipment and accessories\" and a manufacturer's \"customer factory rebate\"; it does not include \"any trade-in allowance\", \"any charge for gap insurance if the charge is reasonable and separately stated\", \"certain documentation fees\" or \"any fees imposed by the DMV\". Trade-ins: deductible \"but only if the motor vehicle ... taken in trade is intended to be resold\". Long-term leases: tax on \"the total amount due for the entire lease period\" at inception",
+   "url": "https://www.tax.ny.gov/pdf/publications/sales/pub838.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nydmv_pv_fees",
+   "title": "NYS DMV, Passenger Vehicle Registration Fees, Use Taxes and Supplemental Fees: the 2-year fee by vehicle weight (0000 - 1,650 lbs. $26.00 through 6,951 lbs. or more $140.00); \"There is a minimum 2-year fee of $32.50 for a vehicle that has 6 or more cylinders, or for an electric vehicle\"; vehicle plates ($25.00); title certificate fee of $50.00; county use tax and the Supplemental MCTD Fee, $50 for 2 years",
+   "url": "https://dmv.ny.gov/node/6046",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nydmv_estimate",
+   "title": "NYS DMV, Estimate Registration Fees and Taxes: \"vehicle plate fee - $25 for standard plates\"; \"If you transfer the registration and plates from another vehicle, you don't need to pay the plate fees or MCTD fee\"",
+   "url": "https://dmv.ny.gov/registration/how-estimate-registration-fees-and-taxes",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nydmv_lien",
+   "title": "NYS DMV, Add or remove a lienholder: \"The lien filing fee is $5.00 per lien filed and is paid by the lender.\"",
+   "url": "https://dmv.ny.gov/titles/add-or-remove-a-lienholder",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nydmv_use_tax",
+   "title": "NY DMV, Passenger Vehicle Registration Fees, Use Taxes and Supplemental Fees: New York City counties (Bronx, Kings, New York, Queens, Richmond) \"Vehicle use tax - $30 for two years\", \"Supplemental MCTD fee - $50 for two years\"; County Use Tax Chart for Counties Outside of New York City, by weight \"3,500 lbs. or less\" and \"3,501 lbs. or more\": most listed counties \"$10 for 2 years\" and \"$20 for 2 years\"; Nassau \"All weights\" $30; Suffolk and Westchester $30 and $60; Orange and Rockland the MCTD fee only",
+   "url": "https://dmv.ny.gov/node/6046",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "New York deducts a trade-in only when the dealer means to resell the trade, even to a scrap yard (Publication 838).",
+  "gap_not_taxed": "The built-in sheet taxes optional products because service contracts are taxed. GAP is not taxed when its charge is reasonable and separately stated (Publication 838): take GAP out of the taxed products.",
+  "minimum_fee": "The two-year registration fee is at least $32.50 for a vehicle with 6 or more cylinders, or an electric vehicle (DMV). The deal does not say the cylinders yet, so a light car's figure may be low.",
+  "registration_transfer": "A buyer who transfers a registration and plates pays no plate or MCTD fee and may transfer the registration fee (DMV). No transfer fee is built in.",
+  "westchester": "Westchester County has no built-in rate: Yonkers residents pay 8 7/8% combined and the rest of the county 8 3/8% (Publication 718). Type the buyer's rate.",
+  "passenger_only": "The built-in registration chart is for passenger vehicles. Commercial plates use another chart.",
+  "use_tax_county": "The county use tax and the MCTD fee are set by the county where the buyer lives or has a business (DMV). A county not on the DMV chart has no use tax. A buyer exempt from a county's use tax files form UT-11C (UT-11 in New York City); override the line to $0."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "gap_not_taxed",
+  "westchester"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title certificate fee",
+   "kind": "flat",
+   "source": "nydmv_pv_fees",
+   "amount": "50.00"
+  },
+  {
+   "key": "plate",
+   "name": "Vehicle plate fee (standard plates)",
+   "kind": "flat",
+   "source": "nydmv_estimate",
+   "when": [
+    "new_plate"
+   ],
+   "amount": "25.00",
+   "unverified": "registration_transfer"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, two years (passenger vehicle by weight)",
+   "kind": "weight",
+   "source": "nydmv_pv_fees",
+   "when": [
+    "new_plate"
+   ],
+   "unverified": "minimum_fee",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "1650",
+      "amount": "26.00"
+     },
+     {
+      "low": "1651",
+      "high": "1750",
+      "amount": "27.50"
+     },
+     {
+      "low": "1751",
+      "high": "1850",
+      "amount": "29.00"
+     },
+     {
+      "low": "1851",
+      "high": "1950",
+      "amount": "31.00"
+     },
+     {
+      "low": "1951",
+      "high": "2050",
+      "amount": "32.50"
+     },
+     {
+      "low": "2051",
+      "high": "2150",
+      "amount": "34.00"
+     },
+     {
+      "low": "2151",
+      "high": "2250",
+      "amount": "35.50"
+     },
+     {
+      "low": "2251",
+      "high": "2350",
+      "amount": "37.50"
+     },
+     {
+      "low": "2351",
+      "high": "2450",
+      "amount": "39.00"
+     },
+     {
+      "low": "2451",
+      "high": "2550",
+      "amount": "40.50"
+     },
+     {
+      "low": "2551",
+      "high": "2650",
+      "amount": "42.00"
+     },
+     {
+      "low": "2651",
+      "high": "2750",
+      "amount": "43.50"
+     },
+     {
+      "low": "2751",
+      "high": "2850",
+      "amount": "45.50"
+     },
+     {
+      "low": "2851",
+      "high": "2950",
+      "amount": "47.00"
+     },
+     {
+      "low": "2951",
+      "high": "3050",
+      "amount": "48.50"
+     },
+     {
+      "low": "3051",
+      "high": "3150",
+      "amount": "50.00"
+     },
+     {
+      "low": "3151",
+      "high": "3250",
+      "amount": "52.00"
+     },
+     {
+      "low": "3251",
+      "high": "3350",
+      "amount": "53.50"
+     },
+     {
+      "low": "3351",
+      "high": "3450",
+      "amount": "55.00"
+     },
+     {
+      "low": "3451",
+      "high": "3550",
+      "amount": "56.50"
+     },
+     {
+      "low": "3551",
+      "high": "3650",
+      "amount": "59.00"
+     },
+     {
+      "low": "3651",
+      "high": "3750",
+      "amount": "61.50"
+     },
+     {
+      "low": "3751",
+      "high": "3850",
+      "amount": "64.00"
+     },
+     {
+      "low": "3851",
+      "high": "3950",
+      "amount": "66.50"
+     },
+     {
+      "low": "3951",
+      "high": "4050",
+      "amount": "69.00"
+     },
+     {
+      "low": "4051",
+      "high": "4150",
+      "amount": "71.00"
+     },
+     {
+      "low": "4151",
+      "high": "4250",
+      "amount": "73.50"
+     },
+     {
+      "low": "4251",
+      "high": "4350",
+      "amount": "76.00"
+     },
+     {
+      "low": "4351",
+      "high": "4450",
+      "amount": "78.50"
+     },
+     {
+      "low": "4451",
+      "high": "4550",
+      "amount": "81.00"
+     },
+     {
+      "low": "4551",
+      "high": "4650",
+      "amount": "83.50"
+     },
+     {
+      "low": "4651",
+      "high": "4750",
+      "amount": "85.50"
+     },
+     {
+      "low": "4751",
+      "high": "4850",
+      "amount": "88.00"
+     },
+     {
+      "low": "4851",
+      "high": "4950",
+      "amount": "90.50"
+     },
+     {
+      "low": "4951",
+      "high": "5050",
+      "amount": "93.00"
+     },
+     {
+      "low": "5051",
+      "high": "5150",
+      "amount": "95.50"
+     },
+     {
+      "low": "5151",
+      "high": "5250",
+      "amount": "98.00"
+     },
+     {
+      "low": "5251",
+      "high": "5350",
+      "amount": "100.50"
+     },
+     {
+      "low": "5351",
+      "high": "5450",
+      "amount": "102.50"
+     },
+     {
+      "low": "5451",
+      "high": "5550",
+      "amount": "105.00"
+     },
+     {
+      "low": "5551",
+      "high": "5650",
+      "amount": "107.50"
+     },
+     {
+      "low": "5651",
+      "high": "5750",
+      "amount": "110.00"
+     },
+     {
+      "low": "5751",
+      "high": "5850",
+      "amount": "112.50"
+     },
+     {
+      "low": "5851",
+      "high": "5950",
+      "amount": "115.00"
+     },
+     {
+      "low": "5951",
+      "high": "6050",
+      "amount": "117.00"
+     },
+     {
+      "low": "6051",
+      "high": "6150",
+      "amount": "119.50"
+     },
+     {
+      "low": "6151",
+      "high": "6250",
+      "amount": "122.00"
+     },
+     {
+      "low": "6251",
+      "high": "6350",
+      "amount": "124.50"
+     },
+     {
+      "low": "6351",
+      "high": "6450",
+      "amount": "127.00"
+     },
+     {
+      "low": "6451",
+      "high": "6550",
+      "amount": "129.50"
+     },
+     {
+      "low": "6551",
+      "high": "6650",
+      "amount": "131.50"
+     },
+     {
+      "low": "6651",
+      "high": "6750",
+      "amount": "134.00"
+     },
+     {
+      "low": "6751",
+      "high": "6850",
+      "amount": "136.50"
+     },
+     {
+      "low": "6851",
+      "high": "6950",
+      "amount": "139.00"
+     },
+     {
+      "low": "6951",
+      "high": null,
+      "amount": "140.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "use_tax",
+   "name": "County vehicle use tax, two years",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "new_plate"
+   ],
+   "source": "nydmv_use_tax",
+   "unverified": "use_tax_county",
+   "by_county": {
+    "Bronx": {
+     "amount": "30.00"
+    },
+    "Kings": {
+     "amount": "30.00"
+    },
+    "New York": {
+     "amount": "30.00"
+    },
+    "Queens": {
+     "amount": "30.00"
+    },
+    "Richmond": {
+     "amount": "30.00"
+    },
+    "Nassau": {
+     "amount": "30.00"
+    },
+    "Suffolk": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "30.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "60.00"
+       }
+      ]
+     }
+    },
+    "Westchester": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "30.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "60.00"
+       }
+      ]
+     }
+    },
+    "Dutchess": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Putnam": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Albany": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Allegany": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Broome": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Cattaraugus": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Chautauqua": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Chemung": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Chenango": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Clinton": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Cortland": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Erie": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Franklin": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Genesee": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Livingston": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Madison": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Monroe": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Montgomery": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Niagara": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Oneida": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Onondaga": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Orleans": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Oswego": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Rensselaer": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Schenectady": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Schuyler": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Steuben": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Sullivan": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Tioga": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Tompkins": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Ulster": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Warren": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Washington": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Wyoming": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Yates": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "3500",
+        "amount": "10.00"
+       },
+       {
+        "low": "3501",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "key": "mctd",
+   "name": "Supplemental MCTD fee, two years",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "new_plate"
+   ],
+   "source": "nydmv_use_tax",
+   "unverified": "registration_transfer",
+   "by_county": {
+    "Bronx": {
+     "amount": "50.00"
+    },
+    "Kings": {
+     "amount": "50.00"
+    },
+    "New York": {
+     "amount": "50.00"
+    },
+    "Queens": {
+     "amount": "50.00"
+    },
+    "Richmond": {
+     "amount": "50.00"
+    },
+    "Dutchess": {
+     "amount": "50.00"
+    },
+    "Nassau": {
+     "amount": "50.00"
+    },
+    "Orange": {
+     "amount": "50.00"
+    },
+    "Putnam": {
+     "amount": "50.00"
+    },
+    "Rockland": {
+     "amount": "50.00"
+    },
+    "Suffolk": {
+     "amount": "50.00"
+    },
+    "Westchester": {
+     "amount": "50.00"
+    }
+   }
+  }
+ ]
+}

@@ -8,6 +8,32 @@ certifies the numbers, and the store prints the deal on its own forms and
 blank letter paper. No AI. No internet connection. A fresh install holds
 no dealer name, fee or rate.
 
+## What changed in 1.3.0
+
+- **Every state's tax and registration from the buyer's ZIP.** All 50
+  states and the District of Columbia now ship a built-in table. On a
+  retail or lease deal, the buyer's registration ZIP fills the state and
+  local tax rate and the title, registration and plate fees, each from
+  the state's own published source. Where a ZIP crosses a local tax
+  line, the clerk picks the area; the app never picks.
+- **The certifier confirms or overrides each nuance.** A rule with an
+  exception, a fee that turns on a fact, or a typed number that differs
+  from the table becomes a line in the certify step. The certifier
+  confirms it or types the right amount, by name. A changed answer voids
+  the certification, the same as any other edit.
+- **Out-of-state buyers.** When the buyer registers the car in another
+  state, the deal asks how the car leaves: shipped by a carrier with a
+  bill of lading, driven out by the buyer, picked up for the buyer, or
+  delivered by the dealer. The store's state rule for that answer sets
+  the tax the store collects: none, its own rate, a fixed rate, or the
+  buyer's home-state rate up to a cap. Each open question in the rule is
+  a line for the certifier.
+- **Exact trade-in credit.** Each state's trade-in rule is built in,
+  including a credit on new vehicles only and Oklahoma's credit on one
+  part of its tax.
+- A store that typed its own rule sheet keeps it. Where the sheet and
+  the built-in table differ, the certifier sees the difference.
+
 ## What changed in 1.2.0
 
 - **The buyer's ZIP fills the county.** On a Florida store's retail or

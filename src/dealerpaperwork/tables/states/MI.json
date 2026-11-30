@@ -1,0 +1,1108 @@
+{
+ "state": "MI",
+ "name": "Michigan",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "capped",
+  "trade_credit_cap": "12000",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "tag_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6",
+ "state_rate_source": "mi_205_52",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "mi_205_52",
+   "title": "MCL 205.52(1) (General Sales Tax Act): a tax \"equal to 6% of the gross proceeds\" of retail sales; MCL 205.93(1) (Use Tax Act): \"a total combined rate equal to 6% of the price of the property\"",
+   "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-205-52",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mi_205_92",
+   "title": "MCL 205.92(1)(f)(xii) (price excludes) credit for \"the agreed-upon value of a motor vehicle ... used as part payment of the purchase price ... purchased from a dealer if the agreed-upon value is separately stated on the invoice\", limited to the lesser of the value or $5,000 from 2019, \"increased by an additional $1,000.00 each year\" from 2020, with no limit once the amount exceeds $14,000; \"This subparagraph does not apply to leases or rentals\"; (iii) price includes \"charges by the seller for any services necessary to complete the sale\"",
+   "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-205-92",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mi_rab_2026_11",
+   "title": "Michigan Treasury Revenue Administrative Bulletin 2026-11 (approved October 27, 2026): \"For transactions occurring January 1, 2026, through December 31, 2026: $12,000\"; 2027: $13,000; 2028: $14,000; 2029 and later: no limit; the exclusion is limited to \"the value of a single trade-in\"; available only when a \"dealer\" is the seller; negative equity does not raise the exclusion",
+   "url": "https://www.michigan.gov/taxes/rep-legal/rab/2026-revenue-administrative-bulletins/revenue-administrative-bulletin-2026-11",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mi_dealer_ch8",
+   "title": "Michigan Secretary of State Dealer Manual Chapter 8, Sales Tax (rev. 10/26), 8-2.12 Rebates: \"Tax is due on rebates from manufacturers. The rebate cannot be subtracted from the vehicle purchase price when computing sales tax\"; dealer rebates are discounts deducted before tax",
+   "url": "https://www.michigan.gov/-/media/Project/Websites/sos/01preston/Dealer_Manual_Chapter_8.pdf?rev=fd398e0666e145998c4367feedc8d825",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mi_dealer_ch7",
+   "title": "Michigan Secretary of State Dealer Manual Chapter 7, RD-108: \"Title Fee - Enter $15 title fee ... If the vehicle is subject to a lien, an additional $1 is added to the title fee\"; \"Enter $10 plate transfer fee for a plate being transferred\"; \"$5.00 if the person is transferring a plate\"; \"The documentary preparation fee is taxable\"; other taxable charges include a service fee and temporary registration fee",
+   "url": "https://www.michigan.gov/-/media/Project/Websites/sos/01preston/Dealer_Manual_Chapter_7.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mi_257_801",
+   "title": "MCL 257.801(1)(p): registration tax by the vehicle's list price for a 1984 or later model year vehicle not previously taxed, 12-month period: $0-$6,000 $36; $6,000-$7,000 $40; then $6 more per $1,000 band to $178 for $29,000-$30,000; \"More than $30,000.00, the tax of $178.00 is increased by $6.00 for each $1,000.00 increment or fraction\"; later registrations pay 90% of the prior tax; plug-in hybrid +$30 and electric +$100 under 801(7)",
+   "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-801",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "Michigan's trade-in credit is capped: for 2026 the trade-in value off the price is the lesser of the agreed-upon value or $12,000 ($13,000 in 2027, $14,000 in 2028, no limit from 2029). It also needs a motor vehicle traded toward a vehicle bought from a dealer, one trade only per sale, the value separately stated on the invoice, and it does not apply to a lease. Anything over the cap is taxed. An RV traded toward a motor vehicle earns no credit (RAB 2026-11, MCL 205.92).",
+  "rebate_taxed": "A manufacturer rebate does not lower the price. Tax is due on it even when applied at the sale. A dealer rebate or discount does lower it (Dealer Manual 8-2.12).",
+  "dealer_fee_taxed": "The documentary preparation fee, other service fees and a temporary registration fee are taxed (Dealer Manual 7-4.3 and RD-108 line 2). Optional charges such as the $34 MiEFS filing fee and a $5 expedited title fee are not built in.",
+  "used_registration_step": "The registration tax schedule built in is the first registration of a vehicle by its list price (MSRP). A used vehicle pays 90% of the prior tax for each later registration year (MCL 257.801(1)(p)). The app applies the full first-registration amount to a used vehicle; the certifier adjusts it.",
+  "ev_surcharge": "A plug-in hybrid owes $30 more and an electric vehicle $100 more a year on registration (MCL 257.801(7)). The deal does not say the fuel type.",
+  "recreation_passport": "The Recreation Passport ($15) is an optional add-on the customer can check on the RD-108; it is not built in.",
+  "short_registration": "Michigan registration expiry follows the owner's birthday or a fixed date, and the plate fee and the 12-month schedule may differ for a short first period. The app shows the 12-month amount.",
+  "lease_note": "A lease is a stop: Michigan taxes the monthly lease receipts and treats the down payment as the first payment, and the trade-in credit does not apply to leases, so trade equity on a lease is taxable. No rule-sheet lease option matches that exactly."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "rebate_taxed",
+  "dealer_fee_taxed",
+  "ev_surcharge",
+  "recreation_passport",
+  "short_registration"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "mi_dealer_ch7"
+  },
+  {
+   "key": "lien",
+   "name": "Lien title fee addition",
+   "kind": "flat",
+   "amount": "1.00",
+   "when": [
+    "financed"
+   ],
+   "source": "mi_dealer_ch7"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Plate transfer fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "mi_dealer_ch7"
+  },
+  {
+   "key": "plate_fee_transfer",
+   "name": "Plate fee for a transferred plate",
+   "kind": "flat",
+   "amount": "5.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "mi_dealer_ch7"
+  },
+  {
+   "key": "registration",
+   "name": "Registration tax by list price (12 months, new plate)",
+   "kind": "value",
+   "value_of": "msrp",
+   "when": [
+    "new_plate"
+   ],
+   "source": "mi_257_801",
+   "unverified": "used_registration_step",
+   "schedule": [
+    {
+     "low": "0",
+     "high": "6000",
+     "amount": "36.00"
+    },
+    {
+     "low": "6000.01",
+     "high": "7000",
+     "amount": "40.00"
+    },
+    {
+     "low": "7000.01",
+     "high": "8000",
+     "amount": "46.00"
+    },
+    {
+     "low": "8000.01",
+     "high": "9000",
+     "amount": "52.00"
+    },
+    {
+     "low": "9000.01",
+     "high": "10000",
+     "amount": "58.00"
+    },
+    {
+     "low": "10000.01",
+     "high": "11000",
+     "amount": "64.00"
+    },
+    {
+     "low": "11000.01",
+     "high": "12000",
+     "amount": "70.00"
+    },
+    {
+     "low": "12000.01",
+     "high": "13000",
+     "amount": "76.00"
+    },
+    {
+     "low": "13000.01",
+     "high": "14000",
+     "amount": "82.00"
+    },
+    {
+     "low": "14000.01",
+     "high": "15000",
+     "amount": "88.00"
+    },
+    {
+     "low": "15000.01",
+     "high": "16000",
+     "amount": "94.00"
+    },
+    {
+     "low": "16000.01",
+     "high": "17000",
+     "amount": "100.00"
+    },
+    {
+     "low": "17000.01",
+     "high": "18000",
+     "amount": "106.00"
+    },
+    {
+     "low": "18000.01",
+     "high": "19000",
+     "amount": "112.00"
+    },
+    {
+     "low": "19000.01",
+     "high": "20000",
+     "amount": "118.00"
+    },
+    {
+     "low": "20000.01",
+     "high": "21000",
+     "amount": "124.00"
+    },
+    {
+     "low": "21000.01",
+     "high": "22000",
+     "amount": "130.00"
+    },
+    {
+     "low": "22000.01",
+     "high": "23000",
+     "amount": "136.00"
+    },
+    {
+     "low": "23000.01",
+     "high": "24000",
+     "amount": "142.00"
+    },
+    {
+     "low": "24000.01",
+     "high": "25000",
+     "amount": "148.00"
+    },
+    {
+     "low": "25000.01",
+     "high": "26000",
+     "amount": "154.00"
+    },
+    {
+     "low": "26000.01",
+     "high": "27000",
+     "amount": "160.00"
+    },
+    {
+     "low": "27000.01",
+     "high": "28000",
+     "amount": "166.00"
+    },
+    {
+     "low": "28000.01",
+     "high": "29000",
+     "amount": "172.00"
+    },
+    {
+     "low": "29000.01",
+     "high": "30000",
+     "amount": "178.00"
+    },
+    {
+     "low": "30000.01",
+     "high": "31000",
+     "amount": "184.00"
+    },
+    {
+     "low": "31000.01",
+     "high": "32000",
+     "amount": "190.00"
+    },
+    {
+     "low": "32000.01",
+     "high": "33000",
+     "amount": "196.00"
+    },
+    {
+     "low": "33000.01",
+     "high": "34000",
+     "amount": "202.00"
+    },
+    {
+     "low": "34000.01",
+     "high": "35000",
+     "amount": "208.00"
+    },
+    {
+     "low": "35000.01",
+     "high": "36000",
+     "amount": "214.00"
+    },
+    {
+     "low": "36000.01",
+     "high": "37000",
+     "amount": "220.00"
+    },
+    {
+     "low": "37000.01",
+     "high": "38000",
+     "amount": "226.00"
+    },
+    {
+     "low": "38000.01",
+     "high": "39000",
+     "amount": "232.00"
+    },
+    {
+     "low": "39000.01",
+     "high": "40000",
+     "amount": "238.00"
+    },
+    {
+     "low": "40000.01",
+     "high": "41000",
+     "amount": "244.00"
+    },
+    {
+     "low": "41000.01",
+     "high": "42000",
+     "amount": "250.00"
+    },
+    {
+     "low": "42000.01",
+     "high": "43000",
+     "amount": "256.00"
+    },
+    {
+     "low": "43000.01",
+     "high": "44000",
+     "amount": "262.00"
+    },
+    {
+     "low": "44000.01",
+     "high": "45000",
+     "amount": "268.00"
+    },
+    {
+     "low": "45000.01",
+     "high": "46000",
+     "amount": "274.00"
+    },
+    {
+     "low": "46000.01",
+     "high": "47000",
+     "amount": "280.00"
+    },
+    {
+     "low": "47000.01",
+     "high": "48000",
+     "amount": "286.00"
+    },
+    {
+     "low": "48000.01",
+     "high": "49000",
+     "amount": "292.00"
+    },
+    {
+     "low": "49000.01",
+     "high": "50000",
+     "amount": "298.00"
+    },
+    {
+     "low": "50000.01",
+     "high": "51000",
+     "amount": "304.00"
+    },
+    {
+     "low": "51000.01",
+     "high": "52000",
+     "amount": "310.00"
+    },
+    {
+     "low": "52000.01",
+     "high": "53000",
+     "amount": "316.00"
+    },
+    {
+     "low": "53000.01",
+     "high": "54000",
+     "amount": "322.00"
+    },
+    {
+     "low": "54000.01",
+     "high": "55000",
+     "amount": "328.00"
+    },
+    {
+     "low": "55000.01",
+     "high": "56000",
+     "amount": "334.00"
+    },
+    {
+     "low": "56000.01",
+     "high": "57000",
+     "amount": "340.00"
+    },
+    {
+     "low": "57000.01",
+     "high": "58000",
+     "amount": "346.00"
+    },
+    {
+     "low": "58000.01",
+     "high": "59000",
+     "amount": "352.00"
+    },
+    {
+     "low": "59000.01",
+     "high": "60000",
+     "amount": "358.00"
+    },
+    {
+     "low": "60000.01",
+     "high": "61000",
+     "amount": "364.00"
+    },
+    {
+     "low": "61000.01",
+     "high": "62000",
+     "amount": "370.00"
+    },
+    {
+     "low": "62000.01",
+     "high": "63000",
+     "amount": "376.00"
+    },
+    {
+     "low": "63000.01",
+     "high": "64000",
+     "amount": "382.00"
+    },
+    {
+     "low": "64000.01",
+     "high": "65000",
+     "amount": "388.00"
+    },
+    {
+     "low": "65000.01",
+     "high": "66000",
+     "amount": "394.00"
+    },
+    {
+     "low": "66000.01",
+     "high": "67000",
+     "amount": "400.00"
+    },
+    {
+     "low": "67000.01",
+     "high": "68000",
+     "amount": "406.00"
+    },
+    {
+     "low": "68000.01",
+     "high": "69000",
+     "amount": "412.00"
+    },
+    {
+     "low": "69000.01",
+     "high": "70000",
+     "amount": "418.00"
+    },
+    {
+     "low": "70000.01",
+     "high": "71000",
+     "amount": "424.00"
+    },
+    {
+     "low": "71000.01",
+     "high": "72000",
+     "amount": "430.00"
+    },
+    {
+     "low": "72000.01",
+     "high": "73000",
+     "amount": "436.00"
+    },
+    {
+     "low": "73000.01",
+     "high": "74000",
+     "amount": "442.00"
+    },
+    {
+     "low": "74000.01",
+     "high": "75000",
+     "amount": "448.00"
+    },
+    {
+     "low": "75000.01",
+     "high": "76000",
+     "amount": "454.00"
+    },
+    {
+     "low": "76000.01",
+     "high": "77000",
+     "amount": "460.00"
+    },
+    {
+     "low": "77000.01",
+     "high": "78000",
+     "amount": "466.00"
+    },
+    {
+     "low": "78000.01",
+     "high": "79000",
+     "amount": "472.00"
+    },
+    {
+     "low": "79000.01",
+     "high": "80000",
+     "amount": "478.00"
+    },
+    {
+     "low": "80000.01",
+     "high": "81000",
+     "amount": "484.00"
+    },
+    {
+     "low": "81000.01",
+     "high": "82000",
+     "amount": "490.00"
+    },
+    {
+     "low": "82000.01",
+     "high": "83000",
+     "amount": "496.00"
+    },
+    {
+     "low": "83000.01",
+     "high": "84000",
+     "amount": "502.00"
+    },
+    {
+     "low": "84000.01",
+     "high": "85000",
+     "amount": "508.00"
+    },
+    {
+     "low": "85000.01",
+     "high": "86000",
+     "amount": "514.00"
+    },
+    {
+     "low": "86000.01",
+     "high": "87000",
+     "amount": "520.00"
+    },
+    {
+     "low": "87000.01",
+     "high": "88000",
+     "amount": "526.00"
+    },
+    {
+     "low": "88000.01",
+     "high": "89000",
+     "amount": "532.00"
+    },
+    {
+     "low": "89000.01",
+     "high": "90000",
+     "amount": "538.00"
+    },
+    {
+     "low": "90000.01",
+     "high": "91000",
+     "amount": "544.00"
+    },
+    {
+     "low": "91000.01",
+     "high": "92000",
+     "amount": "550.00"
+    },
+    {
+     "low": "92000.01",
+     "high": "93000",
+     "amount": "556.00"
+    },
+    {
+     "low": "93000.01",
+     "high": "94000",
+     "amount": "562.00"
+    },
+    {
+     "low": "94000.01",
+     "high": "95000",
+     "amount": "568.00"
+    },
+    {
+     "low": "95000.01",
+     "high": "96000",
+     "amount": "574.00"
+    },
+    {
+     "low": "96000.01",
+     "high": "97000",
+     "amount": "580.00"
+    },
+    {
+     "low": "97000.01",
+     "high": "98000",
+     "amount": "586.00"
+    },
+    {
+     "low": "98000.01",
+     "high": "99000",
+     "amount": "592.00"
+    },
+    {
+     "low": "99000.01",
+     "high": "100000",
+     "amount": "598.00"
+    },
+    {
+     "low": "100000.01",
+     "high": "101000",
+     "amount": "604.00"
+    },
+    {
+     "low": "101000.01",
+     "high": "102000",
+     "amount": "610.00"
+    },
+    {
+     "low": "102000.01",
+     "high": "103000",
+     "amount": "616.00"
+    },
+    {
+     "low": "103000.01",
+     "high": "104000",
+     "amount": "622.00"
+    },
+    {
+     "low": "104000.01",
+     "high": "105000",
+     "amount": "628.00"
+    },
+    {
+     "low": "105000.01",
+     "high": "106000",
+     "amount": "634.00"
+    },
+    {
+     "low": "106000.01",
+     "high": "107000",
+     "amount": "640.00"
+    },
+    {
+     "low": "107000.01",
+     "high": "108000",
+     "amount": "646.00"
+    },
+    {
+     "low": "108000.01",
+     "high": "109000",
+     "amount": "652.00"
+    },
+    {
+     "low": "109000.01",
+     "high": "110000",
+     "amount": "658.00"
+    },
+    {
+     "low": "110000.01",
+     "high": "111000",
+     "amount": "664.00"
+    },
+    {
+     "low": "111000.01",
+     "high": "112000",
+     "amount": "670.00"
+    },
+    {
+     "low": "112000.01",
+     "high": "113000",
+     "amount": "676.00"
+    },
+    {
+     "low": "113000.01",
+     "high": "114000",
+     "amount": "682.00"
+    },
+    {
+     "low": "114000.01",
+     "high": "115000",
+     "amount": "688.00"
+    },
+    {
+     "low": "115000.01",
+     "high": "116000",
+     "amount": "694.00"
+    },
+    {
+     "low": "116000.01",
+     "high": "117000",
+     "amount": "700.00"
+    },
+    {
+     "low": "117000.01",
+     "high": "118000",
+     "amount": "706.00"
+    },
+    {
+     "low": "118000.01",
+     "high": "119000",
+     "amount": "712.00"
+    },
+    {
+     "low": "119000.01",
+     "high": "120000",
+     "amount": "718.00"
+    },
+    {
+     "low": "120000.01",
+     "high": "121000",
+     "amount": "724.00"
+    },
+    {
+     "low": "121000.01",
+     "high": "122000",
+     "amount": "730.00"
+    },
+    {
+     "low": "122000.01",
+     "high": "123000",
+     "amount": "736.00"
+    },
+    {
+     "low": "123000.01",
+     "high": "124000",
+     "amount": "742.00"
+    },
+    {
+     "low": "124000.01",
+     "high": "125000",
+     "amount": "748.00"
+    },
+    {
+     "low": "125000.01",
+     "high": "126000",
+     "amount": "754.00"
+    },
+    {
+     "low": "126000.01",
+     "high": "127000",
+     "amount": "760.00"
+    },
+    {
+     "low": "127000.01",
+     "high": "128000",
+     "amount": "766.00"
+    },
+    {
+     "low": "128000.01",
+     "high": "129000",
+     "amount": "772.00"
+    },
+    {
+     "low": "129000.01",
+     "high": "130000",
+     "amount": "778.00"
+    },
+    {
+     "low": "130000.01",
+     "high": "131000",
+     "amount": "784.00"
+    },
+    {
+     "low": "131000.01",
+     "high": "132000",
+     "amount": "790.00"
+    },
+    {
+     "low": "132000.01",
+     "high": "133000",
+     "amount": "796.00"
+    },
+    {
+     "low": "133000.01",
+     "high": "134000",
+     "amount": "802.00"
+    },
+    {
+     "low": "134000.01",
+     "high": "135000",
+     "amount": "808.00"
+    },
+    {
+     "low": "135000.01",
+     "high": "136000",
+     "amount": "814.00"
+    },
+    {
+     "low": "136000.01",
+     "high": "137000",
+     "amount": "820.00"
+    },
+    {
+     "low": "137000.01",
+     "high": "138000",
+     "amount": "826.00"
+    },
+    {
+     "low": "138000.01",
+     "high": "139000",
+     "amount": "832.00"
+    },
+    {
+     "low": "139000.01",
+     "high": "140000",
+     "amount": "838.00"
+    },
+    {
+     "low": "140000.01",
+     "high": "141000",
+     "amount": "844.00"
+    },
+    {
+     "low": "141000.01",
+     "high": "142000",
+     "amount": "850.00"
+    },
+    {
+     "low": "142000.01",
+     "high": "143000",
+     "amount": "856.00"
+    },
+    {
+     "low": "143000.01",
+     "high": "144000",
+     "amount": "862.00"
+    },
+    {
+     "low": "144000.01",
+     "high": "145000",
+     "amount": "868.00"
+    },
+    {
+     "low": "145000.01",
+     "high": "146000",
+     "amount": "874.00"
+    },
+    {
+     "low": "146000.01",
+     "high": "147000",
+     "amount": "880.00"
+    },
+    {
+     "low": "147000.01",
+     "high": "148000",
+     "amount": "886.00"
+    },
+    {
+     "low": "148000.01",
+     "high": "149000",
+     "amount": "892.00"
+    },
+    {
+     "low": "149000.01",
+     "high": "150000",
+     "amount": "898.00"
+    },
+    {
+     "low": "150000.01",
+     "high": "151000",
+     "amount": "904.00"
+    },
+    {
+     "low": "151000.01",
+     "high": "152000",
+     "amount": "910.00"
+    },
+    {
+     "low": "152000.01",
+     "high": "153000",
+     "amount": "916.00"
+    },
+    {
+     "low": "153000.01",
+     "high": "154000",
+     "amount": "922.00"
+    },
+    {
+     "low": "154000.01",
+     "high": "155000",
+     "amount": "928.00"
+    },
+    {
+     "low": "155000.01",
+     "high": "156000",
+     "amount": "934.00"
+    },
+    {
+     "low": "156000.01",
+     "high": "157000",
+     "amount": "940.00"
+    },
+    {
+     "low": "157000.01",
+     "high": "158000",
+     "amount": "946.00"
+    },
+    {
+     "low": "158000.01",
+     "high": "159000",
+     "amount": "952.00"
+    },
+    {
+     "low": "159000.01",
+     "high": "160000",
+     "amount": "958.00"
+    },
+    {
+     "low": "160000.01",
+     "high": "161000",
+     "amount": "964.00"
+    },
+    {
+     "low": "161000.01",
+     "high": "162000",
+     "amount": "970.00"
+    },
+    {
+     "low": "162000.01",
+     "high": "163000",
+     "amount": "976.00"
+    },
+    {
+     "low": "163000.01",
+     "high": "164000",
+     "amount": "982.00"
+    },
+    {
+     "low": "164000.01",
+     "high": "165000",
+     "amount": "988.00"
+    },
+    {
+     "low": "165000.01",
+     "high": "166000",
+     "amount": "994.00"
+    },
+    {
+     "low": "166000.01",
+     "high": "167000",
+     "amount": "1000.00"
+    },
+    {
+     "low": "167000.01",
+     "high": "168000",
+     "amount": "1006.00"
+    },
+    {
+     "low": "168000.01",
+     "high": "169000",
+     "amount": "1012.00"
+    },
+    {
+     "low": "169000.01",
+     "high": "170000",
+     "amount": "1018.00"
+    },
+    {
+     "low": "170000.01",
+     "high": "171000",
+     "amount": "1024.00"
+    },
+    {
+     "low": "171000.01",
+     "high": "172000",
+     "amount": "1030.00"
+    },
+    {
+     "low": "172000.01",
+     "high": "173000",
+     "amount": "1036.00"
+    },
+    {
+     "low": "173000.01",
+     "high": "174000",
+     "amount": "1042.00"
+    },
+    {
+     "low": "174000.01",
+     "high": "175000",
+     "amount": "1048.00"
+    },
+    {
+     "low": "175000.01",
+     "high": "176000",
+     "amount": "1054.00"
+    },
+    {
+     "low": "176000.01",
+     "high": "177000",
+     "amount": "1060.00"
+    },
+    {
+     "low": "177000.01",
+     "high": "178000",
+     "amount": "1066.00"
+    },
+    {
+     "low": "178000.01",
+     "high": "179000",
+     "amount": "1072.00"
+    },
+    {
+     "low": "179000.01",
+     "high": "180000",
+     "amount": "1078.00"
+    },
+    {
+     "low": "180000.01",
+     "high": "181000",
+     "amount": "1084.00"
+    },
+    {
+     "low": "181000.01",
+     "high": "182000",
+     "amount": "1090.00"
+    },
+    {
+     "low": "182000.01",
+     "high": "183000",
+     "amount": "1096.00"
+    },
+    {
+     "low": "183000.01",
+     "high": "184000",
+     "amount": "1102.00"
+    },
+    {
+     "low": "184000.01",
+     "high": "185000",
+     "amount": "1108.00"
+    },
+    {
+     "low": "185000.01",
+     "high": "186000",
+     "amount": "1114.00"
+    },
+    {
+     "low": "186000.01",
+     "high": "187000",
+     "amount": "1120.00"
+    },
+    {
+     "low": "187000.01",
+     "high": "188000",
+     "amount": "1126.00"
+    },
+    {
+     "low": "188000.01",
+     "high": "189000",
+     "amount": "1132.00"
+    },
+    {
+     "low": "189000.01",
+     "high": "190000",
+     "amount": "1138.00"
+    },
+    {
+     "low": "190000.01",
+     "high": "191000",
+     "amount": "1144.00"
+    },
+    {
+     "low": "191000.01",
+     "high": "192000",
+     "amount": "1150.00"
+    },
+    {
+     "low": "192000.01",
+     "high": "193000",
+     "amount": "1156.00"
+    },
+    {
+     "low": "193000.01",
+     "high": "194000",
+     "amount": "1162.00"
+    },
+    {
+     "low": "194000.01",
+     "high": "195000",
+     "amount": "1168.00"
+    },
+    {
+     "low": "195000.01",
+     "high": "196000",
+     "amount": "1174.00"
+    },
+    {
+     "low": "196000.01",
+     "high": "197000",
+     "amount": "1180.00"
+    },
+    {
+     "low": "197000.01",
+     "high": "198000",
+     "amount": "1186.00"
+    },
+    {
+     "low": "198000.01",
+     "high": "199000",
+     "amount": "1192.00"
+    },
+    {
+     "low": "199000.01",
+     "high": "200000",
+     "amount": "1198.00"
+    }
+   ]
+  }
+ ]
+}

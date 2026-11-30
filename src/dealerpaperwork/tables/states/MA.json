@@ -1,0 +1,88 @@
+{
+ "state": "MA",
+ "name": "Massachusetts",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.25",
+ "state_rate_source": "mgl_64h_2",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "mgl_64h_2",
+   "title": "M.G.L. c. 64H, § 2: \"An excise is hereby imposed upon sales at retail in the commonwealth ... at the rate of 6.25 per cent of the gross receipts of the vendor\"",
+   "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter64H/Section2",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cmr_64h_25_1",
+   "title": "830 CMR 64H.25.1, Motor Vehicles, (5)(c)1: \"If the sale is by a Massachusetts dealer in the regular course of business and the purchaser either previously paid a tax on the vehicle traded-in, or is exempt from tax on the vehicle traded-in ..., the sales tax is computed on the sales price, reduced by any amount credited towards the sales price by reason of a trade-in\"; a trade-in is \"the transfer of complete ownership\" of a vehicle \"at the time of and as consideration for a sale of a similar type of vehicle\"; the regulation still prints the old \"five percent (5%)\" rate",
+   "url": "https://www.mass.gov/regulations/830-CMR-64h251-motor-vehicles",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rmv_fees",
+   "title": "Massachusetts RMV, Registry of Motor Vehicles Fees: \"Certificate of Title (Paper Title or E-Title) $75\"; \"PAN Passenger Normal $60 ... Biannually\"; \"Transfer Registration $25\"; \"Add/Delete Lienholder (Paper Title or E-Title) $25\"",
+   "url": "https://www.mass.gov/info-details/massachusetts-registry-of-motor-vehicles-fees",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "Massachusetts gives the trade-in credit only on a sale by a Massachusetts dealer, when the buyer paid tax on the trade (or it was exempt), and the trade's complete ownership passes at the time of the sale for a similar type of vehicle (830 CMR 64H.25.1).",
+  "rate_conflict": "830 CMR 64H.25.1 still prints 5%. The statute, M.G.L. c. 64H § 2, sets 6.25%; the app uses the statute.",
+  "rebate": "The sources read do not say whether a manufacturer rebate reduces the sales price. The app taxes the price before the rebate.",
+  "dealer_fee_in_price": "The app counts the dealer's doc fee and add-ons in the taxed sales price.",
+  "registration_term": "The $60 passenger registration is for two years. Plate type changes the amount (reserved or vanity plates cost more).",
+  "transfer_registration": "A transferred registration pays $25. The RMV page lists the fee only; it does not say whether time left on the old registration changes it."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "rate_conflict",
+  "rebate",
+  "dealer_fee_in_price"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title",
+   "kind": "flat",
+   "amount": "75.00",
+   "source": "rmv_fees"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, passenger normal plate, two years",
+   "kind": "flat",
+   "amount": "60.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "rmv_fees",
+   "unverified": "registration_term"
+  },
+  {
+   "key": "transfer_registration",
+   "name": "Transfer registration",
+   "kind": "flat",
+   "amount": "25.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "rmv_fees",
+   "unverified": "transfer_registration"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "state": "NV",
+ "name": "Nevada",
+ "good_from": "2026-11-30",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.85",
+ "state_rate_source": "nv_tax_rates",
+ "local_rates": "county",
+ "local_rates_file": "nv_local_rates.json",
+ "sources": [
+  {
+   "key": "nv_tax_rates",
+   "title": "Nevada Department of Taxation, Sales & Use Tax, Tax Rates: \"The base State Sales Tax rate in Nevada is 6.85%. However, local jurisdictions can add additional taxes\"; county rate sheets from 7.10% to 8.375% (Clark County 8.375, effective 1/1/2020)",
+   "url": "https://tax.nv.gov/tax-types/sales-use-tax/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nv_automotive",
+   "title": "Nevada Department of Taxation, Automotive (dealer training guide, NRS 360B.095): \"Applicable sale tax rate is charged based upon the county where the actual sale occurs not where the purchaser resides\"; \"Any sale in one county is subject to that county's sales tax rate regardless of the fact that the purchaser is a resident of another county\"; \"Trade in of a vehicle towards the purchase of another vehicle, reduces the purchase price by the value of the trade in. Sales tax is computed and paid on the net selling price\"; \"Trade-in of a leased vehicle has no affect on the sales tax computation\"; \"A trade-in allowance is allowed on all vehicle trade-ins regardless of where the trade-in vehicle was initially purchased\"; \"Manufacture Rebates do not affect the sales tax on the selling price of a vehicle. This is a form of payment\"; \"Doc(ument) fees are taxable\"; maintenance contracts negotiated at the time of the sale \"are considered part of the sale and are subject to sales tax\"; \"Optional Maintenance contracts (warranty) are not taxable\"",
+   "url": "https://tax.nv.gov/wp-content/uploads/2024/03/Automotive.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "nv_dmv_fees",
+   "title": "Nevada DMV, Registration Fees and Taxes: \"The fee for a first-time Nevada title is $28.25\"; Passenger Car registration fee $33 (NRS 482.480); motor truck under 6,000 lbs $33, 6,000 to 8,499 lbs $38, 8,500 to 10,000 lbs $48; Governmental Services Tax: \"DMV Valuation = 35% of the original MSRP\", depreciated \"5% after the first year, then 10% per year\", tax \"4% of the depreciated valuation (NRS 371.040)\", minimum $16; Supplemental Governmental Services Tax \"Clark and Churchill counties only\" at $0.01 per $1 of the same valuation; other fees \"for license plates and VIN registration\"",
+   "url": "https://dmv.nv.gov/regfees.htm",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_leased": "A leased vehicle traded in does not change the sales tax (Department of Taxation, Automotive). Do not take a leased trade off the taxable price.",
+  "warranty_taxed": "A maintenance contract (warranty) negotiated at the time of the sale is part of the sale and taxed; an optional one is not (Automotive). The built-in sheet leaves optional products untaxed. Tax a contract that is part of the sale.",
+  "title_first_time": "$28.25 is the first-time Nevada title fee (DMV). A vehicle already titled in Nevada may owe a different transfer fee.",
+  "registration_body": "$33 is the passenger car fee. A truck pays $33 under 6,000 lbs, $38 from 6,000 to 8,499 lbs and $48 from 8,500 to 10,000 lbs (DMV).",
+  "gst_term": "The built-in Governmental Services Tax is 4% of 35% of MSRP (1.4%), with no depreciation, for a new vehicle's first registration. A used vehicle's GST uses the original MSRP depreciated by age (5% after the first year, then 10% a year, down to 15%); it is not built in. Type it.",
+  "supplemental_gst": "Clark and Churchill county residents add a Supplemental Governmental Services Tax of $0.01 per $1 of the same valuation (0.35% of MSRP when new). It follows the buyer's county and is not built in.",
+  "plates_vin": "Plate and VIN inspection fees are not built in (DMV names them without amounts).",
+  "rate_sheets": "The county rate sheets show effective dates from 2009 to 2020 and the state map says \"All rates effective 01/01/20\". No newer change was found on the Department's rate page."
+ },
+ "trade_nuances": [
+  "trade_leased"
+ ],
+ "nuances": [
+  "warranty_taxed",
+  "supplemental_gst",
+  "plates_vin",
+  "rate_sheets"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title (first-time Nevada title)",
+   "kind": "flat",
+   "source": "nv_dmv_fees",
+   "amount": "28.25",
+   "unverified": "title_first_time"
+  },
+  {
+   "key": "registration",
+   "name": "Registration fee (passenger car)",
+   "kind": "flat",
+   "source": "nv_dmv_fees",
+   "when": [
+    "first_registration"
+   ],
+   "amount": "33.00",
+   "unverified": "registration_body"
+  },
+  {
+   "key": "gst",
+   "name": "Governmental Services Tax, 4% of 35% of MSRP (new)",
+   "kind": "value",
+   "source": "nv_dmv_fees",
+   "when": [
+    "new"
+   ],
+   "percent": "1.4",
+   "value_of": "msrp",
+   "unverified": "gst_term"
+  }
+ ]
+}

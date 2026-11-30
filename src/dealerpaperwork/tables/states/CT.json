@@ -1,0 +1,182 @@
+{
+ "state": "CT",
+ "name": "Connecticut",
+ "good_from": "2025-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "products"
+  ],
+  "lease_tax": "monthly",
+  "brackets": [
+   {
+    "from_price": "0",
+    "rate": "0.0635"
+   },
+   {
+    "from_price": "50000.01",
+    "rate": "0.0775"
+   }
+  ]
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.35",
+ "state_rate_source": "dmv_tax_calculator",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "dmv_tax_calculator",
+   "title": "Connecticut DMV, Sales tax calculator: \"Sales tax is charged at a rate of 6.35%\"; \"Sales tax is charged at a rate of 7.75% for any vehicle registered as passenger or combination when the total cost of the vehicle more than $50,000\"; \"When any of the below taxable items are added to the selling price of the vehicle and it brings the vehicle selling price over $50,000, the sales tax rate of 7.75% is charged\"; conveyance and document fees, VIN etching and add-ons taxable; \"Service Warranties always 6.35% (never taxed at 7.75%)\"; \"Manufacture Rebate is taxable in CT\"; trade-in, dealer discount, registration and title fees not taxable",
+   "url": "https://portal.ct.gov/dmv/vehicle-services/sales-tax-registrations/sales-tax-calculator",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "drs_cert106",
+   "title": "Connecticut DRS, CERT-106 (07/23): \"7.75% (.0775) Date of purchase is on or after July 1, 2015, and the purchase price is more than $50,000 before trade-in\"; the 7.75% rate excludes vehicles over 12,500 lb GVWR and nonresident active-duty military",
+   "url": "https://portal.ct.gov/-/media/drs/forms/2023/certificates/cert-106_0723.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_trade",
+   "title": "Connecticut DMV, Tax questions: \"If your vehicle was purchased from a licensed dealership, the 6.35% (or 7.75% for vehicles over $50,000) sales and use tax is based on the purchase price. We allow full trade-in credit when computing the Connecticut Sales and Use tax if the vehicle was purchased from a licensed dealership.\"",
+   "url": "https://portal.ct.gov/DMV/Tax-Questions/Tax-Questions/Auctions",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_fees",
+   "title": "Connecticut DMV, All fees: \"Passenger car, SUV, van (regular): $120 registration fee, $5 plate fee, $25 title fee, $10 administrative fee, $15 Clean Air Act fee, $10 lien fee, if applicable, $15 Passport to the Parks fee (Effective July 1, 2025, fee will be $24), $40 emissions exemption fee if vehicle is four years old or newer, $15 greenhouse gas fee if vehicle has certificate of origin\"",
+   "url": "https://portal.ct.gov/dmv/resources/dmv-fees",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_plate_transfer",
+   "title": "Connecticut DMV, Transfer your plates: \"You must meet all requirements of a new registration when transferring your plates\"; \"Time remaining from your old registration will be used\"; the Passport to the Parks fee is included in \"all three-year non-commercial vehicles with new registrations, renewals and plate transfers\"",
+   "url": "https://portal.ct.gov/dmv/vehicle-services/transfer-plates",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "luxury_threshold": "Connecticut charges 7.75% on a passenger or combination vehicle whose total cost, with taxable add-ons and fees, is over $50,000 before trade-in. The app picks the rate from the selling price after the dealer discount. Check the rate when add-ons or the doc fee carry the total over $50,000.",
+  "luxury_exclusions": "The 7.75% rate does not apply to a vehicle over 12,500 lb GVWR or to a nonresident on active duty in Connecticut (4.5%). Check the rate for those buyers.",
+  "warranty_rate": "Service and extended warranties are always taxed at 6.35%, never 7.75%. On a deal over $50,000, the app taxes them at the deal's rate; check that line.",
+  "trade_dealer_only": "Connecticut gives full trade-in credit on a purchase from a licensed dealership (DMV).",
+  "registration_term": "The $120 passenger registration and the $24 Passport to the Parks fee are for a three-year registration. A shorter first term or a senior one-year registration changes the amount.",
+  "plate_transfer_equity": "A plate transfer pays a new registration less the months left on the old one. The app fills the full registration fee; the certifier applies the credit.",
+  "emissions_age": "The $40 emissions exemption fee applies when the vehicle is four years old or newer. The app counts age as the deal's year less the model year (0 to 4 pays)."
+ },
+ "trade_nuances": [
+  "trade_dealer_only"
+ ],
+ "nuances": [
+  "luxury_threshold",
+  "luxury_exclusions",
+  "warranty_rate"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "25.00",
+   "source": "dmv_fees"
+  },
+  {
+   "key": "lien",
+   "name": "Lien fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "financed"
+   ],
+   "source": "dmv_fees"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, passenger, three years",
+   "kind": "flat",
+   "amount": "120.00",
+   "source": "dmv_fees",
+   "unverified": "registration_term"
+  },
+  {
+   "key": "plate",
+   "name": "Plate fee",
+   "kind": "flat",
+   "amount": "5.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "dmv_fees"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Plate transfer: new registration less the old term's credit",
+   "kind": "flat",
+   "amount": "0.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "dmv_plate_transfer",
+   "unverified": "plate_transfer_equity"
+  },
+  {
+   "key": "administrative",
+   "name": "Administrative fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "source": "dmv_fees"
+  },
+  {
+   "key": "clean_air",
+   "name": "Clean Air Act fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "dmv_fees"
+  },
+  {
+   "key": "parks",
+   "name": "Passport to the Parks fee, three years",
+   "kind": "flat",
+   "amount": "24.00",
+   "source": "dmv_fees",
+   "unverified": "registration_term"
+  },
+  {
+   "key": "greenhouse_gas",
+   "name": "Greenhouse gas fee (certificate of origin)",
+   "kind": "flat",
+   "amount": "15.00",
+   "when": [
+    "new"
+   ],
+   "source": "dmv_fees"
+  },
+  {
+   "key": "emissions_exemption",
+   "name": "Emissions exemption fee (four years old or newer)",
+   "kind": "age",
+   "source": "dmv_fees",
+   "unverified": "emissions_age",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "4",
+      "amount": "40.00"
+     },
+     {
+      "low": "5",
+      "high": null,
+      "amount": "0.00"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "state": "VA",
+ "name": "Virginia",
+ "good_from": "2026-08-10",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "none",
+  "rebate_before_tax": true,
+  "min_tax": "75",
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4.15",
+ "state_rate_source": "va_code_58_1_2402",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "va_code_58_1_2402",
+   "title": "Va. Code § 58.1-2402: \"4.15 percent beginning on and after July 1, 2016, of the sale price of each motor vehicle sold in Virginia\"; \"The minimum tax levied on the sale of any motor vehicle in the Commonwealth that is subject to taxation at a rate exceeding zero percent shall be $75\"",
+   "url": "https://law.lis.virginia.gov/vacode/58.1-2402/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "va_code_58_1_2401",
+   "title": "Va. Code § 58.1-2401: \"'Sale price' means the total price paid for a motor vehicle and all attachments thereon and accessories thereto ... without any allowance or deduction for trade-ins or unpaid liens or encumbrances. However, 'sale price' does not include (i) any manufacturer rebate or manufacturer incentive payment applied to the transaction\"",
+   "url": "https://law.lis.virginia.gov/vacode/58.1-2401/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_sut",
+   "title": "Virginia DMV, Sales and Use Tax: \"Virginia is required to collect a 4.15% Sales and Use Tax (SUT) at the time of titling\"; \"The amount due is based on the vehicle's gross sales price, or $75, whichever is greater\"; the gross sales price \"is the cost of the vehicle after any rebates or incentives are applied. It includes the dealer processing fee, but does not include any other price reductions, such as credit for trade-ins\"; example: $40,000 car with a $5,000 trade, \"the gross sales price is still $40,000\"",
+   "url": "https://www.dmv.virginia.gov/vehicles/taxes-fees/sut",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_201",
+   "title": "Virginia DMV, DMV 201 Fees (08/10/2026): Vehicle Registration, \"Passenger - 4,000 lbs or less $30.75\", \"Passenger - 4,001 lbs to 6,500 lbs $35.75\"; \"Original title $15.00\"; \"Supplemental lien title $15.00\"; \"Registration transfer fee $2.00\"; emissions, local registration and Highway Use Fee notes",
+   "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv201.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "no_trade_credit": "Virginia gives no trade-in credit: the tax is on the gross sales price before the trade (DMV example: $40,000 with a $5,000 trade is taxed on $40,000).",
+  "local_registration": "Localities in DMV's Local Vehicle Registration Program may add local fees, and Northern Virginia localities add $2 for emissions. They are not built in.",
+  "highway_use_fee": "A Highway Use Fee may be added to the registration of a fuel-efficient or electric vehicle. The deal does not say the fuel type yet.",
+  "registration_term": "DMV 201 lists the yearly passenger fee. A multi-year registration multiplies it."
+ },
+ "trade_nuances": [
+  "no_trade_credit"
+ ],
+ "nuances": [
+  "local_registration",
+  "highway_use_fee"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Original title",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "dmv_201"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, passenger, one year (by weight)",
+   "kind": "weight",
+   "when": [
+    "new_plate"
+   ],
+   "source": "dmv_201",
+   "unverified": "registration_term",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "4000",
+      "amount": "30.75"
+     },
+     {
+      "low": "4000.01",
+      "high": "6500",
+      "amount": "35.75"
+     }
+    ]
+   }
+  },
+  {
+   "key": "transfer_registration",
+   "name": "Registration transfer fee",
+   "kind": "flat",
+   "amount": "2.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "dmv_201"
+  }
+ ]
+}

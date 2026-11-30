@@ -146,8 +146,9 @@ def _sheet_lines(rules: StateRules, inputs: DealInputs, **v) -> tuple:
         ("Gross sales price", cents(v["gross"])),
         ("Dealer discount", cents(-inputs.dealer_discount)),
         ("Trade-in allowance", cents(-v["trade_allowance"])),
-        ("Trade-in credit against tax", cents(-v["credit"])),
     ]
+    if rules.trade_credit_rate is None:
+        lines.append(("Trade-in credit against tax", cents(-v["credit"])))
     if rules.rebate_before_tax:
         lines.append(("Manufacturer rebate (before tax)",
                       cents(-inputs.manufacturer_rebate)))
@@ -163,8 +164,17 @@ def _sheet_lines(rules: StateRules, inputs: DealInputs, **v) -> tuple:
         rate_note = ", price bracket"
     lines += [
         ("Taxable base", v["taxable_base"]),
-        (f"State tax ({_pct(v['state_rate'])}{rate_note})", v["state_tax"]),
     ]
+    if rules.trade_credit_rate is None:
+        lines.append((f"State tax ({_pct(v['state_rate'])}{rate_note})", v["state_tax"]))
+    else:
+        lines += [
+            (f"State tax before trade-in credit ({_pct(v['state_rate'])}{rate_note})",
+             cents(v["state_tax"] + v["split_credit_tax"])),
+            (f"Trade-in credit ${v['credit']:,.2f} on the "
+             f"{_pct(v['split_rate'])} part only", cents(-v["split_credit_tax"])),
+            ("State tax", v["state_tax"]),
+        ]
     for band, amount in zip(rules.bands, v["band_taxes"]):
         top = "and up" if band.high is None else f"to ${band.high:,.2f}"
         lines.append((f"Extra state tax ({_pct(band.rate)} on ${band.low:,.2f} {top})",
@@ -260,7 +270,7 @@ def calculate_retail_deal(
     # Step 7: subtract the trade-in credit -> taxable base.
     trade_allowance = inputs.trade.allowance if inputs.trade else ZERO
     trade_payoff = inputs.trade.payoff if inputs.trade else ZERO
-    credit = trade_credit(rules, trade_allowance)
+    credit = trade_credit(rules, trade_allowance, vehicle.is_new)
     # Charges the sheet leaves untaxed come back out of the base; taxed
     # products and government fees go in (question 9).
     untaxed_in_gross = ZERO
@@ -275,7 +285,11 @@ def calculate_retail_deal(
         taxed_after_gross += inputs.optional_products
     if taxed(CHARGE_GOVERNMENT_FEES):
         taxed_after_gross += inputs.government_fees
-    taxable_base = after_discount - untaxed_in_gross + taxed_after_gross - credit
+    # A credit on part of the rate (Oklahoma) leaves the base whole and
+    # comes off the state tax at that part's rate, after step 8.
+    split_credit = rules.trade_credit_rate is not None and rules.tax_kind != TAX_NONE
+    taxable_base = after_discount - untaxed_in_gross + taxed_after_gross - (
+        ZERO if split_credit else credit)
     # Question 17: the state's value for the vehicle in place of the
     # price (after the dealer discount), or the greater of the two.
     value_adjust = ZERO
@@ -298,6 +312,14 @@ def calculate_retail_deal(
     taxable_base = cents(taxable_base)
     # Step 8: state tax = state rate x the taxable base (rate from preset data).
     state_tax = cents(taxable_base * state_rate)
+    # The trade-in credit on its part of the rate (never more than the
+    # base, never at more than the whole state rate).
+    split_rate = ZERO
+    split_credit_tax = ZERO
+    if split_credit:
+        split_rate = min(rules.trade_credit_rate, state_rate)
+        split_credit_tax = cents(min(credit, taxable_base) * split_rate)
+        state_tax = cents(state_tax - split_credit_tax)
     # Question 13: extra state tax on slices of the taxable base.
     band_taxes = [ZERO if rules.tax_kind == TAX_NONE else cents(band.tax_on(taxable_base))
                   for band in rules.bands]
@@ -383,7 +405,8 @@ def calculate_retail_deal(
             total_tax=total_tax, government_fees=government_fees,
             amount_due=amount_due, base_rate=base_rate, band_taxes=band_taxes,
             value_adjust=value_adjust, state_value=state_value,
-            min_tax_add=min_tax_add,
+            min_tax_add=min_tax_add, split_rate=split_rate,
+            split_credit_tax=split_credit_tax,
         )
 
     # --- Payment estimate (only when term and rate were supplied) -------

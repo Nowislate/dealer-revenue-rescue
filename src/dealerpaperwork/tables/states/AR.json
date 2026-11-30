@@ -1,0 +1,125 @@
+{
+ "state": "AR",
+ "name": "Arkansas",
+ "good_from": "2026-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "local_cap": "2500",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "products"
+  ],
+  "lease_tax": "monthly",
+  "brackets": [
+   {"from_price": "0", "rate": "0"},
+   {"from_price": "4000", "rate": "0.035"},
+   {"from_price": "10000", "rate": "0.065"}
+  ],
+  "brackets_used_only": true
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.5",
+ "state_rate_source": "dfa_faq",
+ "local_rates": "place",
+ "local_rates_file": "ar_local_rates.json",
+ "zip_areas_file": "ar_zip_areas.json",
+ "sources": [
+  {
+   "key": "dfa_faq",
+   "title": "Arkansas DFA, FAQs for the Office of Motor Vehicle: \"New Vehicle – 6.5% Used Vehicle – $4,000 through $9,999 will be 3.5% Used Vehicle – $3,999 and below no sales tax due\"",
+   "url": "https://www.dfa.arkansas.gov/office/motor-vehicle/faqs-for-dsmv/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dfa_recent",
+   "title": "Arkansas DFA, Recent Changes in the Law (Act 1013 of 2021): \"a reduced State sale and use tax rate of 3.5% on the sale of a used motor vehicle ... at least four thousand dollars ($4,000) but less than ten thousand dollars ($10,000)\"; \"If the total price ... is ($10,000) or more the vehicle will be taxed at the rate of (6.5%)\"; \"Local tax will not be subject to the reduced state tax rate\"",
+   "url": "https://www.dfa.arkansas.gov/motor-vehicle/recent-changes-in-the-law",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dfa_fees",
+   "title": "Arkansas DFA, MyDMV fee schedule: passenger cars \"3,000 Pounds or Less $17.00\", \"3,001 – 4,500 Pounds $25.00\", \"4,501 Pounds and Over $30.00\", validation decal $2.50, postage .50; trucks and vans rated 1/2 and 3/4 ton $21.00; \"Title fee $10.00\"; \"Tag transfer fee to another vehicle $1.00\"; \"Lien filing fee .50\"; electric vehicles $200.00",
+   "url": "https://dfa.arkansas.gov/wp-content/uploads/MyDMV-Fee-Schedule.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "gr12",
+   "title": "Arkansas Sales and Use Tax Rule GR-12 (Ark. Admin. Code 006.05.06-005, LII reprint): tax on vehicles \"shall be paid by the purchaser at the time of registration and application for certification of title\"; tax due on the difference after \"any credit resulting from the trade-in of any used motor vehicle or trailer\"; \"Trade-in credit shall be allowed only if the item taken in trade ... is a motor vehicle, trailer, or semitrailer\"; \"Sales or use tax is due on the gross receipts or proceeds received for an extended warranty or service contract\"",
+   "url": "https://www.law.cornell.edu/regulations/arkansas/006-05-06-Ark-Code-R-005-GR-12",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "gr91",
+   "title": "Arkansas Sales and Use Tax Rule GR-91 (LII reprint): \"All local taxes shall be collected only on the first $2,500.00 of gross receipts, gross proceeds, or sales price of a single motor vehicle\"; \"The local sales tax levied by the city and county of the purchaser's residence shall be due on the sale of a motor vehicle or trailer\"",
+   "url": "https://www.law.cornell.edu/regulations/arkansas/006-05-06-Ark-Code-R-005-GR-91",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "gr20",
+   "title": "Arkansas Sales and Use Tax Rule GR-20 (LII reprint): leases: the lessor remits tax on the purchase price at registration or registers exempt and collects sales tax and the long-term rental vehicle tax on each payment; \"The trade-in deduction ... shall not apply to leased motor vehicles\"",
+   "url": "https://www.law.cornell.edu/regulations/arkansas/006-05-06-Ark-Code-R-005-GR-20",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "gr121",
+   "title": "Arkansas Sales and Use Tax Rule GR-12.1 (LII reprint): a consumer who \"within forty-five (45) days of the date of purchase ... sells a different vehicle in lieu of a trade-in ... will be entitled to a credit\"",
+   "url": "https://www.law.cornell.edu/regulations/arkansas/006-05-06-Ark-Code-R-005-GR-12.1",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dfa_local",
+   "title": "Arkansas DFA, City and County Sales and Use Tax Rates, October - December 2026 table (city rate, county rate, total by city and county)",
+   "url": "https://www.dfa.arkansas.gov/wp-content/uploads/cityCountyTaxTable_Oct_Dec_2026.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sst_files",
+   "title": "Streamlined Sales Tax Governing Board, Arkansas rate file ARR2026Q4AUG28 and boundary file ARB2026Q4SEP17 (every address, ZIP+4 and ZIP to its county and city)",
+   "url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "buyer_pays_at_revenue_office": "Arkansas buyers pay the sales tax at the state revenue office when they register the car, not to the dealer (rule GR-12). The figure here is what the buyer will owe; the dealer does not collect it unless the store chooses to.",
+  "local_cap": "City and county tax apply only to the first $2,500 of a single vehicle's price (rule GR-91). The built-in figure applies the $2,500 limit after the trade-in; no source says whether the trade comes off before or after the limit.",
+  "used_under_4000": "A used vehicle under $4,000 owes no state tax. DFA says no tax is collected; whether city and county tax still apply under $4,000 is not stated. The built-in figure still charges city and county tax on it.",
+  "new_under_2500": "Rule GR-12 says no tax is due on a new or used vehicle sold for less than $2,500. The built-in figure does not apply that floor.",
+  "statute_rate_conflict": "Arkansas Code 26-53-150 as quoted by secondary sites shows 2.875% for used vehicles from $4,000 to $10,000; DFA's newer pages say 3.5%. The built-in figure uses DFA's 3.5%.",
+  "trade_conditions": "Arkansas allows the trade-in credit only for a motor vehicle, trailer or semitrailer taken in trade, not for a leased vehicle (rules GR-12 and GR-20). A vehicle the buyer sells privately within 45 days before or after the purchase earns the same credit at the revenue office (rule GR-12.1).",
+  "doc_fee_and_gap": "No official source read says whether the documentary fee or GAP is taxed in Arkansas. The built-in sheet taxes the documentary fee and all optional products (service contracts are taxed under rule GR-12).",
+  "rebate": "An older DFA rule counted manufacturer rebates in the taxed price; the current rule GR-12 does not say. The built-in sheet taxes the price before the rebate.",
+  "truck_rating": "Trucks and vans rated 1/2 ton or 3/4 ton (and 1 ton for personal use) pay $21.00. The built-in figure uses $21.00 for every light truck; a heavier rating pays more.",
+  "plate_transfer_class": "A plate moved to a vehicle in a higher weight class also pays the difference between classes ($8.00 on the DFA schedule).",
+  "ev_fee": "Electric ($200) and plug-in hybrid ($100) vehicles pay a higher registration fee. The deal does not say the fuel type yet."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "buyer_pays_at_revenue_office",
+  "local_cap",
+  "used_under_4000",
+  "new_under_2500",
+  "statute_rate_conflict",
+  "doc_fee_and_gap",
+  "rebate",
+  "ev_fee"
+ ],
+ "fees": [
+  {"key": "title", "name": "Title fee", "kind": "flat", "amount": "10.00", "source": "dfa_fees"},
+  {"key": "lien", "name": "Lien filing fee", "kind": "flat", "amount": "0.50", "when": ["financed"], "source": "dfa_fees"},
+  {"key": "registration", "name": "Registration (passenger car by weight; light truck)", "kind": "weight", "when": ["new_plate"], "source": "dfa_fees", "unverified": "truck_rating",
+   "schedule": {
+    "auto": [{"low": "0", "high": "3000", "amount": "17.00"}, {"low": "3001", "high": "4500", "amount": "25.00"}, {"low": "4501", "high": null, "amount": "30.00"}],
+    "truck": [{"low": "0", "high": "10000", "amount": "21.00"}]
+   }},
+  {"key": "decal", "name": "Validation decal", "kind": "flat", "amount": "2.50", "when": ["new_plate"], "source": "dfa_fees"},
+  {"key": "postage", "name": "Postage", "kind": "flat", "amount": "0.50", "when": ["new_plate"], "source": "dfa_fees"},
+  {"key": "plate_transfer", "name": "Tag transfer fee", "kind": "flat", "amount": "1.00", "when": ["plate_transfer"], "source": "dfa_fees", "unverified": "plate_transfer_class"}
+ ]
+}

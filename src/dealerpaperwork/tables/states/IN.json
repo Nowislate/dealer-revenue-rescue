@@ -1,0 +1,108 @@
+{
+ "state": "IN",
+ "name": "Indiana",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly",
+  "lease_reduction_taxed": true
+ },
+ "lease": "not_built",
+ "state_rate_percent": "7",
+ "state_rate_source": "in_28s",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "in_28s",
+   "title": "Indiana DOR Sales Tax Information Bulletin #28S, Sales of Motor Vehicles and Trailers (May 2026): \"normal 7% rate\"; \"A manufacturer's rebate, as shown on the customer's written purchase agreement, is a form of payment. It is not a reduction in the dealer's gross retail selling price\"; \"The deduction for a trade-in allowance applies only to 'like-kind exchanges' in which the motor vehicle ... to be traded in is owned and titled in the name of the customer\"; a documentation fee is \"subject to sales tax\" while a separately stated \"convenience fee\" is not",
+   "url": "https://www.in.gov/dor/files/sib28s.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "in_28l",
+   "title": "Indiana DOR Sales Tax Information Bulletin #28L, Leases of Motor Vehicles and Trailers (November 2025): the dealer \"must collect Indiana sales tax on all capital cost reduction payments made upon lease origination\" (initial cash down payments, manufacturer's rebates, first month's payment); the lessor reports sales tax on the monthly payments; \"Indiana statute exempts trade equity applied as a capital cost reduction payment if the vehicle being traded is 'titled' to the customer\"",
+   "url": "https://www.in.gov/dor/files/sib28l.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "in_fees",
+   "title": "Indiana BMV Fee Chart (revised 1/1/26): passenger motor vehicle registration $21.35; Issue, duplicate or replace title $15.00; Transfer, amend, duplicate or replacement plate, decal, or certificate of registration $9.50; Transportation Infrastructure Improvement Fee $15.00; Electric Vehicle Supplemental Fee $242.00; Hybrid Vehicle Supplemental Fee $81.00",
+   "url": "https://www.in.gov/bmv/files/Fee_Chart.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "in_dor_sales",
+   "title": "Indiana DOR, Sales Tax: \"register to collect a seven percent sales tax\"",
+   "url": "https://www.in.gov/dor/business-tax/sales-tax/",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "The trade-in comes off the price only for a like-kind exchange: a motor vehicle for a motor vehicle, owned and titled in the customer's name (a married couple counts as one person with a marriage license and the same address), exchanged with the dealer in one transaction. Cash or credit toward a later purchase does not qualify. Debt on the trade is not consideration, and negative equity is not taxed (Bulletin #28S). A previously leased trade qualifies only if the lessee bought it and tax was paid on the full price.",
+  "rebate_taxed": "A manufacturer's rebate is a payment and does not lower the taxed price. The rule sheet is set so the rebate stays taxed. A manufacturer's price reduction or an unreimbursed dealer discount does lower it.",
+  "convenience_fee": "Indiana taxes a documentation fee but not a separately stated 'convenience fee' for BMV paperwork done after delivery (IC 9-14.1-3-3, Bulletin #28S). The app taxes the dealer fee. If the dealer charges a qualifying convenience fee, leave that part out of the taxed dealer fee.",
+  "excise_tax": "Indiana also charges a vehicle excise tax (by the vehicle's age and value) and, in many counties, a wheel tax and surtax, at registration. They are not built in and the Fee Chart does not list them; confirm and add them where the dealer collects them.",
+  "ev_hybrid_fee": "An electric vehicle owes a $242 supplemental fee and a hybrid $81 at registration (Fee Chart). The deal does not say the fuel type.",
+  "lease_negative_equity": "On a lease, negative equity rolled into the payments is not taxed, spread evenly over the term (Bulletin #28L). The app taxes each payment in full and does not remove it. Indiana lease tax is not built in yet: the rule sheet's lease choices cannot carry this deduction.",
+  "registration_timing": "The $21.35 passenger fee and the $15 infrastructure fee are the Fee Chart's no-proration amounts. The BMV may date or prorate a registration differently for a vehicle that already has plates."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "rebate_taxed",
+  "convenience_fee",
+  "excise_tax",
+  "ev_hybrid_fee",
+  "lease_negative_equity"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "in_fees"
+  },
+  {
+   "key": "registration",
+   "name": "Passenger vehicle registration",
+   "kind": "flat",
+   "amount": "21.35",
+   "when": [
+    "new_plate"
+   ],
+   "source": "in_fees",
+   "unverified": "registration_timing"
+  },
+  {
+   "key": "infrastructure",
+   "name": "Transportation Infrastructure Improvement Fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "in_fees",
+   "unverified": "registration_timing"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Plate transfer fee",
+   "kind": "flat",
+   "amount": "9.50",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "in_fees"
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "state": "FL",
+ "name": "Florida",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "built_in": true
+ },
+ "state_rate_percent": "6",
+ "state_rate_source": "fdor_sales_tax",
+ "local_rates": "county",
+ "local_rates_file": "fl_surtax_rates.json",
+ "sources": [
+  {
+   "key": "fdor_sales_tax",
+   "title": "Florida Department of Revenue, Sales and Use Tax: \"Florida's general state sales tax rate is 6%\"",
+   "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "flhsmv_fees",
+   "title": "Florida Department of Highway Safety and Motor Vehicles, Fees (motor vehicle registration, license plate, initial registration and title fees)",
+   "url": "https://www.flhsmv.gov/motor-vehicles-tags-titles/fees/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "flhsmv_83140",
+   "title": "FLHSMV, License Plate Rate Chart, HSMV 83140 (Rev. 08/26): annual tax and other fees, automobiles private use \"Thru 2499\" $27.60, \"2500-3499\" $35.60, \"3500 Up\" $45.60; trucks thru 1999 $27.60, 2000-3000 $35.60, 3001-5000 $45.60; truck-tractor GVW 5001-5999 $72.35, 6000-7999 $99.35, 8000-9999 $114.60; \"The registration taxes in this section are not prorated\"; fees: $.10 Emergency Medical Services, $0.50 Reflectorization, $0.50 FRVIS, $1.00 Juvenile Justice, $1.00 Decal on Demand, $1.00 Air Pollution Control, $1.00 Law Enforcement Radio System, $1.50 Transportation Disadvantaged, $1.20 Surcharge for State Transportation, $2.80 Advanced Replacement, $2.50 Service Charge; \"Add $28.00 when metal license plate is to be issued\"",
+   "url": "https://www.flhsmv.gov/pdf/forms/83140.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "registration_term": "A first Florida registration runs to the owner's birthday. The chart says automobile and light truck registration taxes are not prorated, so the built-in figures are one year. A buyer who registers for two years owes twice the registration lines.",
+  "plate_transfer_fee": "Florida's plate transfer fee is unverified ($4.10 or $4.60, decision 10).",
+  "used_title_kind": "A used car takes the transfer title fee ($75.25) when already titled in Florida, or the original used fee ($85.25) when not. The deal does not say which yet.",
+  "statutory_addons": "The statutory fees and service charge make the base tax add up to FLHSMV's chart totals ($13.10 for an automobile or a truck to 5,000 lb, $11.60 for a heavier truck). A tax collector's branch office adds a $0.50 branch fee and mailing adds a decal mail fee; neither is built in."
+ },
+ "fees": [
+  {
+   "key": "title_new",
+   "name": "Title fee (original, new vehicle, electronic title)",
+   "kind": "flat",
+   "amount": "77.25",
+   "when": [
+    "new"
+   ],
+   "source": "flhsmv_fees"
+  },
+  {
+   "key": "title_used",
+   "name": "Title fee (used vehicle, electronic title)",
+   "kind": "flat",
+   "amount": "75.25",
+   "when": [
+    "used"
+   ],
+   "source": "flhsmv_fees",
+   "unverified": "used_title_kind"
+  },
+  {
+   "key": "lien",
+   "name": "Lien recording fee",
+   "kind": "flat",
+   "amount": "2.00",
+   "when": [
+    "financed"
+   ],
+   "source": "flhsmv_fees"
+  },
+  {
+   "key": "initial_registration",
+   "name": "Initial registration fee",
+   "kind": "flat",
+   "amount": "225.00",
+   "when": [
+    "first_registration"
+   ],
+   "source": "flhsmv_fees"
+  },
+  {
+   "key": "plate",
+   "name": "Original license plate fee",
+   "kind": "flat",
+   "amount": "28.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "flhsmv_fees"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "License plate transfer fee",
+   "kind": "flat",
+   "amount": "4.10",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "flhsmv_fees",
+   "unverified": "plate_transfer_fee"
+  },
+  {
+   "key": "registration_fees",
+   "name": "Registration statutory fees and service charge",
+   "kind": "weight",
+   "source": "flhsmv_83140",
+   "unverified": "statutory_addons",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "high": null,
+      "amount": "13.10"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "5000",
+      "amount": "13.10"
+     },
+     {
+      "low": "5001",
+      "high": "9999",
+      "amount": "11.60"
+     }
+    ]
+   }
+  },
+  {
+   "key": "registration",
+   "name": "Registration (base vehicle tax by weight)",
+   "kind": "weight",
+   "source": "flhsmv_fees",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "high": "2499",
+      "amount": "14.50"
+     },
+     {
+      "low": "2500",
+      "high": "3499",
+      "amount": "22.50"
+     },
+     {
+      "low": "3500",
+      "high": null,
+      "amount": "32.50"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "1999",
+      "amount": "14.50"
+     },
+     {
+      "low": "2000",
+      "high": "3000",
+      "amount": "22.50"
+     },
+     {
+      "low": "3001",
+      "high": "5000",
+      "amount": "32.50"
+     },
+     {
+      "low": "5001",
+      "high": "5999",
+      "amount": "60.75"
+     },
+     {
+      "low": "6000",
+      "high": "7999",
+      "amount": "87.75"
+     },
+     {
+      "low": "8000",
+      "high": "9999",
+      "amount": "103.00"
+     }
+    ]
+   },
+   "unverified": "registration_term"
+  }
+ ]
+}

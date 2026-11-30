@@ -342,3 +342,94 @@ other way round.
     county on the deal. The setup math check (decision 21) is unchanged.
     The public repository takes 1.2.0 as a new commit on its history; no
     private history is published.
+33. **The buyer's registration ZIP presets tax and registration in every
+    state and DC; the launch waits for it (Lane, 2026-11-30).** Lane:
+    "I'm not approving anything that doesn't preset the tax and
+    registration by the buyer's registration zip code. Subject to the
+    user's approval so let's prioritize that." This replaces decision
+    22's line "No other state ships pre-filled". On every retail and
+    lease deal, the buyer's registration ZIP fills the state, the county
+    when the ZIP sits in one, the state's rule sheet and rate, and the
+    title, registration and plate fees a dealer collects at the sale,
+    for all 50 states and DC. Lane picked on the card (00:33 UTC): the
+    person who certifies the deal approves the filled figures in the
+    same step as decision 3; no second sign-off per deal. Managers still
+    approve each table at setup (decision 2). Each state ships as a
+    dated data file in `src/dealerpaperwork/tables/states/`, citing an
+    official state source for every rate and fee. Lane (00:36 UTC): "any
+    nuance in this rule is an alert for the certifier to confirm or
+    override ... They need to know and log that they're certifying the
+    process. We're not the referee." So a nuance (a figure no source
+    proves yet, an edge case, a document a state needs) is an alert,
+    not a block: the certifier confirms the filled figure or keeps their
+    own amount, by name, and the log records it. The app never asks or
+    judges why; a note is optional. This replaces decision 10's "flag and
+    block" for these tables. A stop stays a stop only where the app
+    cannot figure an amount at all: a fee that needs a fact the deal
+    has not given (weight, price, MSRP, model year, plate transfer,
+    financed) asks for it and never assumes one. A ZIP that
+    crosses a county or state line waits for the clerk's pick, as in
+    decision 32. Fees a town bills after the sale (property and excise
+    taxes the dealer never collects) are left out. The setup math check
+    (decisions 21 and 22) stays. Out-of-state buyers (Lane, 00:35 UTC):
+    "This requires an extra step of diligence because there's a lot of
+    nuance and it's wheels on the ground. If I buy a car from out of
+    state and I don't have a bill of lading that it's shipped to me to
+    my registration state..." Out-of-state deals are built after the
+    in-state layer. Each deal says how the car leaves (carrier with a
+    bill of lading, driven out by the buyer, picked up for the buyer, or
+    delivered by the dealer), and each selling state's rule is keyed to
+    that answer from an official source, with an edge-case register
+    Lane reviews before that code ships. Release waits until every
+    jurisdiction has a table (`us_tables.missing_states()` is empty) and
+    the out-of-state layer is done.
+    Format growth under this decision (2026-11-30, no new ruling; these
+    follow the sources): (a) a trade-in credit for a new vehicle only
+    (rule sheet `new_only`; Ohio, OAC 5703-9-36), so a used Ohio deal
+    carries no credit instead of full credit and an alert; (b) a state
+    whose local rate follows the dealership, not the buyer (TN, UT, NV,
+    AL, AZ, IL, KS, WA, by their own sources) ships its table with
+    `local_by: dealer` and no place; the store names its own county or
+    area on the rule sheet at setup, and until it does the local rate is
+    a stop; (c) a table's trade nuances (`trade_nuances`) show only when
+    the deal has a trade; (d) when the store's approved rule sheet and
+    the built-in table differ on the trade-in credit, a deal with a
+    trade carries an alert for the certifier; (e) a fee may carry its
+    own amount per county (`by_county`; a $0 base means only the listed
+    counties charge it), and a weight tax per pound is its own fee kind
+    (`per_pound`, one rate or a rate per weight band), so county fees and
+    weight taxes preset instead of sitting in alerts; (f) a trade-in
+    credit may lower only part of the state rate (rule sheet
+    `trade_credit_rate`; Oklahoma, whose 3.25% excise takes no credit
+    and whose 1.25% sales tax is figured after the trade, SB 984
+    (2023)), so an Oklahoma deal with a trade presets the source figure
+    instead of 4.5% with no credit and an alert. It runs only on a sheet
+    with no local rate and no extra taxes.
+    Out-of-state layer (Lane cleared the register on the card,
+    2026-11-30 22:50 UTC: "Cleared, build it"): a retail deal whose buyer
+    registers in another state runs on `tables/out_of_state.json`, built
+    from `docs/out-of-state-register/` by
+    `scripts/build_out_of_state_table.py`. The deal says how the car
+    leaves (carrier with a bill of lading, buyer drives out, picked up
+    for the buyer, dealer delivers); the store's state's rule for that
+    way out sets the tax: none, its own state rate, a fixed rate (by home
+    state where its chart lists one), or the buyer's home-state rate up
+    to a cap, with any most-tax limit. No local tax is built for these
+    deals. Every open item in the register (222), the state's document,
+    and the way-out rule are alerts the certifier confirms or overrides;
+    where the register does not prove a rule, the filled tax is the
+    closest named case (an agent's pickup is filled as the buyer driving
+    out) and its alert says so. The stops are missing facts only: how
+    the car leaves, and the home-state rate where the store's state
+    collects at that rate. The home state's own title, registration and
+    tax stay the buyer's; the clerk types any fees the store collects
+    for them. A lease to an out-of-state buyer is not built: it carries
+    one alert and keeps the store's rates.
+34. **Release 1.3.0 (Lane, 2026-11-30).** Lane picked "Publish v1.3.0
+    now" on the card in the project thread, 23:20 UTC. Release 1.3.0
+    publishes decision 33: the buyer's registration ZIP presets tax and
+    registration in all 50 states and the District of Columbia, the
+    certifier confirms or overrides each nuance in the certify step, and
+    out-of-state retail deals follow the store's state rule for how the
+    car leaves. The public repository takes 1.3.0 as a new commit on its
+    history; no private history is published.

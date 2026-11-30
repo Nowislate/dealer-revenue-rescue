@@ -1,0 +1,1834 @@
+{
+ "state": "SD",
+ "name": "South Dakota",
+ "good_from": "2025-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "upfront_total"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4",
+ "state_rate_source": "sd_statute",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "sd_statute",
+   "title": "SDCL 32-5B-1: \"a person shall pay an excise tax at the rate of four percent on the purchase price of any motor vehicle ... purchased or acquired for use on the streets and highways of this state\"; SDCL 32-5B-4: for a new vehicle \"the total consideration whether received in money or otherwise. However, when a motor vehicle is taken in trade as a credit or part payment on a new motor vehicle, the credit or trade-in value allowed by the seller shall be deducted from the total consideration\"; used vehicle sold by a dealer: \"the credit or trade-in value allowed by the dealer shall be deducted from the consideration so that the net consideration is established\"; closed lease: \"all lease payments including cash, rebates, the net trade-in, extended warranties, administrative fees, acquisition fees, or any other fees\"",
+   "url": "https://sdlegislature.gov/api/Statutes/32-5B-4.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sd_rate",
+   "title": "SDCL 32-5B-1 (rate section): \"a person shall pay an excise tax at the rate of four percent on the purchase price of any motor vehicle\"",
+   "url": "https://sdlegislature.gov/api/Statutes/32-5B-1.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sd_taxfact",
+   "title": "SD DOR, Motor Vehicle Sales and Purchases tax fact (July 2023): \"Dealers are not required to collect or pay the motor vehicle excise tax on motor vehicles they sell\"; fees with purchase of a vehicle taxed by the 4% excise tax: certification charge, delivery fee, \"Documentation Fee - Included in Sale Price\", new car preparation charges; \"Documentation Fee - Not Included in Sale Price\" takes sales or use tax; \"Extended service contracts ... are subject to the motor vehicle excise tax when sold at the time of the vehicle purchase\"; interest, credit life and disability, GAP and mechanical breakdown insurance are exempt",
+   "url": "https://dor.sd.gov/media/lynnmg3l/motor-vehicle-sales-purchases.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sd_manual",
+   "title": "SD Division of Motor Vehicles Procedures Manual (8-30-2016), purchase price for excise tax, used vehicle sold by a licensed dealer: \"When a vehicle/large boat is taken in trade by the dealer as a credit or partial payment, the trade allowance must be deducted\"; \"Rebates are taxable\"; \"Any tangible property can be used for trade-in value.\"",
+   "url": "https://dor.sd.gov/media/cbdp0cnb/procedures-manual.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sd_fees",
+   "title": "SD DOR, All Vehicles - Title, Fees & Registration: motor vehicle excise tax \"4% of purchase price\"; \"Title Fee $10\"; \"Lien Notation Fee $10\"; \"Technology Fee (*) $2\" (effective July 1, 2025); license plate fees \"are based on the weight and year of the vehicle\"; Solid Waste Fee $1; Highway Patrol Fee $1; Plate Mailing Fee $12; Registration Mailing Fee $2.50; Electric Fee $100; Wheel Tax Fee set by county",
+   "url": "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sd_plate",
+   "title": "SD DOR, Staggered Non-commercial vehicle license Fee (post 4/01/2015): vehicle age 0-9 years, fee per month $3.00 (1-2000 lb), $6.00 (2001-4000), $9.00 (4001-6000), $12.00 (over 6000); 10+ years $2.10, $4.20, $6.30, $8.40; the table prices 1 to 18 months",
+   "url": "https://dor.sd.gov/media/qoolm3x4/non-commercial-vehicle-license-fee.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sd_wheel",
+   "title": "South Dakota Department of Revenue, County Wheel Tax (revised 1/2026): County Wheel Tax Fees by county and weight (\"Weight < 2001\", \"2001 - 4000\", \"4001 - 6000\", \"> 6000\") per wheel, with a \"Maximum\" per vehicle, for example Minnehaha $4, $4, $4, $5, maximum $60; Pennington $5 each, maximum $60; Beadle $2 each, maximum $8; Harding, Hyde, Jones, McPherson and Oglala Lakota $0",
+   "url": "https://dor.sd.gov/businesses/motor-vehicle/county-wheel-tax/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sdcl_32_5a",
+   "title": "SDCL 32-5A-1: a county \"may, by ordinance, impose a wheel tax on all motor vehicles ... registered in the county at a rate not to exceed five dollars per vehicle wheel\"; \"The total vehicle tax may not exceed sixty dollars per vehicle\"; SDCL 32-5A-3: \"Upon purchasing a vehicle from a dealer, the purchaser shall pay the appropriate tax at the time of title transfer\"",
+   "url": "https://sdlegislature.gov/api/Statutes/32-5A-1.html",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "South Dakota deducts the trade-in value the dealer allows from the price of a new or used vehicle. The statute names no owner-match or one-trade condition, and any tangible property can be the trade (2016 DMV manual). A county treasurer page asks that the traded vehicle be in the buyer's name; confirm.",
+  "rebate_taxable": "The DMV manual says \"Rebates are taxable\" and the statute's total consideration includes rebates, so a manufacturer rebate does not lower the tax base. The manual is dated 2016; if the buyer takes the rebate as a price reduction on the bill of sale, confirm with the county treasurer.",
+  "doc_fee": "A documentation fee included in the sale price is taxed at 4% excise tax; one billed apart from the sale price takes sales or use tax (4.2% plus any city tax) instead. The dealer fee is taxed here as part of the sale price.",
+  "products_mixed": "Extended service contracts sold with the vehicle are taxed by the excise tax; interest, credit life and disability, GAP and mechanical breakdown insurance are exempt. Optional products are left out of the taxed amount; add a service contract to the base by hand.",
+  "dealer_not_collecting": "South Dakota's DOR says dealers are not required to collect or pay the motor vehicle excise tax; the buyer pays it to the county treasurer within 45 days of purchase. The figure here is the tax the buyer will owe. Tax paid to another state on the vehicle is credited (SDCL 32-5B-11).",
+  "exempt_old_vehicle": "A vehicle eleven or more model years old sold for $2,500 or less before trade-in is exempt from the excise tax (SDCL 32-5B-2). The engine does not apply the exemption.",
+  "county_wheel_tax": "South Dakota's county wheel tax is a rate per wheel by weight, capped per vehicle (DOR chart, SDCL 32-5A-1). The built-in figure is for a four-wheel vehicle, paid by the buyer at title transfer (SDCL 32-5A-3). Change it for a vehicle with more wheels. Some counties also add a $25 administration fee for titling entirely by mail; it is not built in.",
+  "registration_months": "South Dakota prices the registration by the month, from the purchase date to the plate's renewal month (first letter of the last name sets the month), anywhere from 1 to 18 months in the DOR chart. The built-in figure is 12 months; the app does not know the buyer's renewal month. Vehicles 10 or more years old pay about 70% as much, and pickups over 6,000 lb may register by gross weight.",
+  "tech_fee": "The DOR lists a $2 technology fee in both its title fee list and its registration fee list, \"applied to certain transactions\". It is built once on the title and once on the registration; confirm which applies.",
+  "mailing_fees": "The $12 plate mailing fee and $2.50 registration mailing fee on the DOR page are not built: they apply only when the county mails the plates or registration. The $100 electric vehicle fee is also not built because the deal does not say the fuel type.",
+  "no_plate_fee_lookup": "No plate transfer fee was found in the South Dakota sources read, so none is built.",
+  "lease_not_built": "A closed lease is taxed on total consideration: all lease payments plus cash, rebates, net trade, extended warranties and fees (SDCL 32-5B-4(7)), paid by the lessor or lessee at titling. That is not the same as taxing the total of payments, so a lease deal stops here."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "rebate_taxable",
+  "doc_fee",
+  "products_mixed",
+  "dealer_not_collecting",
+  "exempt_old_vehicle",
+  "mailing_fees",
+  "no_plate_fee_lookup"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "source": "sd_fees"
+  },
+  {
+   "key": "lien",
+   "name": "Lien notation fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "financed"
+   ],
+   "source": "sd_fees"
+  },
+  {
+   "key": "title_tech",
+   "name": "Technology fee (title)",
+   "kind": "flat",
+   "amount": "2.00",
+   "source": "sd_fees",
+   "unverified": "tech_fee"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, 12 months, non-commercial by weight (vehicle 0-9 years old)",
+   "kind": "weight",
+   "source": "sd_plate",
+   "unverified": "registration_months",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "2000",
+      "amount": "36.00"
+     },
+     {
+      "low": "2001",
+      "high": "4000",
+      "amount": "72.00"
+     },
+     {
+      "low": "4001",
+      "high": "6000",
+      "amount": "108.00"
+     },
+     {
+      "low": "6001",
+      "high": null,
+      "amount": "144.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "reg_tech",
+   "name": "Technology fee (registration)",
+   "kind": "flat",
+   "amount": "2.00",
+   "source": "sd_fees",
+   "unverified": "tech_fee"
+  },
+  {
+   "key": "solid_waste",
+   "name": "Solid waste fee",
+   "kind": "flat",
+   "amount": "1.00",
+   "source": "sd_fees"
+  },
+  {
+   "key": "highway_patrol",
+   "name": "Highway Patrol fee",
+   "kind": "flat",
+   "amount": "1.00",
+   "source": "sd_fees"
+  },
+  {
+   "key": "wheel_tax",
+   "name": "County wheel tax (four wheels, by weight)",
+   "kind": "flat",
+   "amount": "0",
+   "source": "sd_wheel",
+   "unverified": "county_wheel_tax",
+   "by_county": {
+    "Aurora": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Beadle": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    },
+    "Bennett": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Bon Homme": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Brookings": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Brown": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Brule": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Buffalo": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "12.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "12.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "12.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Butte": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "12.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "12.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "12.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Campbell": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    },
+    "Charles Mix": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Clark": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Clay": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Codington": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    },
+    "Corson": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Custer": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "10.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "10.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "12.00"
+       }
+      ]
+     }
+    },
+    "Davison": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Day": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Deuel": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Dewey": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Douglas": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Edmunds": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Fall River": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    },
+    "Faulk": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Grant": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Gregory": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Haakon": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Hamlin": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Hand": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Hanson": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Hughes": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Hutchinson": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Jackson": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Jerauld": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    },
+    "Kingsbury": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Lake": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Lawrence": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "10.00"
+       }
+      ]
+     }
+    },
+    "Lincoln": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Lyman": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Marshall": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "McCook": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Meade": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Mellette": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Miner": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Minnehaha": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Moody": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Pennington": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Perkins": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Potter": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    },
+    "Roberts": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Sanborn": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Spink": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Stanley": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Sully": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Todd": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    },
+    "Tripp": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Turner": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Union": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "16.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "16.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "16.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "16.00"
+       }
+      ]
+     }
+    },
+    "Walworth": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Yankton": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "20.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "20.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "20.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "20.00"
+       }
+      ]
+     }
+    },
+    "Ziebach": {
+     "kind": "weight",
+     "schedule": {
+      "any": [
+       {
+        "low": "0",
+        "high": "2000",
+        "amount": "8.00"
+       },
+       {
+        "low": "2001",
+        "high": "4000",
+        "amount": "8.00"
+       },
+       {
+        "low": "4001",
+        "high": "6000",
+        "amount": "8.00"
+       },
+       {
+        "low": "6001",
+        "high": null,
+        "amount": "8.00"
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

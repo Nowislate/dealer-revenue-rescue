@@ -1,0 +1,88 @@
+{
+ "state": "WV",
+ "name": "West Virginia",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "min_tax": "30",
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6",
+ "state_rate_source": "dmv_titles",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "dmv_titles",
+   "title": "West Virginia DMV, Titles: \"Standard fees include a $15.00 title fee, a 6% titling sales tax on vehicles with a net purchase price over $500 (or a flat $30.00 if the net price is under $500), a $10.00 lien recording fee (if applicable), and appropriate registration or transfer fees\"; \"the 6% titling tax is calculated on the net purchase price (Purchase Price minus Trade-In Value). The trade-in vehicle must be titled in West Virginia in the applicant's name to qualify for this tax credit. Note: Manufacturer rebates are fully taxable\"; \"the trade-in vehicle must be in the exact same name as the new vehicle being purchased and titled\"",
+   "url": "https://dmv.wv.gov/titles",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_new_residents",
+   "title": "West Virginia DMV, Moving to WV: \"Title Fee $15.00\"; \"Lien Fee (if applicable) $10.00\"; \"Regular Registration Fee $51.50\"; \"To receive tax credit on a vehicle being traded for a new vehicle purchased in West Virginia the trade-in must be first titled in West Virginia\"",
+   "url": "https://dmv.wv.gov/moving-wv",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "West Virginia's trade-in credit needs the trade titled in West Virginia in the exact same name as the vehicle bought and titled.",
+  "dealer_fee_in_price": "The app counts the dealer's doc fee and add-ons in the taxed purchase price.",
+  "registration_plate": "The $51.50 regular registration is one year. The DMV pages read do not set a plate transfer fee; check it when the buyer moves a plate."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "dealer_fee_in_price"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "dmv_titles"
+  },
+  {
+   "key": "lien",
+   "name": "Lien recording fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "financed"
+   ],
+   "source": "dmv_titles"
+  },
+  {
+   "key": "registration",
+   "name": "Regular registration fee",
+   "kind": "flat",
+   "amount": "51.50",
+   "when": [
+    "new_plate"
+   ],
+   "source": "dmv_new_residents",
+   "unverified": "registration_plate"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Plate transfer fee",
+   "kind": "flat",
+   "amount": "0.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "dmv_titles",
+   "unverified": "registration_plate"
+  }
+ ]
+}

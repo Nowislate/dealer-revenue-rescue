@@ -1,0 +1,82 @@
+{
+ "state": "GA",
+ "name": "Georgia",
+ "good_from": "2023-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly",
+  "value_rule": "state_value",
+  "value_used_only": true
+ },
+ "lease": "not_built",
+ "state_rate_percent": "7.0",
+ "state_rate_source": "dor_vehicle_taxes",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "dor_vehicle_taxes",
+   "title": "Georgia DOR, Vehicle Taxes - Title Ad Valorem Tax (TAVT) and Annual Ad Valorem Tax: \"The current TAVT rate is 7.0% of the fair market value of the vehicle\"; new residents 3%; family transfers 0.5%",
+   "url": "https://dor.georgia.gov/motor-vehicles/vehicle-taxes-title-ad-valorem-tax-tavt-and-annual-ad-valorem-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_tavt_faq",
+   "title": "Georgia DOR, Title Ad Valorem Tax (TAVT) FAQ: \"For a new motor vehicle, the fair market value is the greater of the retail selling price ... or the value listed in the state motor vehicle assessment manual. The higher number that is used is reduced by the trade-in value, as well as reduced by any rebate or cash discounts provided by the selling dealer at the time of the sale. Retail selling price ... includes charges for delivery, freight, doc fees, and other such fees\"; \"For a used motor vehicle, the fair market value is the value identified in the state motor vehicle assessment manual\"; \"A reduction is made for the trade-in when the sale was made by a dealer\"; trade-in value is \"the value of the motor vehicle as stated in the bill of sale\"",
+   "url": "https://dor.georgia.gov/title-ad-valorem-tax-tavt-faq",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dor_fees",
+   "title": "Georgia DOR, Motor Vehicles Fees, Fines, and Penalties: \"Original Title Application Fee $18\"; \"Title fee for change of ownership or Lien/Security interest added or deleted $18\"; \"License Plate Registration or Renewal Fee $20 Regular passenger car or lightweight pick-up truck\"; an owner \"may transfer their valid Georgia license plate ... after the license plate has been properly transferred at their County Tag Office\"",
+   "url": "https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/motor-vehicles-fees-fines-and-penalties",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "new_greater_value": "A new vehicle is taxed on the greater of its retail selling price (with doc, delivery and freight fees) or the assessment-manual value. The app taxes the price; when the manual value is higher, override the tax.",
+  "used_manual_value": "A used vehicle is taxed on the assessment-manual value, less the trade. Type that value as the state value. The app also adds the doc fee and add-ons to it; check the tax on a used deal with a doc fee.",
+  "rebate": "Georgia reduces the value by \"any rebate or cash discounts provided by the selling dealer\". The app takes the manufacturer rebate off before tax.",
+  "trade_bill_of_sale": "The trade-in credit is the trade's value on the bill of sale, and only on a dealer sale.",
+  "special_rates": "New Georgia residents pay 3%, and some family transfers pay 0.5%.",
+  "plate_transfer": "A transferred Georgia plate is moved at the County Tag Office. The DOR fee page lists no transfer fee.",
+  "registration_class": "The $20 registration is for a regular passenger car or light pickup. Other vehicles follow the DOR's plate schedule; alternative fuel vehicles owe an extra yearly fee."
+ },
+ "trade_nuances": [
+  "trade_bill_of_sale"
+ ],
+ "nuances": [
+  "new_greater_value",
+  "used_manual_value",
+  "rebate",
+  "special_rates",
+  "plate_transfer"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title application fee",
+   "kind": "flat",
+   "amount": "18.00",
+   "source": "dor_fees"
+  },
+  {
+   "key": "registration",
+   "name": "License plate registration fee",
+   "kind": "flat",
+   "amount": "20.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "dor_fees",
+   "unverified": "registration_class"
+  }
+ ]
+}

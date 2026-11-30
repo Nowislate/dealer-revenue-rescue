@@ -1,0 +1,216 @@
+{
+ "state": "PA",
+ "name": "Pennsylvania",
+ "good_from": "2025-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6",
+ "state_rate_source": "pa_dor_sut",
+ "local_rates": "county",
+ "local_rates_file": "pa_local_rates.json",
+ "sources": [
+  {
+   "key": "pa_dor_sut",
+   "title": "Pennsylvania Department of Revenue, Sales, Use and Hotel Occupancy Tax: \"The Pennsylvania sales tax rate is 6 percent. By law, a 1 percent local tax is added to purchases made in Allegheny County, and 2 percent local tax is added to purchases made in Philadelphia.\"",
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "penndot_b0910",
+   "title": "PennDOT Driver and Vehicle Services Bulletin 09-10: \"residents of the City of Philadelphia, who purchase vehicles on or after Oct. 8, 2009, must pay the 2 percent local sales and use tax rate, in addition to the 6 percent state sales tax\"; \"Allegheny County residents will continue to pay 7 percent sales tax\"",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dmv/documents/business-partners/driver-and-vehicle-services-bulletin/bulletin%2009-10.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "pa_sut_16_003",
+   "title": "Pennsylvania Department of Revenue letter ruling SUT-16-003: \"Sales tax is computed upon the full amount of the purchase price of a vehicle; however, the purchase price may be deducted by the amount of a trade-in allowed on the purchase if the trade-in occurs at the same time of the sale. 61 Pa. Code § 31.44(a). A separate or independent sale of a vehicle is not considered a trade-in\"",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/letterrulings/sut/documents/sut-16-003.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "penndot_fees",
+   "title": "PennDOT, Payments and Fees: \"Original Title Issuance: $72.00\"; \"Record a Lien — Title to Be Issued: $108.00\" (title plus lien); \"Passenger Vehicle Registration: $48.00\"; \"Registration fees include the cost of a standard registration plate for first-time issuance\"; \"Fee for Local Use — Annual fee ... $5.00\" in participating counties",
+   "url": "https://www.pa.gov/agencies/dmv/resources/payments-and-fees",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "penndot_b2513",
+   "title": "PennDOT Bulletin 25-13 (June 2025), effective July 1, 2025: \"Section 1927 fee for transfer of registration adjusts from $10 to $11\"; \"Section 1952(a) fee for Pennsylvania Certificates of Title adjusts from $67 to $72\"; \"Section 1953 fee for recording a lien adjusts from $33 to $36\"",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dmv/documents/business-partners/driver-and-vehicle-services-bulletin/bulletin-25-13.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "penndot_b2610",
+   "title": "PennDOT Bulletin 26-10 (July 2026): electric and plug-in hybrid vehicles owe an annual Road User Charge, enrolled on Form MV-600 at initial registration, paid by a separate check",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dmv/documents/business-partners/driver-and-vehicle-services-bulletin/bulletin-26-10.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "penndot_fee_local",
+   "title": "PennDOT Fact Sheet, Fee for Local Use (August 2026): \"a county may pass an ordinance to implement a fee of $5 for each vehicle registered to an address located in that county\"; \"The $5 fee also applies at the time a vehicle is initially registered\"; participating counties: Cumberland, Blair, Allegheny, Bucks, Westmoreland, Philadelphia, Dauphin, Chester, Greene, Cambria, York, Montgomery, Berks, Beaver, Centre, Lycoming, Mifflin, Schuylkill, Pike, Union, Erie, Butler, Delaware, Lackawanna, Wayne (11/1/2025), Susquehanna (5/14/2026), Bedford (8/12/2026)",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-fact-sheets/fs-feelocal.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "Pennsylvania's trade-in credit counts only when the trade happens at the same time as the sale. A separate sale of the buyer's car to the dealer is not a trade-in (61 Pa. Code § 31.44(a), letter ruling SUT-16-003).",
+  "dealer_fee_taxed": "The built-in sheet taxes the dealer's documentary fee. No Pennsylvania source in this table proves it yet.",
+  "rebate": "The built-in sheet taxes the price before the manufacturer's rebate. No Pennsylvania source in this table proves it yet.",
+  "local_use_fee": "The $5 Fee for Local Use is charged for each year of registration. The built-in figure is one year, matching the one-year registration line; a two-year registration owes $10.",
+  "road_user_charge": "An electric or plug-in hybrid vehicle owes the Road User Charge on Form MV-600, paid by a separate check (PennDOT Bulletin 26-10). The deal does not say the fuel type yet.",
+  "registration_term": "The built-in registration is one year ($48). A buyer may choose two years."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "dealer_fee_taxed",
+  "rebate",
+  "road_user_charge"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title fee",
+   "kind": "flat",
+   "source": "penndot_fees",
+   "amount": "72.00"
+  },
+  {
+   "key": "lien",
+   "name": "Lien recording fee",
+   "kind": "flat",
+   "source": "penndot_b2513",
+   "when": [
+    "financed"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "key": "registration",
+   "name": "Passenger registration, one year, standard plate included",
+   "kind": "flat",
+   "source": "penndot_fees",
+   "when": [
+    "new_plate"
+   ],
+   "amount": "48.00",
+   "unverified": "registration_term"
+  },
+  {
+   "key": "registration_transfer",
+   "name": "Transfer of registration",
+   "kind": "flat",
+   "source": "penndot_b2513",
+   "when": [
+    "plate_transfer"
+   ],
+   "amount": "11.00"
+  },
+  {
+   "key": "local_use_fee",
+   "name": "County Fee for Local Use, one year",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "new_plate"
+   ],
+   "source": "penndot_fee_local",
+   "unverified": "local_use_fee",
+   "by_county": {
+    "Cumberland": {
+     "amount": "5.00"
+    },
+    "Blair": {
+     "amount": "5.00"
+    },
+    "Allegheny": {
+     "amount": "5.00"
+    },
+    "Bucks": {
+     "amount": "5.00"
+    },
+    "Westmoreland": {
+     "amount": "5.00"
+    },
+    "Philadelphia": {
+     "amount": "5.00"
+    },
+    "Dauphin": {
+     "amount": "5.00"
+    },
+    "Chester": {
+     "amount": "5.00"
+    },
+    "Greene": {
+     "amount": "5.00"
+    },
+    "Cambria": {
+     "amount": "5.00"
+    },
+    "York": {
+     "amount": "5.00"
+    },
+    "Montgomery": {
+     "amount": "5.00"
+    },
+    "Berks": {
+     "amount": "5.00"
+    },
+    "Beaver": {
+     "amount": "5.00"
+    },
+    "Centre": {
+     "amount": "5.00"
+    },
+    "Lycoming": {
+     "amount": "5.00"
+    },
+    "Mifflin": {
+     "amount": "5.00"
+    },
+    "Schuylkill": {
+     "amount": "5.00"
+    },
+    "Pike": {
+     "amount": "5.00"
+    },
+    "Union": {
+     "amount": "5.00"
+    },
+    "Erie": {
+     "amount": "5.00"
+    },
+    "Butler": {
+     "amount": "5.00"
+    },
+    "Delaware": {
+     "amount": "5.00"
+    },
+    "Lackawanna": {
+     "amount": "5.00"
+    },
+    "Wayne": {
+     "amount": "5.00"
+    },
+    "Susquehanna": {
+     "amount": "5.00"
+    },
+    "Bedford": {
+     "amount": "5.00"
+    }
+   }
+  }
+ ]
+}

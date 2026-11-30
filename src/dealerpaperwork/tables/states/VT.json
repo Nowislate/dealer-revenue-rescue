@@ -1,0 +1,118 @@
+{
+ "state": "VT",
+ "name": "Vermont",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6",
+ "state_rate_source": "vsa_8903",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "vsa_8903",
+   "title": "32 V.S.A. § 8903: \"the tax shall be six percent of the taxable cost\"; for vehicles other than autos and light trucks \"six percent of the taxable cost of the motor vehicle or $2,486.00 for each motor vehicle, whichever is smaller\"",
+   "url": "https://legislature.vermont.gov/statutes/section/32/219/08903",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "vsa_8902",
+   "title": "32 V.S.A. § 8902(4)-(5): \"'Purchase price' means the gross consideration ... and shall include the cash consideration, if any, plus the value of any services or property given\"; for a purchaser \"who has paid tax on the purchase or use of a motor vehicle that was sold or traded by the purchaser\", taxable cost excludes \"The value allowed by the seller on any motor vehicle accepted by the seller as part of the consideration ..., provided the motor vehicle accepted by the seller is owned and previously or currently registered or titled by the purchaser, with no change of ownership since registration or titling\", and a private sale within three months up to clean trade-in value",
+   "url": "https://legislature.vermont.gov/statutes/section/32/219/08902",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_tax",
+   "title": "Vermont DMV, Purchase and Use Tax: \"due at the time of registration and/or title at the rate of 6% of the purchase price or the J. D. Power clean trade-in value, whichever is greater\"; Auto: 6%, no maximum",
+   "url": "https://dmv.vermont.gov/tax-title/vehicle-taxation",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_fees",
+   "title": "Vermont DMV, Registration fees (\"the fees below include the $2.00 Clean Air Fund Fee and the EV Infrastructure Fee\"): Auto (car) 1 Year Gas or Diesel $91.00, PHEV $135.50, BEV $178.00; 2 Years $167.00; \"Car/Motorcycle/Truck/Trailer, Transfer – $30.00\"; \"A motor vehicle warranty fee of $8.00 is imposed on the registration of each new motor vehicle\"",
+   "url": "https://dmv.vermont.gov/registrations/fees",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "vsa_2002",
+   "title": "23 V.S.A. § 2002: \"for any certificate of title ... $42.00\"; \"for each security interest noted upon a certificate of title ... $14.00\"",
+   "url": "https://legislature.vermont.gov/statutes/section/23/021/02002",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "Vermont excludes the trade only when the buyer paid Vermont tax on it and owned and registered it with no change of ownership since. A vehicle the buyer sold privately within three months may count, up to its clean trade-in value (32 V.S.A. § 8902).",
+  "book_value": "The DMV taxes the greater of the purchase price or the J.D. Power clean trade-in value. A Vermont Dealer Appraisal form may support a lower value.",
+  "rebate": "Vermont taxes the gross consideration. The app taxes the price before the manufacturer rebate.",
+  "dealer_fee_in_price": "The app counts the dealer's doc fee and add-ons in the taxed price.",
+  "fuel_type": "The $91 one-year registration is for gas or diesel. Plug-in hybrids pay $135.50, electric $178.00, other fuels $159.25. The deal does not say the fuel type yet."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "book_value",
+  "rebate",
+  "dealer_fee_in_price"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title",
+   "kind": "flat",
+   "amount": "42.00",
+   "source": "vsa_2002"
+  },
+  {
+   "key": "lien",
+   "name": "Security interest noted on title",
+   "kind": "flat",
+   "amount": "14.00",
+   "when": [
+    "financed"
+   ],
+   "source": "vsa_2002"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, car, one year, gas or diesel (with Clean Air Fund fee)",
+   "kind": "flat",
+   "amount": "91.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "dmv_fees",
+   "unverified": "fuel_type"
+  },
+  {
+   "key": "transfer_registration",
+   "name": "Transfer registration",
+   "kind": "flat",
+   "amount": "30.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "dmv_fees"
+  },
+  {
+   "key": "warranty",
+   "name": "New vehicle warranty fee",
+   "kind": "flat",
+   "amount": "8.00",
+   "when": [
+    "new"
+   ],
+   "source": "dmv_fees"
+  }
+ ]
+}

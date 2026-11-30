@@ -1,0 +1,640 @@
+{
+ "state": "IA",
+ "name": "Iowa",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "upfront_total"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5",
+ "state_rate_source": "ia_105a",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "ia_105a",
+   "title": "Iowa Code 321.105A (2026), Fee for new registration: \"a 'fee for new registration' is imposed in the amount of ten dollars plus five percent of the purchase price for each vehicle subject to registration\"; purchase price is figured as \"sales price\" under 423.1; exempt: \"the amount of any cash rebate which is provided by a motor vehicle manufacturer to the purchaser of the vehicle ... so long as the rebate is applied to the purchase price\"; trade-in value excluded if \"the person listed on the title and registration of the newly acquired vehicle must be the same person listed on the title and registration of the traded vehicle\" (spouse, lineal family, entity and cosigner trades also qualify); leases: ten dollars plus five percent of the lease price (total of lease payments plus down payment)",
+   "url": "https://www.legis.iowa.gov/docs/code/321.105A.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ia_423_1",
+   "title": "Iowa Code 423.1(51) (2026), \"Sales price\" means the total amount of consideration ... without any deduction for ... Charges by the seller for any services necessary to complete the sale, other than delivery and installation charges ... Delivery charges; does not include discounts, financing charges separately stated, or taxes imposed on the consumer",
+   "url": "https://www.legis.iowa.gov/docs/code/423.1.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ia_109",
+   "title": "Iowa Code 321.109(1)(a) (2026): the annual fee for motor vehicles \"shall be equal to one percent of the value as fixed by the department plus forty cents for each one hundred pounds or fraction thereof of weight of vehicle\"",
+   "url": "https://www.legis.iowa.gov/docs/code/321.109.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ia_113",
+   "title": "Iowa Code 321.113 (2026), Automatic reduction: more than seven model years old, the value part is \"seventy-five percent\" and the total \"shall not be less than fifty dollars\"; more than nine, \"fifty percent\"; twelve model years or older, \"the annual registration fee is fifty dollars\"",
+   "url": "https://www.legis.iowa.gov/docs/code/321.113.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ia_20",
+   "title": "Iowa Code 321.20 (2026): the application for a certificate of title \"shall be accompanied by a fee of thirty dollars\"",
+   "url": "https://www.legis.iowa.gov/docs/code/321.20.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ia_50",
+   "title": "Iowa Code 321.50 (2026): notation of a security interest on a title requires \"payment of a fee of twenty dollars for each security interest shown\"",
+   "url": "https://www.legis.iowa.gov/docs/code/321.50.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ia_46",
+   "title": "Iowa Code 321.46(2) (2026): on a new initial registration and new title the applicant pays \"a title fee of thirty dollars, an annual registration fee prorated for the remaining unexpired months of the registration year, and a fee for new registration if applicable\"",
+   "url": "https://www.legis.iowa.gov/docs/code/321.46.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ia_761",
+   "title": "Iowa Administrative Code 761-400.22: the department uses the \"retail list price and weight\" of the model for the fee under Iowa Code 321.109(1); 761-400.21: the registration fee is computed on the month of purchase or transfer",
+   "url": "https://www.legis.iowa.gov/docs/iac/chapter/761.400.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "new_registration_fee": "Iowa has no sales tax on a vehicle. The 5% on the purchase price is the 'fee for new registration' (Iowa Code 321.105A), paid to the county treasurer at titling, plus a flat $10. The app shows the 5% as the tax and the $10 as a fee.",
+  "trade_conditions": "The trade-in value comes off the price only when the person on the new title is the same person on the traded vehicle's title. A trade between spouses, between lineal family members (one name common to both titles), involving an entity, or where a financial institution requires a cosigner also qualifies. The traded vehicle must be the type the dealer normally sells and be meant for resale (or remanufacture) (321.105A(2)(a)(2)).",
+  "rebate_conditions": "Only a cash rebate provided by the vehicle manufacturer and applied to the purchase price comes off the price. A dealer-paid or other rebate is not covered by the statute.",
+  "dealer_fee_taxed": "Iowa's price includes 'charges by the seller for any services necessary to complete the sale' (423.1). The app taxes the dealer fee. No Iowa source says a documentary fee is outside that wording; confirm.",
+  "used_age_reduction": "The value part of the annual fee is 1% of the department's value (the retail list price). On a vehicle more than 7 model years old it drops to 75% of that part, more than 9 to 50%, and at 12 model years or older the fee is a flat $50 (321.113). The app applies 1% of MSRP at every age and the weight part below; the certifier adjusts an older vehicle.",
+  "registration_proration": "The annual registration fee is prorated for the remaining months of the registration year on a new title (321.46), and a credit for a prior owner's unexpired fee may apply. The app shows a full year.",
+  "ev_fee": "A battery electric or plug-in vehicle owes an extra electric vehicle annual registration fee (Iowa Administrative Code 761-400 names it; the amount is not built in). The deal does not say the fuel type.",
+  "mailing_fee": "A county treasurer may add a plate mailing fee (Iowa Code 321.105(2)), and special plates cost more. Not built in.",
+  "plate_transfer": "Iowa's fee for moving a plate to the new vehicle is not built in. Type it if the buyer transfers a plate.",
+  "lease_note": "A lease is a stop: Iowa charges the lessor 5% of the total lease payments plus the down payment, with rebates excluded, which no rule-sheet lease option matches exactly."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "new_registration_fee",
+  "rebate_conditions",
+  "dealer_fee_taxed",
+  "ev_fee",
+  "mailing_fee",
+  "plate_transfer"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title fee",
+   "kind": "flat",
+   "amount": "30.00",
+   "source": "ia_20"
+  },
+  {
+   "key": "lien",
+   "name": "Security interest notation fee",
+   "kind": "flat",
+   "amount": "20.00",
+   "when": [
+    "financed"
+   ],
+   "source": "ia_50"
+  },
+  {
+   "key": "new_registration",
+   "name": "Fee for new registration, flat part ($10 plus 5% of the price)",
+   "kind": "flat",
+   "amount": "10.00",
+   "source": "ia_105a"
+  },
+  {
+   "key": "registration_value",
+   "name": "Annual registration, value part (1% of list price)",
+   "kind": "value",
+   "percent": "1",
+   "value_of": "msrp",
+   "source": "ia_109",
+   "unverified": "used_age_reduction"
+  },
+  {
+   "key": "registration_weight",
+   "name": "Annual registration, weight part ($0.40 per 100 lb or fraction)",
+   "kind": "weight",
+   "source": "ia_109",
+   "unverified": "registration_proration",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "100",
+      "amount": "0.40"
+     },
+     {
+      "low": "101",
+      "high": "200",
+      "amount": "0.80"
+     },
+     {
+      "low": "201",
+      "high": "300",
+      "amount": "1.20"
+     },
+     {
+      "low": "301",
+      "high": "400",
+      "amount": "1.60"
+     },
+     {
+      "low": "401",
+      "high": "500",
+      "amount": "2.00"
+     },
+     {
+      "low": "501",
+      "high": "600",
+      "amount": "2.40"
+     },
+     {
+      "low": "601",
+      "high": "700",
+      "amount": "2.80"
+     },
+     {
+      "low": "701",
+      "high": "800",
+      "amount": "3.20"
+     },
+     {
+      "low": "801",
+      "high": "900",
+      "amount": "3.60"
+     },
+     {
+      "low": "901",
+      "high": "1000",
+      "amount": "4.00"
+     },
+     {
+      "low": "1001",
+      "high": "1100",
+      "amount": "4.40"
+     },
+     {
+      "low": "1101",
+      "high": "1200",
+      "amount": "4.80"
+     },
+     {
+      "low": "1201",
+      "high": "1300",
+      "amount": "5.20"
+     },
+     {
+      "low": "1301",
+      "high": "1400",
+      "amount": "5.60"
+     },
+     {
+      "low": "1401",
+      "high": "1500",
+      "amount": "6.00"
+     },
+     {
+      "low": "1501",
+      "high": "1600",
+      "amount": "6.40"
+     },
+     {
+      "low": "1601",
+      "high": "1700",
+      "amount": "6.80"
+     },
+     {
+      "low": "1701",
+      "high": "1800",
+      "amount": "7.20"
+     },
+     {
+      "low": "1801",
+      "high": "1900",
+      "amount": "7.60"
+     },
+     {
+      "low": "1901",
+      "high": "2000",
+      "amount": "8.00"
+     },
+     {
+      "low": "2001",
+      "high": "2100",
+      "amount": "8.40"
+     },
+     {
+      "low": "2101",
+      "high": "2200",
+      "amount": "8.80"
+     },
+     {
+      "low": "2201",
+      "high": "2300",
+      "amount": "9.20"
+     },
+     {
+      "low": "2301",
+      "high": "2400",
+      "amount": "9.60"
+     },
+     {
+      "low": "2401",
+      "high": "2500",
+      "amount": "10.00"
+     },
+     {
+      "low": "2501",
+      "high": "2600",
+      "amount": "10.40"
+     },
+     {
+      "low": "2601",
+      "high": "2700",
+      "amount": "10.80"
+     },
+     {
+      "low": "2701",
+      "high": "2800",
+      "amount": "11.20"
+     },
+     {
+      "low": "2801",
+      "high": "2900",
+      "amount": "11.60"
+     },
+     {
+      "low": "2901",
+      "high": "3000",
+      "amount": "12.00"
+     },
+     {
+      "low": "3001",
+      "high": "3100",
+      "amount": "12.40"
+     },
+     {
+      "low": "3101",
+      "high": "3200",
+      "amount": "12.80"
+     },
+     {
+      "low": "3201",
+      "high": "3300",
+      "amount": "13.20"
+     },
+     {
+      "low": "3301",
+      "high": "3400",
+      "amount": "13.60"
+     },
+     {
+      "low": "3401",
+      "high": "3500",
+      "amount": "14.00"
+     },
+     {
+      "low": "3501",
+      "high": "3600",
+      "amount": "14.40"
+     },
+     {
+      "low": "3601",
+      "high": "3700",
+      "amount": "14.80"
+     },
+     {
+      "low": "3701",
+      "high": "3800",
+      "amount": "15.20"
+     },
+     {
+      "low": "3801",
+      "high": "3900",
+      "amount": "15.60"
+     },
+     {
+      "low": "3901",
+      "high": "4000",
+      "amount": "16.00"
+     },
+     {
+      "low": "4001",
+      "high": "4100",
+      "amount": "16.40"
+     },
+     {
+      "low": "4101",
+      "high": "4200",
+      "amount": "16.80"
+     },
+     {
+      "low": "4201",
+      "high": "4300",
+      "amount": "17.20"
+     },
+     {
+      "low": "4301",
+      "high": "4400",
+      "amount": "17.60"
+     },
+     {
+      "low": "4401",
+      "high": "4500",
+      "amount": "18.00"
+     },
+     {
+      "low": "4501",
+      "high": "4600",
+      "amount": "18.40"
+     },
+     {
+      "low": "4601",
+      "high": "4700",
+      "amount": "18.80"
+     },
+     {
+      "low": "4701",
+      "high": "4800",
+      "amount": "19.20"
+     },
+     {
+      "low": "4801",
+      "high": "4900",
+      "amount": "19.60"
+     },
+     {
+      "low": "4901",
+      "high": "5000",
+      "amount": "20.00"
+     },
+     {
+      "low": "5001",
+      "high": "5100",
+      "amount": "20.40"
+     },
+     {
+      "low": "5101",
+      "high": "5200",
+      "amount": "20.80"
+     },
+     {
+      "low": "5201",
+      "high": "5300",
+      "amount": "21.20"
+     },
+     {
+      "low": "5301",
+      "high": "5400",
+      "amount": "21.60"
+     },
+     {
+      "low": "5401",
+      "high": "5500",
+      "amount": "22.00"
+     },
+     {
+      "low": "5501",
+      "high": "5600",
+      "amount": "22.40"
+     },
+     {
+      "low": "5601",
+      "high": "5700",
+      "amount": "22.80"
+     },
+     {
+      "low": "5701",
+      "high": "5800",
+      "amount": "23.20"
+     },
+     {
+      "low": "5801",
+      "high": "5900",
+      "amount": "23.60"
+     },
+     {
+      "low": "5901",
+      "high": "6000",
+      "amount": "24.00"
+     },
+     {
+      "low": "6001",
+      "high": "6100",
+      "amount": "24.40"
+     },
+     {
+      "low": "6101",
+      "high": "6200",
+      "amount": "24.80"
+     },
+     {
+      "low": "6201",
+      "high": "6300",
+      "amount": "25.20"
+     },
+     {
+      "low": "6301",
+      "high": "6400",
+      "amount": "25.60"
+     },
+     {
+      "low": "6401",
+      "high": "6500",
+      "amount": "26.00"
+     },
+     {
+      "low": "6501",
+      "high": "6600",
+      "amount": "26.40"
+     },
+     {
+      "low": "6601",
+      "high": "6700",
+      "amount": "26.80"
+     },
+     {
+      "low": "6701",
+      "high": "6800",
+      "amount": "27.20"
+     },
+     {
+      "low": "6801",
+      "high": "6900",
+      "amount": "27.60"
+     },
+     {
+      "low": "6901",
+      "high": "7000",
+      "amount": "28.00"
+     },
+     {
+      "low": "7001",
+      "high": "7100",
+      "amount": "28.40"
+     },
+     {
+      "low": "7101",
+      "high": "7200",
+      "amount": "28.80"
+     },
+     {
+      "low": "7201",
+      "high": "7300",
+      "amount": "29.20"
+     },
+     {
+      "low": "7301",
+      "high": "7400",
+      "amount": "29.60"
+     },
+     {
+      "low": "7401",
+      "high": "7500",
+      "amount": "30.00"
+     },
+     {
+      "low": "7501",
+      "high": "7600",
+      "amount": "30.40"
+     },
+     {
+      "low": "7601",
+      "high": "7700",
+      "amount": "30.80"
+     },
+     {
+      "low": "7701",
+      "high": "7800",
+      "amount": "31.20"
+     },
+     {
+      "low": "7801",
+      "high": "7900",
+      "amount": "31.60"
+     },
+     {
+      "low": "7901",
+      "high": "8000",
+      "amount": "32.00"
+     },
+     {
+      "low": "8001",
+      "high": "8100",
+      "amount": "32.40"
+     },
+     {
+      "low": "8101",
+      "high": "8200",
+      "amount": "32.80"
+     },
+     {
+      "low": "8201",
+      "high": "8300",
+      "amount": "33.20"
+     },
+     {
+      "low": "8301",
+      "high": "8400",
+      "amount": "33.60"
+     },
+     {
+      "low": "8401",
+      "high": "8500",
+      "amount": "34.00"
+     },
+     {
+      "low": "8501",
+      "high": "8600",
+      "amount": "34.40"
+     },
+     {
+      "low": "8601",
+      "high": "8700",
+      "amount": "34.80"
+     },
+     {
+      "low": "8701",
+      "high": "8800",
+      "amount": "35.20"
+     },
+     {
+      "low": "8801",
+      "high": "8900",
+      "amount": "35.60"
+     },
+     {
+      "low": "8901",
+      "high": "9000",
+      "amount": "36.00"
+     },
+     {
+      "low": "9001",
+      "high": "9100",
+      "amount": "36.40"
+     },
+     {
+      "low": "9101",
+      "high": "9200",
+      "amount": "36.80"
+     },
+     {
+      "low": "9201",
+      "high": "9300",
+      "amount": "37.20"
+     },
+     {
+      "low": "9301",
+      "high": "9400",
+      "amount": "37.60"
+     },
+     {
+      "low": "9401",
+      "high": "9500",
+      "amount": "38.00"
+     },
+     {
+      "low": "9501",
+      "high": "9600",
+      "amount": "38.40"
+     },
+     {
+      "low": "9601",
+      "high": "9700",
+      "amount": "38.80"
+     },
+     {
+      "low": "9701",
+      "high": "9800",
+      "amount": "39.20"
+     },
+     {
+      "low": "9801",
+      "high": "9900",
+      "amount": "39.60"
+     },
+     {
+      "low": "9901",
+      "high": "10000",
+      "amount": "40.00"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "state": "CA",
+ "name": "California",
+ "good_from": "2026-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "none",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "7.25",
+ "state_rate_source": "cdtfa_pub34",
+ "local_rates": "place",
+ "local_rates_file": "ca_local_rates.json",
+ "zip_areas_file": "ca_zip_areas.json",
+ "sources": [
+  {
+   "key": "cdtfa_pub34",
+   "title": "CDTFA Publication 34, Motor Vehicle Dealers (October 2025): \"The statewide sales tax rate for the sale of a vehicle is currently 7.25 percent plus applicable district taxes\"; \"Whether or not you are liable for a special district tax rate will depend on where the vehicle is registered\"; \"the allowance for the trade-in cannot be excluded from the amount on which tax is based\"; an assigned manufacturer rebate \"does not constitute a reduction in the retailer's gross receipts\"; \"Charges for document preparation (doc fees) ... are subject to tax\"; dealer-installed extras \"must be included as part of the selling price\"; \"Charges for optional warranties ... are not subject to tax\"; \"Sales tax does not apply to license fees that you collect from a customer and pay to DMV\"",
+   "url": "https://www.cdtfa.ca.gov/formspubs/pub34.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cdtfa_rates",
+   "title": "CDTFA, California City & County Sales & Use Tax Rates effective October 1, 2026 (SalesTaxRates10-1-26.xlsx): total rate per city and per county's unincorporated area; \"It is not always possible to determine the correct tax rate based solely on a mailing address or zip code\" (Know Your Rate)",
+   "url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_fees",
+   "title": "California DMV, Registration Fees: \"Original registration/renewal $76* * Includes the Alternative Fuel/Technology Fee ($3)\"; \"CHP $34\"; \"Vehicle License Fee (VLF) – 0.65% of purchase price/value of vehicle\"; TIF \"0-$4,999 $33\", \"$5,000-$24,999 $66\", \"$25,000-$34,999 $132\", \"$35,000-$59,999 $198\", \"$60,000 and higher $231\"; \"Transfer (VC §9255) $15\"; \"Smog abatement $20\"; \"Smog transfer $8\"; County fees \"Varies by county\"",
+   "url": "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_vlf",
+   "title": "California DMV, Vehicle Industry Registration Procedures Manual 3.075, Vehicle License Fee: market value \"includes the full purchase price of the vehicle with accessories and modifications made by the seller. The value of a trade-in, rebate, or exchange of a vehicle is not deducted from the purchase price\"",
+   "url": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/collection-and-payment-of-fees-and-penalties/vehicle-license-fee/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_county_fees",
+   "title": "California DMV, VIRPM Appendix 1A, County and City Fees: county and district registration fees differ by county",
+   "url": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/appendix-1a-county-and-city-fees/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cdtfa_pub91",
+   "title": "CDTFA Publication 91, California Tire Fee: a retailer that sells new or used motor vehicles with new tires collects the tire fee per new tire; \"Do not include the fee amount in your sales and use tax calculation\"",
+   "url": "https://cdtfa.ca.gov/formspubs/pub91.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "zip_not_enough": "CDTFA publishes no ZIP file and says a ZIP alone cannot always give the right rate. The ZIP's areas come from Census land overlaps. A city's district tax applies only inside its incorporated limits, so pick the city or the county's unincorporated area from the buyer's registration address.",
+  "no_trade_credit": "California gives no trade-in credit: tax is on the full selling price. Only a true price discount shown apart from the trade lowers the taxed price (CDTFA Pub 34).",
+  "rebate_taxed": "A manufacturer rebate the buyer assigns to the dealer does not lower the taxed price. A factory incentive paid to the dealer that cuts the price before the sale does (CDTFA Pub 34).",
+  "gap": "CDTFA Pub 34 does not name GAP. It says financing and insurance charges are not taxed and optional warranties are not taxed. The built-in sheet leaves all optional products untaxed.",
+  "used_dealer_pays_dmv": "Some used-car dealers pay the sales tax to DMV with the registration instead of reporting it to CDTFA (Pub 34). The buyer's amount is the same.",
+  "vlf_estimate": "The Vehicle License Fee is 0.65% of market value: the full price with seller-added accessories, with no trade or rebate taken off. DMV figures it by value class, so DMV's figure can differ by a few dollars. A used vehicle's VLF declines with age; the built-in figure uses the price.",
+  "tif_value": "The Transportation Improvement Fee is set by vehicle value, figured like the VLF (trade and rebate not taken off). The built-in figure uses the selling price.",
+  "county_fees": "County and district registration fees (for example air quality, auto theft and transportation project fees) differ by county and are not built in. Add them from DMV's Appendix 1A or the DMV fee calculator.",
+  "smog_fees": "A smog abatement fee ($20) or smog transfer fee ($8) applies to some vehicles by model year and transfer. DMV's page does not say which here, so neither is built in.",
+  "tire_fee": "The California tire fee is collected per new tire on the vehicle and is not taxed (CDTFA Pub 91). It is not built in.",
+  "zev_road_fee": "The $121 road improvement fee on a 2020 or later zero-emission vehicle is not charged on the first registration of a new one bought from a dealer. A used one may owe it."
+ },
+ "trade_nuances": [
+  "no_trade_credit"
+ ],
+ "nuances": [
+  "zip_not_enough",
+  "rebate_taxed",
+  "gap",
+  "used_dealer_pays_dmv",
+  "county_fees",
+  "smog_fees",
+  "tire_fee",
+  "zev_road_fee"
+ ],
+ "fees": [
+  {
+   "key": "registration",
+   "name": "Registration fee",
+   "kind": "flat",
+   "amount": "76.00",
+   "source": "dmv_fees"
+  },
+  {
+   "key": "chp",
+   "name": "California Highway Patrol fee",
+   "kind": "flat",
+   "amount": "34.00",
+   "source": "dmv_fees"
+  },
+  {
+   "key": "vlf",
+   "name": "Vehicle license fee (0.65% of value)",
+   "kind": "value",
+   "percent": "0.65",
+   "value_of": "price",
+   "source": "dmv_vlf",
+   "unverified": "vlf_estimate"
+  },
+  {
+   "key": "tif",
+   "name": "Transportation improvement fee",
+   "kind": "value",
+   "value_of": "price",
+   "schedule": [
+    {
+     "low": "0",
+     "high": "4999.99",
+     "amount": "33.00"
+    },
+    {
+     "low": "5000",
+     "high": "24999.99",
+     "amount": "66.00"
+    },
+    {
+     "low": "25000",
+     "high": "34999.99",
+     "amount": "132.00"
+    },
+    {
+     "low": "35000",
+     "high": "59999.99",
+     "amount": "198.00"
+    },
+    {
+     "low": "60000",
+     "amount": "231.00"
+    }
+   ],
+   "source": "dmv_fees",
+   "unverified": "tif_value"
+  },
+  {
+   "key": "transfer",
+   "name": "Transfer fee (used vehicle)",
+   "kind": "flat",
+   "amount": "15.00",
+   "when": [
+    "used"
+   ],
+   "source": "dmv_fees"
+  }
+ ]
+}

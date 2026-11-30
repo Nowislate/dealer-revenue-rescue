@@ -1,0 +1,149 @@
+{
+ "state": "MT",
+ "name": "Montana",
+ "good_from": "2025-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "none",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [],
+  "lease_tax": "none"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "0",
+ "state_rate_source": "mt_dor",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "mt_dor",
+   "title": "Montana Department of Revenue, Sales Tax Guidance for Montana Business and Residents: \"Montana does not have a general-use sales tax.\"",
+   "url": "https://revenue.mt.gov/taxes/general-sales-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mca_321",
+   "title": "MCA 61-3-321 (2025): light vehicle annual registration fee \"if the vehicle is 4 or less years old, $217; ... 5 through 10 years old, $87; ... 11 or more years old, $28\"; MSRP over $150,000 and 10 years old or less adds $825; $12 when a new set of standard plates is issued, not when plates are transferred under 61-3-335; additional $9 state parks fee (opt-out); additional $10 fee under subsection (20)",
+   "url": "https://leg.mt.gov/bills/mca/title_0610/chapter_0030/part_0030/section_0210/0610-0030-0030-0210.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mca_203",
+   "title": "MCA 61-3-203 (2025): \"$12 if the vehicle for which application is made is a light vehicle or a truck or bus that weighs 1 ton or less\" (title fee, until June 30, 2028)",
+   "url": "https://leg.mt.gov/bills/mca/title_0610/chapter_0030/part_0020/section_0030/0610-0030-0020-0030.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mca_103",
+   "title": "MCA 61-3-103(8)(b): \"The fee to file a lien is $8.\"",
+   "url": "https://leg.mt.gov/bills/mca/title_0610/chapter_0030/part_0010/section_0030/0610-0030-0010-0030.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mca_537",
+   "title": "MCA 61-3-537: a county \"may impose a local option motor vehicle tax ... at a rate of up to 0.7% of the value determined under 61-3-503 or a local flat fee\"",
+   "url": "https://leg.mt.gov/bills/mca/title_0610/chapter_0030/part_0050/section_0370/0610-0030-0050-0370.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mt_title_manual",
+   "title": "Montana DOJ Motor Vehicle Division, Title Manual (August 2026): \"All fees outlined are subject to a 3% administrative fee.\"; dealer title work goes to the purchaser's county treasurer",
+   "url": "https://mvdmt.gov/wp-content/uploads/2026/08/MT-Title-Manual-2026.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "no_sales_tax": "Montana has no general sales tax, so no tax is figured on the price, the dealer fee or the trade. A trade-in changes nothing here.",
+  "admin_fee_3pct": "The Montana title manual says all title and registration fees are subject to a 3% administrative fee. The built-in amounts are the statute amounts without it. Add 3% of the fees if the county treasurer charges it.",
+  "county_option_tax": "A county may add a local option motor vehicle tax (up to 0.7% of the depreciated MSRP, or a flat fee) at registration. The app does not know the county's rate. The county treasurer figures it.",
+  "luxury_msrp": "A light vehicle with a manufacturer's suggested retail price over $150,000 that is 10 years old or less owes $825 more in registration. The built-in amount does not add it. Check it on a high-priced vehicle.",
+  "age_count": "Montana sets the registration fee by the vehicle's age in years. The app counts the age as the deal year minus the model year. Check a vehicle near a boundary (4 or 5, 10 or 11 years).",
+  "parks_fee": "The $9 state parks fee is not collected if the buyer certifies they will not visit state parks and fishing access sites. The built-in figure includes it.",
+  "optional_5": "A buyer may elect an extra $5 fee (MCA 61-3-321(21)). It is not built in.",
+  "plate_transfer": "Montana charges no fee to move plates to another vehicle (MCA 61-3-335), but all registration fees are still due on the new vehicle.",
+  "trp": "The dealer's temporary registration permit fee and its security interest fee, if collected, are not built in."
+ },
+ "nuances": [
+  "no_sales_tax",
+  "admin_fee_3pct",
+  "county_option_tax",
+  "luxury_msrp",
+  "age_count",
+  "optional_5",
+  "trp"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee (light vehicle)",
+   "kind": "flat",
+   "amount": "12.00",
+   "source": "mca_203",
+   "unverified": "admin_fee_3pct"
+  },
+  {
+   "key": "lien",
+   "name": "Lien filing fee",
+   "kind": "flat",
+   "amount": "8.00",
+   "when": [
+    "financed"
+   ],
+   "source": "mca_103",
+   "unverified": "admin_fee_3pct"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, one year (light vehicle, by age)",
+   "kind": "age",
+   "source": "mca_321",
+   "unverified": "age_count",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "4",
+      "amount": "217.00"
+     },
+     {
+      "low": "5",
+      "high": "10",
+      "amount": "87.00"
+     },
+     {
+      "low": "11",
+      "high": null,
+      "amount": "28.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "public_safety",
+   "name": "Additional $10 registration fee (public safety)",
+   "kind": "flat",
+   "amount": "10.00",
+   "source": "mca_321"
+  },
+  {
+   "key": "state_parks",
+   "name": "State parks and fishing access fee",
+   "kind": "flat",
+   "amount": "9.00",
+   "source": "mca_321",
+   "unverified": "parks_fee"
+  },
+  {
+   "key": "plates",
+   "name": "New standard license plates",
+   "kind": "flat",
+   "amount": "12.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "mca_321",
+   "unverified": "plate_transfer"
+  }
+ ]
+}

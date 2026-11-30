@@ -1,0 +1,168 @@
+{
+ "state": "AL",
+ "name": "Alabama",
+ "good_from": "2026-11-01",
+ "good_through": "2026-11-30",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "2",
+ "state_rate_source": "aldor_auto_guide",
+ "local_rates": "place",
+ "local_rates_file": "al_local_rates.json",
+ "zip_areas_file": "al_zip_areas.json",
+ "sources": [
+  {
+   "key": "aldor_auto_guide",
+   "title": "Alabama Department of Revenue and ADAA, Guidelines for Automobile Dealers (December 2026): \"The state sales tax on automotive vehicles is 2 percent of the gross proceeds of the sale\"; \"The same rules apply regardless of whether the vehicle is new or used\"; on a trade \"the sales tax is levied on the net difference\"; \"Trade-in provisions do not apply when a rental or leased vehicle is exchanged\"; \"Dealers must collect the city and county taxes where the dealership is located\"; \"Manufacturers' rebates of any type are taxable when applied to the purchase price\"; \"Dealer fees (also known as clerical fees, doc fees, dealer prep charge, processing fees, etc.) are taxable at the automotive rate\"; \"Accessories added to the vehicle before the sale and added in the sales price of the vehicle are subject to the automotive sales tax rate of 2 percent\"; \"Sales tax is not due on the sale of a warranty or extended service contract\"; \"Debt Waiver/GAP Insurance: These items are not subject to sales tax\"; \"A vehicle may be traded in to a dealer by the titled owner on behalf of another individual\"",
+   "url": "https://www.revenue.alabama.gov/wp-content/uploads/2022/06/Automotive_Sales_Use_Lease_Tax_Guide.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "al_rule_810_6_1_22",
+   "title": "Ala. Admin. Code r. 810-6-1-.22(1)(a): the agreed value of \"automotive vehicles ... taken in trade on sales of other automotive vehicles\" is left out of the measure of the tax; \"On so called 'trade-ups' this allowance cannot exceed the sales price of the vehicles sold by the dealer\"",
+   "url": "https://admincode.legislature.state.al.us/api/rule/810-6-1-.22",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "al_rule_810_6_3_03_02",
+   "title": "Ala. Admin. Code r. 810-6-3-.03.02(1): when a dealer sells an automobile \"and delivers it outside Alabama, or outside the city and/or county in which the dealer is located, a portion of the sales tax due may be exempt\", supported by affidavits on the \"Certificate of Exemption-Out of State/City/County Delivery form\"",
+   "url": "https://admincode.legislature.state.al.us/api/rule/810-6-3-.03.02",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "aldor_rates_file",
+   "title": "Alabama Department of Revenue, local tax rates file taxrates_current.csv (\"Updated for November 2026\"): TaxType ST, Rate Type AUTO rows; CountyCode \"is to be used as a cross reference in determining the associated county tax rates applicable to a municipality\"; PJ \"Y - Tax levied in the PJ. The normal PJ rate is 1/2 the corporate limit tax rate\" (file help page)",
+   "url": "https://www.revenue.alabama.gov/sales-use/local-cities-and-counties-tax-rates-text-file/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "aldor_title_fee",
+   "title": "Alabama Department of Revenue, Motor Vehicle Certificate of Title Fee: \"Original certificate of title $15\"; \"Transfer of certificate of title $15\"; \"Notice of security interest $15\"",
+   "url": "https://www.revenue.alabama.gov/tax-types/motor-vehicle-certificate-of-title-fee/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "aldor_title_faq",
+   "title": "Alabama Department of Revenue, title application FAQ: \"The title application fee is $15.00 for each application for Alabama certificate of title for a motor vehicle\"; \"Designated agents shall add the sum of $1.50 as the commission for each application processed. License Plate Issuing Officials may also collect an additional $1.50 commission\"; \"Certain counties may also have local fees\"",
+   "url": "https://www.revenue.alabama.gov/faqs/what-is-the-cost-to-make-application-for-alabama-certificate-of-title/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "aldor_plates",
+   "title": "Alabama Department of Revenue, License Plates: passenger plate \"Registration Fees: ... Automobile: $23.00\" (Code Section 40-12-242); truck plate, \"Based on the declared gross vehicle weight. 0 - 8,000lbs.: $23.00 8,001 - 10,000lbs.: $35.00 10,001 - 12,000lbs.: $105.00\" (Code Section 40-12-248)",
+   "url": "https://www.revenue.alabama.gov/license-plates/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "aldor_registration_fees",
+   "title": "Alabama Department of Revenue, Motor Vehicle Registration Fees: \"Passenger cars and pickup trucks $23 to $105\"; \"Battery electric vehicles $203 (Effective July 1,2023)\"; \"Plug-in hybrid electric vehicles $103 (Effective July 1,2023)\"",
+   "url": "https://www.revenue.alabama.gov/tax-types/motor-vehicle-registration-fees/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "aldor_plate_faq",
+   "title": "Alabama Department of Revenue, registration FAQs: \"The cost of a standard passenger license plate is $23, plus $1.25 issuance fee. Local fees, ad valorem tax, and sales tax may be added to this amount by the licensing official's office\"; \"The state transfer fee is $1.25. Additionally, a number of Alabama counties have imposed local issuance fees\"; another FAQ there: \"The cost of an Alabama title is $15, plus a $3 fee due to the licensing official\"",
+   "url": "https://www.revenue.alabama.gov/faqs/what-is-the-fee-to-transfer-a-license-plate/",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "dealer_area": "Alabama taxes a dealer's sale at the city and county rates where the dealership is located, not the buyer's (ALDOR dealer guide). The store names its own city and county at setup. A store in a police jurisdiction, an unincorporated area, or a city whose rate file rows name two county localities in one county (Mobile, Tuscaloosa, Madison City and 46 others) types its local rate.",
+  "delivery_exemption": "When the dealer delivers the car outside the dealership's city or county, part of the local tax may be exempt with ALDOR's certificate of exemption, and the buyer pays local use tax at home (Rule 810-6-3-.03.02). The built-in rate is the dealership's.",
+  "monthly_rates": "ALDOR updates its local rate file each month. The built-in rates are the November 2026 file; a deal after November 30 waits for the next month's table.",
+  "local_rounding": "The built-in local rate adds the city and county rates, and the tax on them is rounded once. Figured as two taxes, the total can differ by a cent.",
+  "trade_conditions": "Alabama's trade credit has no dollar cap, but the allowance cannot exceed the price of the car sold. The trade must be a vehicle; a leased or rental vehicle exchanged is not a trade-in. The titled owner may trade a vehicle in on behalf of another person.",
+  "rebate_taxed": "A manufacturer's or dealer's rebate applied to the price does not lower the taxed price. A rebate the buyer takes in cash is not taxed.",
+  "registration_ev": "A battery electric vehicle registers for $203 and a plug-in hybrid for $103 (from July 1, 2023). The built-in fee is the $23 gasoline car fee.",
+  "county_fees": "County licensing officials may add local issuance fees, ad valorem tax and a title commission ($1.50 per ALDOR's title FAQ; another ALDOR FAQ says $3). None is built in.",
+  "lien": "ALDOR lists $15 for a notice of security interest. Whether a new title application that records a lien pays it on top of the $15 title fee is not stated, so no lien fee is built in.",
+  "registration_term": "Alabama registrations run a year on a staggered month by the owner's last name. The built-in fee is the full annual fee; the county may prorate it."
+ },
+ "nuances": [
+  "dealer_area",
+  "delivery_exemption",
+  "monthly_rates",
+  "local_rounding",
+  "rebate_taxed",
+  "county_fees",
+  "lien",
+  "registration_term"
+ ],
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title application fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "aldor_title_fee"
+  },
+  {
+   "key": "registration",
+   "name": "Registration fee",
+   "kind": "weight",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "amount": "23.00"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "8000",
+      "amount": "23.00"
+     },
+     {
+      "low": "8001",
+      "high": "10000",
+      "amount": "35.00"
+     },
+     {
+      "low": "10001",
+      "high": "12000",
+      "amount": "105.00"
+     }
+    ]
+   },
+   "when": [
+    "new_plate"
+   ],
+   "source": "aldor_plates",
+   "unverified": "registration_ev"
+  },
+  {
+   "key": "issuance",
+   "name": "State plate issuance fee",
+   "kind": "flat",
+   "amount": "1.25",
+   "when": [
+    "new_plate"
+   ],
+   "source": "aldor_plate_faq"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "State plate transfer fee",
+   "kind": "flat",
+   "amount": "1.25",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "aldor_plate_faq"
+  }
+ ]
+}

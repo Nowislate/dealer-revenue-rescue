@@ -41,7 +41,10 @@ LOCAL_BY = (LOCAL_BY_BUYER, LOCAL_BY_DEALER, LOCAL_NONE)
 TRADE_FULL = "full"
 TRADE_NONE = "none"
 TRADE_CAPPED = "capped"
-TRADE_CREDITS = (TRADE_FULL, TRADE_NONE, TRADE_CAPPED)
+# Full credit when the vehicle sold is new; none when it is used (Ohio,
+# OAC 5703-9-36 and R.C. 4505.06: the credit is for a new motor vehicle).
+TRADE_NEW_ONLY = "new_only"
+TRADE_CREDITS = (TRADE_FULL, TRADE_NONE, TRADE_CAPPED, TRADE_NEW_ONLY)
 
 # Question 9: the charges a store marks taxed or not.
 CHARGE_DEALER_FEE = "dealer_fee"
@@ -134,6 +137,10 @@ class StateRules:
     max_tax: Optional[Decimal] = None
     trade_credit: str = TRADE_FULL
     trade_credit_cap: Optional[Decimal] = None
+    # The part of the state rate the trade-in credit lowers, or None for
+    # the whole rate. Oklahoma: its 3.25% excise takes no credit and its
+    # 1.25% sales tax does (SB 984, 2023), so the part is 1.25%.
+    trade_credit_rate: Optional[Decimal] = None
     rebate_before_tax: bool = False
     taxed: frozenset = field(default_factory=frozenset)
     lease_tax: str = LEASE_MONTHLY
@@ -238,6 +245,16 @@ def validate_rules(rules: StateRules, local_places: Optional[dict] = None) -> li
         rules.trade_credit_cap is None or rules.trade_credit_cap <= 0
     ):
         errors.append("Rule sheet: enter the trade-in credit limit in dollars.")
+    if rules.trade_credit_rate is not None:
+        if not (_rate_ok(rules.trade_credit_rate) and rules.trade_credit_rate > 0):
+            errors.append("Rule sheet: the part of the rate the trade-in credit "
+                          "lowers must be more than 0% and under 100%.")
+        elif rules.trade_credit == TRADE_NONE:
+            errors.append("Rule sheet: a part of the rate for the trade-in credit "
+                          "needs a trade-in credit.")
+        elif rules.bands or rules.local_by != LOCAL_NONE:
+            errors.append("Rule sheet: a trade-in credit on part of the rate "
+                          "cannot yet run with extra taxes or a local rate.")
     for charge in rules.taxed:
         if charge not in CHARGES:
             errors.append(f"Rule sheet: unknown charge {charge!r}.")
@@ -290,9 +307,11 @@ def _shape_errors(rules: StateRules) -> list[str]:
     return errors
 
 
-def trade_credit(rules: StateRules, allowance: Decimal) -> Decimal:
+def trade_credit(rules: StateRules, allowance: Decimal, is_new: bool = True) -> Decimal:
     """The part of the trade-in allowance that comes off the taxable base."""
     if rules.trade_credit == TRADE_NONE:
+        return Decimal("0")
+    if rules.trade_credit == TRADE_NEW_ONLY and not is_new:
         return Decimal("0")
     if rules.trade_credit == TRADE_CAPPED and rules.trade_credit_cap is not None:
         return min(allowance, rules.trade_credit_cap)
@@ -317,7 +336,7 @@ def _money(value) -> Optional[Decimal]:
 # fingerprints exactly as it did: no approval or math check reopens.
 _SHAPE_BLANK = {"bands": [], "brackets": [], "brackets_used_only": False,
                 "classes": [], "min_tax": None, "value_rule": VALUE_PRICE,
-                "value_used_only": True}
+                "value_used_only": True, "trade_credit_rate": None}
 
 
 def rules_to_dict(rules: StateRules) -> dict:
@@ -339,6 +358,9 @@ def _rules_dict(rules: StateRules) -> dict:
         "trade_credit_cap": None
         if rules.trade_credit_cap is None
         else str(rules.trade_credit_cap),
+        "trade_credit_rate": None
+        if rules.trade_credit_rate is None
+        else str(rules.trade_credit_rate),
         "rebate_before_tax": rules.rebate_before_tax,
         "taxed": sorted(rules.taxed),
         "lease_tax": rules.lease_tax,
@@ -374,6 +396,7 @@ def rules_from_dict(data) -> StateRules:
         max_tax=_money(data.get("max_tax")),
         trade_credit=str(data.get("trade_credit") or TRADE_FULL),
         trade_credit_cap=_money(data.get("trade_credit_cap")),
+        trade_credit_rate=_money(data.get("trade_credit_rate")),
         rebate_before_tax=bool(data.get("rebate_before_tax", False)),
         taxed=frozenset(data.get("taxed") or ()),
         lease_tax=str(data.get("lease_tax") or LEASE_MONTHLY),

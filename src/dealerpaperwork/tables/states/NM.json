@@ -1,0 +1,167 @@
+{
+ "state": "NM",
+ "name": "New Mexico",
+ "good_from": "2026-08-24",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4",
+ "state_rate_source": "mvd_ch6",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "mvd_ch6",
+   "title": "New Mexico MVD Vehicle Procedures Manual, Chapter 6, Section D (Motor Vehicle Excise Tax): \"The MVET rate is four percent (4%) and is applied to the price paid for the vehicle. The value of any vehicle traded in on the purchase of another vehicle may be deducted (3.11.4.13 NMAC)\"; \"Effective July 1, 2019, the MVET increased from 3% to 4%\"; \"'Price paid' includes any charges to the buyer for accessories, transportation, delivery and dealer preparation. 'Price paid' is reduced by the value of any vehicle trade-in and by any discounts or rebates that are applied to the buyer's balance due at time of sale\"; \"a dealer transfer service fee, for document preparation and processing ... should not be included in calculating the MVET\"; insurance premiums are not part of the price paid",
+   "url": "https://www.mvd.newmexico.gov/chapter-6-fees-penalties-and-excise-tax/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "trd_mvet",
+   "title": "New Mexico Taxation and Revenue Department, Motor Vehicle Excise Tax: \"The tax is 4% of the price paid for the vehicle less any trade-in credit. For non-dealer sales, however, the N.A.D.A. value is used if the declared purchase price of the vehicle is lower than 80% of the N.A.D.A. average trade-in or wholesale value\"; 50% late penalty after 90 days",
+   "url": "https://www.tax.newmexico.gov/?p=1820",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mvd_fees",
+   "title": "New Mexico MVD Fees Manual, Vehicle Registration Fees and Vehicle Title Fees (file revised 08/24/26): passenger vehicle, first five years, totals $39.75 (2,000 lbs or under), $54.75 (2,001 to 3,000 lbs), $76.00 (3,001 lbs and over), including the $2.00 administrative fee, MFRA, beautification and tire recycling fees; truck rows $46.00 (to 4,000 lbs) to $207.00 (24,001 to 26,000 lbs); vehicle title fees: $2.00 administrative fee plus $3.00 transaction fee (66-6-19)",
+   "url": "https://www.mvd.newmexico.gov/wp-content/uploads/2020/12/MVD-Fee-Manual-Revised-08_24_26Vehicles1.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mvd_register",
+   "title": "New Mexico MVD, Register Your Vehicle: \"The registration fee for passenger vehicles is based on the weight and model year of the vehicle\"; one (1) year or two (2) year registration; Application for Title and Registration (MVD 10002)",
+   "url": "https://www.mvd.newmexico.gov/register-your-vehicle",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "New Mexico deducts the value of a vehicle traded in on the purchase of another vehicle (MVD manual, 3.11.4.13 NMAC). The NMAC rule text could not be read here; a search summary says a manufactured-home trade-in and a vehicle whose tax was suspended under 7-14-7.1 cannot be deducted. Confirm the trade qualifies.",
+  "doc_fee_grt": "The dealer's document or transfer service fee is not part of the excise tax base, but the MVD manual says it is a service subject to gross receipts tax (GRT). GRT is a local rate (state plus county and city). The built-in table does not add it; the certifier adds the GRT on the fee.",
+  "used_value_floor": "For a used vehicle the MVD manual says the excise tax is figured on the higher of the declared price or 80% of the N.A.D.A. average trade-in value. The TRD page limits that rule to non-dealer sales. The engine taxes the price; check a used vehicle sold well under N.A.D.A.",
+  "rate_conflict": "The MVD fee manual's title page still prints \"3% of sale price\" for the excise tax. The MVD manual (Chapter 6) and the Taxation and Revenue Department both say 4% from July 1, 2019. The table uses 4%.",
+  "reg_term_age": "The registration amounts are the one-year totals for a vehicle in its first five years (the fee manual's first column). A vehicle in its sixth year or older pays less, and a two-year registration doubles the fee. The built-in figure is the one-year, first-five-years amount.",
+  "reg_page_range": "The MVD registration page prints a one-year passenger range of $33.75 to $77.50. The fee manual totals run $39.75 to $76.00 (the $33.75 is the base fee before the $6.00 of added fees). The table follows the fee manual, which is itemized.",
+  "weight_basis": "Passenger fees use the vehicle's weight (the statute uses gross factory shipping weight); truck fees use the declared gross vehicle weight. The deal has one weight field; confirm it is the right weight for the class.",
+  "no_lien_fee": "No lien filing fee appears in the MVD fee manual text read here (its title-fee pages did not extract). The table adds none. Confirm whether the MVD charges one on a financed deal.",
+  "no_plate_fee": "No plate fee for a standard plate appears in the fee manual. The table adds none, and a transferred plate adds nothing.",
+  "lease_not_built": "New Mexico does not charge the excise tax on a lease the way it does on a sale; leases are a gross receipts tax matter that this table does not build."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "doc_fee_grt",
+  "used_value_floor",
+  "rate_conflict",
+  "no_lien_fee",
+  "no_plate_fee",
+  "reg_page_range",
+  "weight_basis"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee ($2.00 administrative fee plus $3.00 transaction fee)",
+   "kind": "flat",
+   "amount": "5.00",
+   "source": "mvd_fees"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, one year, first five years (passenger by weight; truck by declared weight)",
+   "kind": "weight",
+   "source": "mvd_fees",
+   "unverified": "reg_term_age",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "high": "2000",
+      "amount": "39.75"
+     },
+     {
+      "low": "2001",
+      "high": "3000",
+      "amount": "54.75"
+     },
+     {
+      "low": "3001",
+      "high": null,
+      "amount": "76.00"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "4000",
+      "amount": "46.00"
+     },
+     {
+      "low": "4001",
+      "high": "6000",
+      "amount": "61.00"
+     },
+     {
+      "low": "6001",
+      "high": "8000",
+      "amount": "75.00"
+     },
+     {
+      "low": "8001",
+      "high": "10000",
+      "amount": "90.00"
+     },
+     {
+      "low": "10001",
+      "high": "12000",
+      "amount": "105.00"
+     },
+     {
+      "low": "12001",
+      "high": "14000",
+      "amount": "119.00"
+     },
+     {
+      "low": "14001",
+      "high": "16000",
+      "amount": "134.00"
+     },
+     {
+      "low": "16001",
+      "high": "18000",
+      "amount": "149.00"
+     },
+     {
+      "low": "18001",
+      "high": "20000",
+      "amount": "163.00"
+     },
+     {
+      "low": "20001",
+      "high": "22000",
+      "amount": "178.00"
+     },
+     {
+      "low": "22001",
+      "high": "24000",
+      "amount": "193.00"
+     },
+     {
+      "low": "24001",
+      "high": "26000",
+      "amount": "207.00"
+     }
+    ]
+   }
+  }
+ ]
+}

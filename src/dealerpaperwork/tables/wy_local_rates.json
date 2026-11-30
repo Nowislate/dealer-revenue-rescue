@@ -1,0 +1,68 @@
+{
+ "state": "WY",
+ "note": "County option sales and use tax in percent (the chart's Total Sales/Use Tax Rate less the 4% state rate), by the county of the purchaser's principal residence (Wyoming Sales/Use Tax Statement for Motor Vehicle Sales, Form 107). The Teton Village and Grand Targhee resort district taxes are not in these rates; see the WY.resort_district alert.",
+ "editions": [
+  {
+   "checked": "2026-11-30",
+   "good_from": "2026-10-01",
+   "good_through": "2026-12-31",
+   "source": "Wyoming Department of Revenue, Excise Tax Division, Sale/Use and Lodging Tax Rates by Locality, Effective Date 10/01/2026 (rate chart PDF linked from excise-tax-div.wyo.gov/sales-use-tax-rate-charts, read 2026-11-30): State Tax Rate 4% plus the county's General Purpose, Specific Purpose and Economic Development County Option taxes = Total Sales/Use Tax Rate",
+   "rates_percent": {
+    "Albany": "2",
+    "Big Horn": "1",
+    "Campbell": "1",
+    "Carbon": "2",
+    "Converse": "1",
+    "Crook": "1",
+    "Fremont": "1",
+    "Goshen": "1.25",
+    "Hot Springs": "2",
+    "Johnson": "1",
+    "Laramie": "1",
+    "Lincoln": "1",
+    "Natrona": "1",
+    "Niobrara": "2",
+    "Park": "0",
+    "Platte": "2",
+    "Sheridan": "2",
+    "Sublette": "0",
+    "Sweetwater": "2",
+    "Teton": "3",
+    "Uinta": "1",
+    "Washakie": "1",
+    "Weston": "1"
+   }
+  },
+  {
+   "checked": "2026-11-30",
+   "good_from": "2027-01-01",
+   "good_through": "2027-03-31",
+   "source": "Wyoming Department of Revenue, Excise Tax Division, Sale/Use and Lodging Tax Rates by Locality, Effective Date 01/01/2027 (rate chart PDF linked from excise-tax-div.wyo.gov/sales-use-tax-rate-charts, read 2026-11-30): State Tax Rate 4% plus the county's General Purpose, Specific Purpose and Economic Development County Option taxes = Total Sales/Use Tax Rate; shaded changes from 10/01/2026: Crook 6%, Fremont 5.75%, Laramie 6%, Grand Targhee Resort District 10%",
+   "rates_percent": {
+    "Albany": "2",
+    "Big Horn": "1",
+    "Campbell": "1",
+    "Carbon": "2",
+    "Converse": "1",
+    "Crook": "2",
+    "Fremont": "1.75",
+    "Goshen": "1.25",
+    "Hot Springs": "2",
+    "Johnson": "1",
+    "Laramie": "2",
+    "Lincoln": "1",
+    "Natrona": "1",
+    "Niobrara": "2",
+    "Park": "0",
+    "Platte": "2",
+    "Sheridan": "2",
+    "Sublette": "0",
+    "Sweetwater": "2",
+    "Teton": "3",
+    "Uinta": "1",
+    "Washakie": "1",
+    "Weston": "1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "state": "TN",
+ "name": "Tennessee",
+ "good_from": "2026-11-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "local_cap": "1600",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly",
+  "bands": [
+   {
+    "rate": "0.0275",
+    "low": "1600",
+    "high": "3200"
+   }
+  ]
+ },
+ "lease": "not_built",
+ "state_rate_percent": "7",
+ "state_rate_source": "tn_dealer_manual",
+ "local_rates": "county",
+ "local_rates_file": "tn_local_rates.json",
+ "sources": [
+  {
+   "key": "tn_dealer_manual",
+   "title": "Tennessee Department of Revenue, Automobile Dealership Manual (December 2024): sales tax is \"a state sales tax (7% tax rate) and a local sales tax\"; \"The local option tax only applies to the first $1,600 of the purchase price of any single article in most jurisdictions. However, in Hamblen and Hancock counties, the local option tax only applies to the first $300\"; \"The local option tax rate is dependent on the jurisdiction where the single article is purchased. The state single article tax applies to the amount between $1,600 and $3,200. This amount is taxed at a standard 2.75% tax rate. The standard 7% state sales tax rate applies to the entire sales price\"; Example 2: $20,000 vehicle less $10,000 trade, $1,000 dealer installed accessories, $450 document fees, $225 labor: state $817, single article $44, local $44, total $905; Example 3: an extended warranty taxed at the 7% state rate and the local rate on its full price",
+   "url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/december-2024/auto-dealership-guide.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "tn_clerk_manual",
+   "title": "Tennessee Department of Revenue, County Clerk Sales and Use Tax Manual for Automobiles & Boats (June 2025): document and prep fees \"are part of the sales price\"; \"When a manufacturer's rebate is offered ... the sales tax is assessed on the full sales price before the application of a rebate\"; on a trade, tax is \"computed and paid on the net difference between the sales price ... and any credit actually given\"; the trade must be \"of a like kind and character\" and \"indicated as 'trade-in' by model and serial number ... on an invoice\"; the owner of the traded vehicle \"must be present at the time of the trade-in\"",
+   "url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/june-2025/County-Clerk-Tax-Manual.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "tn_dor_rates",
+   "title": "Tennessee Department of Revenue, Local Sales Tax Rates dashboard: county local option rates from 2% to 2.75% (Last Updated November 23, 2026)",
+   "url": "https://www.tn.gov/content/tn/revenue/taxes/sales-and-use-tax/local-sales-tax-and-single-article/local-tax-rate-dashboard.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "tn_dor_registration",
+   "title": "Tennessee Department of Revenue, Military Registrations: \"License Plate Fee - $26.50/regular car plate (specialty or personalized plates extra)\"; \"Title Fee - $11\"; to transfer a valid Tennessee registration to a newly purchased vehicle, \"$1 transfer fee\" and \"title fee of $11\"",
+   "url": "https://www.tn.gov/revenue/title-and-registration/vehicle-registration/military-registrations.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "tn_notice_26_17",
+   "title": "Tennessee Department of Revenue, Notice 26-17: the City of Portland, in Sumner County, raises its local sales tax rate to 2.75% effective August 1, 2026",
+   "url": "https://www.tn.gov/content/dam/tn/revenue/documents/notices/sales/sales26-17.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "The trade must be like kind, listed as a trade-in by model and serial number on the invoice, and actually credited; the owner of the traded vehicle must be present and sign it over (County Clerk manual).",
+  "city_rate": "The built-in rate is the store's county rate. A city may levy a different local rate (for example Portland, in Sumner County, 2.75% from August 1, 2026, Notice 26-17). A store inside such a city types its rate.",
+  "warranty": "An extended warranty is taxed at 7% plus the local rate on its full price, outside the $1,600 single article limit (Dealership Manual, Example 3). The built-in sheet leaves optional products untaxed. Tax a warranty separately.",
+  "county_fees": "County wheel taxes and county clerk fees are not built in. They vary by county.",
+  "lien": "No lien fee is built in. Noting a lien on an existing title takes the $11 title fee; on a new title application no separate fee is named here."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "city_rate",
+  "warranty",
+  "county_fees",
+  "lien"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "source": "tn_dor_registration",
+   "amount": "11.00"
+  },
+  {
+   "key": "plates",
+   "name": "License plate fee (regular car plate)",
+   "kind": "flat",
+   "source": "tn_dor_registration",
+   "when": [
+    "new_plate"
+   ],
+   "amount": "26.50"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Registration transfer fee",
+   "kind": "flat",
+   "source": "tn_dor_registration",
+   "when": [
+    "plate_transfer"
+   ],
+   "amount": "1.00"
+  }
+ ]
+}

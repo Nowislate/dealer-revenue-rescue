@@ -42,6 +42,7 @@ from pathlib import Path
 from typing import Optional, Union
 
 from . import fl_tables
+from . import zip_preset_deal as zp
 from .audit import (
     EVENT_CERTIFICATION_INVALIDATED,
     EVENT_DEAL_CERTIFIED,
@@ -162,7 +163,7 @@ class LeaseCertificationRecord:
     due_on_delivery: Decimal
 
 
-class LeaseDealSession:
+class LeaseDealSession(zp.ZipPresetMixin):
     """One lease deal, walked from buyer entry to certification.
 
     Construct directly when you already hold an approved ``Preset``
@@ -244,10 +245,30 @@ class LeaseDealSession:
         self.created_by = user.username
         self.created_at = _now_iso()
         self.current_step: LeaseStep = LeaseStep.BUYER
-        self.lease = LeaseInputs()
+        self.lease = LeaseInputs(buyer=Buyer(state=zp.store_state(preset)))
         self.worksheet_result: Optional[LeaseResult] = None
         self._worksheet_fingerprint: Optional[str] = None
         self.certification: Optional[LeaseCertificationRecord] = None
+        # Decision 33: the buyer's registration ZIP preset.
+        self.zip = zp.ZipState()
+
+    # -- the ZIP preset (decision 33): see zip_preset_deal.ZipPresetMixin -----------
+
+    def _zip_money(self):
+        lease = self.lease
+        # The lessor titles the car: no buyer's lien. A value-based fee
+        # reads the agreed price (MSRP less the dealer discount).
+        return (lease.buyer, lease.vehicle, lease.msrp - lease.dealer_discount,
+                False, True)
+
+    def _zip_has_trade(self) -> bool:
+        return bool(self.lease.trade_allowance)
+
+    def _zip_fees(self) -> Decimal:
+        return self.lease.license_fee
+
+    def _set_zip_fees(self, total: Decimal) -> None:
+        self.lease.license_fee = total
 
     @property
     def inputs(self) -> LeaseInputs:
@@ -560,6 +581,7 @@ class LeaseDealSession:
                 "The lease worksheet has not been calculated from the "
                 "current inputs."
             )
+        problems.extend(self._zip_problems(self.current_user.username))
         if check_permission and not has_permission(
             self.current_user, ACTION_CERTIFY_DEAL
         ):
@@ -595,6 +617,10 @@ class LeaseDealSession:
                 raise CertificationError(
                     f"Step {step.value} is incomplete: " + "; ".join(errors)
                 )
+        zip_problems = self._zip_problems(actor.username)
+        if zip_problems:
+            raise CertificationError(
+                "The ZIP preset needs the certifier: " + " ".join(zip_problems))
         # Certification always runs on a worksheet computed from the
         # inputs as they stand now.
         self.compute_worksheet()
@@ -625,6 +651,8 @@ class LeaseDealSession:
                 "monthly_payment": str(result.monthly_payment),
                 "monthly_tax": str(result.monthly_tax),
                 "due_on_delivery": str(result.due_on_delivery),
+                "zip_alerts": {a.key: a.action for a in self.zip.answers.values()
+                               if a.certifier == actor.username},
             },
         )
         self.save()
@@ -674,7 +702,8 @@ class LeaseDealSession:
                 if self.certification is None
                 else _lease_certification_to_dict(self.certification)
             ),
-        }
+        } | ({} if self.zip == zp.ZipState() else
+             {"zip_preset": zp.state_to_dict(self.zip)})
 
     def _restore(self, data: dict) -> None:
         self.packaging_details = dict(data.get('packaging_details', {}))
@@ -686,6 +715,7 @@ class LeaseDealSession:
         self._worksheet_fingerprint = data.get("worksheet_fingerprint")
         if data.get("worksheet_result") is not None:
             self.worksheet_result = _lease_result_from_dict(data["worksheet_result"])
+        self.zip = zp.state_from_dict(data.get("zip_preset"))
         if data.get("certification") is not None:
             self.certification = _lease_certification_from_dict(data["certification"])
             self.current_step = LeaseStep.CERTIFIED

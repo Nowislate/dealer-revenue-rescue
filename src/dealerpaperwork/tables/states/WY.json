@@ -1,0 +1,128 @@
+{
+ "state": "WY",
+ "name": "Wyoming",
+ "good_from": "2026-10-01",
+ "good_through": "2027-03-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4",
+ "state_rate_source": "wy_ws_39_15_104",
+ "local_rates": "county",
+ "local_rates_file": "wy_local_rates.json",
+ "sources": [
+  {
+   "key": "wy_ws_39_15_104",
+   "title": "Wyo. Stat. 39-15-104(a) and (b): \"an excise tax of three percent (3%)\" plus \"an additional excise tax of one percent (1%)\" administered \"as if the tax rate ... was increased from three percent (3%) to four percent (4%)\"",
+   "url": "https://wyoleg.gov/statutes/compress/title39.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wy_ws_39_15_105",
+   "title": "Wyo. Stat. 39-15-105(a)(ix)(A): \"The trade-in value of tangible personal property shall be excluded from the sales price of new tangible personal property when trade-in and purchase occur in one (1) transaction\"",
+   "url": "https://wyoleg.gov/statutes/compress/title39.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wy_form_107",
+   "title": "Wyoming Department of Revenue, Form 107, Wyoming Sales/Use Tax Statement for Motor Vehicle Sales (effective 08/01/22): tax base = total sales price \"Less trade-in allowance\" and \"Less manufacturer's rebate assigned to dealer at time of sale\"; total sales price includes \"incoming freight, accessories, documentary fees, preparation & handling, and standard warranties\" but not \"outgoing freight, titling and licensing fees, and extended warranties\"; \"Trade-in vehicle's title must already be in purchaser's name\"; a leased vehicle is not a trade-in \"unless the leased vehicle's buy-out option has been exercised, title has been transferred to the purchaser, and sales/use tax has been paid on the buyout amount\"; estimated tax \"based on Principal Place of Residence\"; \"Payment of the sales/use tax must be made within 65 days of the date of purchase\"",
+   "url": "https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Motor%20Vehicle%20Services/WYSalesUseTaxStatementForMotorVehicleSales_08.01.22.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wy_rule_2_11",
+   "title": "Wyoming DOR Rules ch. 2 sec. 11(a), Motor Vehicles (Legal Information Institute copy of 011-2 Wyo. Code R. 2-11): \"The appropriate tax rate shall be determined by the tax rate in effect in the county of the purchaser's principal residence as indicated on the owner's driver's license or other government issued identification on the date of the sale\"",
+   "url": "https://www.law.cornell.edu/regulations/wyoming/011-2-Wyo-Code-R-SS-2-11",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wy_rate_chart",
+   "title": "Wyoming Department of Revenue, Sale/Use and Lodging Tax Rates by Locality, effective 10/01/2026 and 01/01/2027 (rate charts linked from the Excise Tax Division's rate chart page): State Tax Rate 4% plus county option taxes; Teton Village Resort District 9%; Grand Targhee Resort District 9%, then 10% from 01/01/2027",
+   "url": "https://excise-tax-div.wyo.gov/sales-use-tax-rate-charts",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wy_ws_31_3_101",
+   "title": "Wyo. Stat. 31-3-101(a): \"A county registration fee computed as follows, or five dollars ($5.00), whichever is greater: (A) 3% of 60% of the factory price plus special equipment value for a vehicle in its first year of service\", 50%, 40%, 30% and 20% in years two to five, 15% from the sixth year; \"A state registration fee ... (A) Passenger cars $30.00\"; commercial vehicles by gross vehicle weight under W.S. 31-18-401",
+   "url": "https://wyoleg.gov/statutes/compress/title31.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wy_ws_31_3_102",
+   "title": "Wyo. Stat. 31-3-102(a)(vii): \"Certificate of title, original or duplicate ... $15.00\"; (xxiii) all-electric vehicle annual decal $100.00; (xxiv) plug-in hybrid annual decal $50.00",
+   "url": "https://wyoleg.gov/statutes/compress/title31.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wy_ws_31_1_101",
+   "title": "Wyo. Stat. 31-1-101(a)(v): \"Factory price\" means \"the manufacturer's suggested retail price of the make, model and trim level of a vehicle, when new, but excludes federal excise taxes, the cost of transportation from the place of manufacture to the place of sale to the first user\"",
+   "url": "https://wyoleg.gov/statutes/compress/title31.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "county_pays": "In Wyoming the buyer normally pays sales tax and registration to the county treasurer, within 65 days of the sale (Form 107). The dealer fills Form 107 with the estimated tax. Confirm whether this store collects the figures or only estimates them.",
+  "trade_conditions": "The trade-in comes off only when the trade and the purchase are one transaction (W.S. 39-15-105) and the trade's title is already in the buyer's name. A leased vehicle counts only if the buyout was exercised, title moved to the buyer and tax was paid on the buyout (Form 107).",
+  "rebate": "Form 107 takes off a manufacturer's rebate assigned to the dealer at the time of sale. A rebate paid to the buyer is not named.",
+  "resort_district": "Teton Village and Grand Targhee resort districts add 2% (Grand Targhee 3% from January 1, 2027) on taxable sales within the district (DOR rate chart). The built-in Teton County rate leaves it out. Rule 2-11 sets the rate by the county of residence and does not name the resort districts.",
+  "extended_warranty": "Form 107 leaves extended warranties out of the sales price and keeps standard warranties in. The built-in sheet leaves optional products untaxed.",
+  "county_fee_used": "The county registration fee on a used vehicle is 3% of a falling share of the original factory price (50% in year two down to 15% from year six; W.S. 31-3-101). The app does not know the original factory price, so no used figure is built in. Type it.",
+  "county_fee_term": "The built-in county registration fee is the first-year figure: 3% of 60% of the factory price (MSRP of the make, model and trim, without destination). Add special equipment value, and the county may prorate a first registration.",
+  "state_fee_body": "The $30 state registration fee is for a passenger car. A pickup or other commercial vehicle pays by gross vehicle weight (W.S. 31-18-401). Type that fee for a truck.",
+  "ev_decal": "An all-electric vehicle pays a $100 annual decal and a plug-in hybrid $50 (W.S. 31-3-102). The deal does not say the fuel type yet.",
+  "lien": "No lien filing fee is built in. No Wyoming source in this table names it."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "county_pays",
+  "rebate",
+  "resort_district",
+  "extended_warranty",
+  "county_fee_used",
+  "ev_decal",
+  "lien"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title",
+   "kind": "flat",
+   "source": "wy_ws_31_3_102",
+   "amount": "15.00"
+  },
+  {
+   "key": "state_registration",
+   "name": "State registration fee (passenger car)",
+   "kind": "flat",
+   "source": "wy_ws_31_3_101",
+   "when": [
+    "first_registration"
+   ],
+   "amount": "30.00",
+   "unverified": "state_fee_body"
+  },
+  {
+   "key": "county_registration",
+   "name": "County registration fee, 3% of 60% of factory price (first year)",
+   "kind": "value",
+   "source": "wy_ws_31_3_101",
+   "when": [
+    "new"
+   ],
+   "percent": "1.8",
+   "value_of": "msrp",
+   "unverified": "county_fee_term"
+  }
+ ]
+}

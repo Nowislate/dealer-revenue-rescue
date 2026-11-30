@@ -1,0 +1,163 @@
+{
+ "state": "IL",
+ "name": "Illinois",
+ "good_from": "2026-08-01",
+ "good_through": "2027-06-30",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "upfront_total"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.25",
+ "state_rate_source": "idor_use_tax",
+ "local_rates": "place",
+ "local_rates_file": "il_local_rates.json",
+ "zip_areas_file": "il_zip_areas.json",
+ "sources": [
+  {
+   "key": "idor_use_tax",
+   "title": "Illinois Department of Revenue, use tax: \"The use tax rate is 6.25 percent on purchases of general merchandise including automobiles and other items that must be titled or registered\"",
+   "url": "https://tax.illinois.gov/localgovernments/use.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "idor_st9",
+   "title": "Illinois Department of Revenue, ST-9 (R-03/25): \"If your sales location is in Cook, DuPage, Kane, Lake, McHenry, or Will County, the RTA tax is already included in your combined tax rate\"; \"A rebate for which a dealer will be reimbursed, such as in a manufacturer's rebate program, must be included in the selling price and is subject to tax\"; \"Receipts from the sale of extended warranty contracts or the deductibles of extended warranty contracts are not subject to tax if separately stated from the selling price of the item\"; \"You may claim a trade-in credit on an item owned by someone other than the purchaser, provided the third-party owner shows proof of ownership of the item offered as trade, assigns the item directly to you, and provides you with written authorization\"",
+   "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/documents/sales/st-9.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "idor_st556_instr",
+   "title": "Illinois Department of Revenue, Form ST-556 instructions: Line 1 selling price includes \"accessories, federal excise taxes, freight and labor, dealer preparation, documentary fees, and any rebates or incentives for which you as a dealer receive reimbursement\"; \"For sales made on or after January 1, 2022, the $10,000 trade-in credit limit no longer applies\"; \"If your sales location is in Cook, DuPage, Kane, Lake, McHenry, or Will County and the purchaser's address on Form ST-556, Section 1, is within the corporate limits of the city of Chicago, you must collect an additional 1.25 percent (.0125) Chicago Home Rule Use Tax\"; Metro-East: \"Multiply Line 3 by 0.5 percent (0.005). If the result is less than $20, enter the result on Line 7a. If the result is $20 or more, enter $20 on Line 7a\"",
+   "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/sales/documents/vehicleusetax/st-556-instr.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "idor_rate_file",
+   "title": "Illinois Department of Revenue, county/municipality sales tax rate machine-readable files effective 08/01/2026 and 01/01/2027: Auto Sales Low-Rate and High-Rate columns by location; guide: \"Whenever looking at Auto Rates for the Cook, Dupage, Kane, McHenry, Lake, and Will County locations, the high rate only applies if the auto is licensed in the City of Chicago\"",
+   "url": "https://tax.illinois.gov/research/taxrates/sales-tax-rate-machine-readable-files.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cook_county_use_tax",
+   "title": "Cook County Department of Revenue, Use Tax: \"The Use Tax is equal to 1% of the purchase price of the property\"; \"If you purchased your vehicle from a dealer located in Cook County, the dealer should have collected and remitted this tax for you\"",
+   "url": "https://www.cookcountyil.gov/service/use-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ilsos_fees",
+   "title": "Illinois Secretary of State, Fees: \"Original Title $165\"; license plates: \"Passenger $151\", \"B-Truck $151\", \"C-Truck $218\"",
+   "url": "https://www.ilsos.gov/departments/vehicles/basicfees.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ilcs_3_821",
+   "title": "625 ILCS 5/3-821(a): \"Certificate of Title, except for an all-terrain vehicle, off-highway motorcycle, or motor home, mini motor home, or van camper $165\"; \"Transfer of Registration or any evidence of proper registration $25\"",
+   "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-821.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ilcs_3_806",
+   "title": "625 ILCS 5/3-806: every first division motor vehicle \"and every second division vehicle weighing 8,000 pounds or less\" pays an annual registration fee of \"$148\", plus \"A $1 surcharge\" and \"A $2 surcharge\" for motor vehicles of the first division",
+   "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-806.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ilcs_3_815",
+   "title": "625 ILCS 5/3-815(a) flat weight tax, second division: \"8,001 lbs. to 10,000 lbs.\" class C, $218",
+   "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-815.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ilcs_3_805",
+   "title": "625 ILCS 5/3-805(a): for an electric vehicle, \"In addition to the registration fees, the Secretary shall assess an additional $100 per year in lieu of the payment of motor fuel taxes\"",
+   "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-805.htm",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "dealer_area": "Illinois taxes a dealer's sale of a titled vehicle at the Regional Transportation Authority or Metro-East district rate of the dealership's own location, not the buyer's (ST-9). City and county sales taxes do not apply to a titled vehicle. The store names its own county at setup; a Madison or St. Clair County store names whether it is inside the Metro East district.",
+  "chicago_buyer": "A store in Cook, DuPage, Kane, Lake, McHenry or Will County collects an extra 1.25% Chicago Home Rule Use Tax when the buyer's address is inside Chicago city limits (ST-556 instructions). It is not built in: add it when the buyer lives in Chicago.",
+  "cook_county_use_tax": "Cook County charges a 1% use tax on a vehicle titled to a Cook County address, outside the state return. A Cook County dealer collects it; a buyer from a dealer elsewhere pays the county. It is not built in.",
+  "other_home_rule": "Home rule units other than Chicago may impose their own use tax and bill the buyer directly (ST-9). None is built in.",
+  "med_fee": "A Metro-East district store adds the district vehicle fee: 0.5% of the taxable price, at most $20, per the ST-556 instructions. IDOR's rate file shows 0.25%, and PIO-114 says the lesser of 0.50% or $20. It is not built in.",
+  "rate_file_conflict": "The built-in Cook rate (1.25%) and collar county rate (1.00%) come from IDOR's rate files effective August 1, 2026 and January 1, 2027. IDOR's PIO-114 (R-01/26) still lists 1% for Cook and 0.75% for the collar counties.",
+  "rebate_taxed": "A manufacturer's rebate the dealer is reimbursed for stays in the taxed price. A dealer rebate the dealer is not reimbursed for comes off the taxed price.",
+  "warranties": "An extended warranty stated separately from the price is not taxed. It is not on the taxed list.",
+  "trade_conditions": "Illinois gives full trade credit with no dollar cap since January 1, 2022. The trade may belong to someone other than the buyer, with proof of ownership, direct assignment and written authorization. Several trades on one sale count if recorded as one transaction. Cash paid back to the buyer lowers the credit.",
+  "registration_ev": "An electric vehicle pays an extra $100 a year (625 ILCS 5/3-805). The built-in fee is the gasoline car fee.",
+  "lien": "No lien recording fee was found on the Secretary of State fee page, so none is built in.",
+  "registration_term": "Illinois registrations run a year. The built-in fee is the full annual fee."
+ },
+ "nuances": [
+  "dealer_area",
+  "chicago_buyer",
+  "cook_county_use_tax",
+  "other_home_rule",
+  "med_fee",
+  "rate_file_conflict",
+  "rebate_taxed",
+  "warranties",
+  "lien",
+  "registration_term"
+ ],
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title",
+   "kind": "flat",
+   "amount": "165.00",
+   "source": "ilcs_3_821"
+  },
+  {
+   "key": "registration",
+   "name": "Registration fee",
+   "kind": "weight",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "amount": "151.00"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "8000",
+      "amount": "151.00"
+     },
+     {
+      "low": "8001",
+      "high": "10000",
+      "amount": "218.00"
+     }
+    ]
+   },
+   "when": [
+    "new_plate"
+   ],
+   "source": "ilsos_fees",
+   "unverified": "registration_ev"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Transfer of registration",
+   "kind": "flat",
+   "amount": "25.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "ilcs_3_821"
+  }
+ ]
+}

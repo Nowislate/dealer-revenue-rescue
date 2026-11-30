@@ -1,0 +1,31 @@
+{
+ "state": "NV",
+ "note": "County sales tax in percent above the 6.85% statewide base, keyed by county. A Nevada dealer charges the rate of the county where the sale occurs (Department of Taxation, Automotive guide), so the store names its own county at setup. Esmeralda, Eureka, Humboldt and Mineral have no rate sheet above the base and carry 0.",
+ "editions": [
+  {
+   "checked": "2026-11-30",
+   "good_from": "2020-01-01",
+   "good_through": "2026-12-31",
+   "source": "Nevada Department of Taxation, Sales & Use Tax, Tax Rates (tax.nv.gov/tax-types/sales-use-tax/), read 2026-11-30: \"The base State Sales Tax rate in Nevada is 6.85%\"; rate sheets Carson City 7.60 (effective 10/1/2014), Churchill & Storey 7.60 (7/1/2009), Clark 8.375 (1/1/2020), Douglas 7.10, Elko 7.10 (7/1/2016), Lander 7.10, Lincoln 7.10, Lyon 7.10, Nye 7.60 (4/1/2014), Pershing 7.10, Washoe 8.265 (4/1/2017), White Pine 7.725; ADM-T047 State Sales Tax Map: \"All rates effective 01/01/20\"",
+   "rates_percent": {
+    "Carson City": "0.75",
+    "Churchill": "0.75",
+    "Clark": "1.525",
+    "Douglas": "0.25",
+    "Elko": "0.25",
+    "Esmeralda": "0",
+    "Eureka": "0",
+    "Humboldt": "0",
+    "Lander": "0.25",
+    "Lincoln": "0.25",
+    "Lyon": "0.25",
+    "Mineral": "0",
+    "Nye": "0.75",
+    "Pershing": "0.25",
+    "Storey": "0.75",
+    "Washoe": "1.415",
+    "White Pine": "0.875"
+   }
+  }
+ ]
+}

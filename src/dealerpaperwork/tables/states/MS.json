@@ -1,0 +1,109 @@
+{
+ "state": "MS",
+ "name": "Mississippi",
+ "good_from": "2025-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly",
+  "classes": [
+   {
+    "name": "Truck over 10,000 lb gross weight",
+    "rate": "0.03"
+   }
+  ]
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5",
+ "state_rate_source": "ms_rates",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "ms_rates",
+   "title": "Mississippi DOR, Sales Tax Rates: \"Automobiles and light trucks (10,000 lbs. or less) ...... 5%\"; \"Trucks (greater than 10,000.00 lbs.), aircraft, semitrailers, mobile homes and modular homes ...... 3%\"",
+   "url": "https://www.dor.ms.gov/business/sales-use-tax/sales-tax-rates",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ms_faq",
+   "title": "Mississippi DOR, Business Tax FAQ, How much sales tax do I pay when I buy a vehicle: \"The sales tax rate is 5% and is based on the net purchase price of your vehicle (price after dealer's discounts and trade-ins.) The 5% rate applies to cars, vans, buses and other private carriers of passengers and truck with a gross vehicle weight of 10,000 pounds or less. Carriers of property and trucks with a vehicle weight exceeding 10,000 pounds are taxed at 3%.\"",
+   "url": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ms_code",
+   "title": "Mississippi Administrative Code Title 35, Part IV, Subpart 11, Chapter 02 (Automobile, Truck and Truck-Tractor Dealers), rule 103: sales price is \"the full amount received from the sale of property, including delivery charges, manufacturers excise tax and any other additions to the selling price\"; \"all being taxed on the difference in the sales price and the amount allowed for a trade-in. A trade-in is limited to property of the same kind and character as that normally carried in inventory for sale\"; rule 205: accessories permanently attached \"are taxable at the same rate as that of the vehicle\"; rule 601-602: \"A rebate given by the dealer is considered to be a discount deductible from the sales price when shown on the sales invoice\"; \"Rebates made directly by the manufacturer that are assigned to the dealer are taxable\"; rule 801: \"Income from renting or leasing tangible personal property is taxed at the same rates as sales of the same property.\"",
+   "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ms_mvfaq",
+   "title": "Mississippi DOR, Motor Vehicle Frequently Asked Questions: \"Motor Vehicle Title: $9.00\" and \"Electronic Lien Title: $9.00\"; registration fees \"$14.00 for first-time registrations\" and \"$12.75 for renewals\"; recreational vehicles \"are subject to a $15.00 privilege tax and are classified as passenger vehicles\"; \"you cannot transfer your old license plate to a new vehicle\"; electric and hybrid fees are due at initial registration and \"change every year on July 1st\"",
+   "url": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-frequently-asked-questions",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ms_adv",
+   "title": "Mississippi DOR, Motor Vehicle Ad Valorem Taxes: owners of vehicles of 10,000 lbs or less \"must pay motor vehicle ad valorem taxes on their vehicles at the time of registration\"; based on assessed value times the local county millage rate (collected by the county tax collector, not built here)",
+   "url": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-ad-valorem-taxes",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "Mississippi's trade-in credit is limited to property \"of the same kind and character as that normally carried in inventory for sale\" (35 Miss. Admin. Code Pt. IV, 11.02, rule 103). Used vehicles and trade-ins are taxed the same way; the credit is the amount the dealer allows. The rule names no owner-match, one-trade or leased-trade condition, but confirm any unusual trade.",
+  "rebate_assignment": "A rebate given by the dealer and shown on the invoice is a deductible discount. A manufacturer rebate the buyer assigns to the dealer is taxable (rule 602). The sheet treats rebates as not reducing the base; if the buyer takes the manufacturer rebate directly from the manufacturer, the DOR treats it as outside the sale price, so enter the price without it.",
+  "dealer_fee_taxed": "The dealer fee is taxed here because rule 103 counts \"any other additions to the selling price\". The DOR rule does not name documentation fees; confirm.",
+  "products_not_taxed": "Optional products (service contracts, GAP) are left out of the tax base here: the dealer rules the app read do not say whether they are taxed. Confirm for the product sold.",
+  "truck_class": "Trucks over 10,000 lb gross weight and carriers of property are taxed at 3%; the deal must pick the truck class. Cars, vans, buses and private carriers of passengers up to 10,000 lb are 5%. Motorcycles take the regular 7% retail rate (not built).",
+  "ad_valorem": "Mississippi also charges a county motor vehicle ad valorem (property) tax at registration, on 30% of MSRP less depreciation times the county millage. It is collected by the county tax collector and varies by county and city. It is not built here; the certifier adds it if the store collects it.",
+  "ev_fees": "Electric and hybrid vehicles owe an extra registration fee that changes every July 1. The deal does not say the fuel type and the DOR page prints no amount, so it is not built.",
+  "privilege_tax": "The $15 passenger-vehicle privilege tax comes from the DOR's statement about motorhomes classified as passenger vehicles. Trucks and other classes pay other privilege taxes, and a county may add fees; confirm with the county tax collector.",
+  "no_plate_transfer": "In Mississippi a tag cannot move to a new vehicle (\"you cannot transfer your old license plate to a new vehicle\"), so the registration fee is charged even when the deal says a plate transfer.",
+  "local_tax": "No city or county sales tax was found for vehicle sales in the DOR sources read (the 5% special rate is the whole rate). If the certifier knows of a local add-on, enter it.",
+  "lease_not_built": "Leases are taxed at the sale rate on lease income (rule 801). The sources do not say how a down payment or capitalized cost reduction is taxed, so a lease deal stops here."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "rebate_assignment",
+  "dealer_fee_taxed",
+  "products_not_taxed",
+  "truck_class",
+  "ad_valorem",
+  "ev_fees",
+  "local_tax"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee (electronic lien title is the same $9)",
+   "kind": "flat",
+   "amount": "9.00",
+   "source": "ms_mvfaq"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, first-time",
+   "kind": "flat",
+   "amount": "14.00",
+   "source": "ms_mvfaq",
+   "unverified": "no_plate_transfer"
+  },
+  {
+   "key": "privilege",
+   "name": "Privilege tax, passenger vehicle",
+   "kind": "flat",
+   "amount": "15.00",
+   "source": "ms_mvfaq",
+   "unverified": "privilege_tax"
+  }
+ ]
+}

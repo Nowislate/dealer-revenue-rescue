@@ -40,6 +40,8 @@ except Exception:  # pragma: no cover - exercised only without Tk
     TK_AVAILABLE = False
 
 from . import county_field
+from . import zip_preset_ui
+from .zip_preset_deal import store_state as zp_store_state
 from .deal_flow import DEFAULT_DEALS_DIR
 from .lease_flow import LeaseDealSession, LeaseStep
 from .models import Buyer, LeaseInputs, Vehicle, parse_odometer
@@ -439,7 +441,7 @@ if TK_AVAILABLE:
                 co_buyer_name=s("co_buyer") or None,
                 street_address=s("buyer_street"),
                 city=s("buyer_city"),
-                state=s("buyer_state") or "FL",
+                state=s("buyer_state") or zp_store_state(self.session.preset),
                 zip_code=s("buyer_zip"),
                 residence_county=s("buyer_county"),
                 phone=s("buyer_phone"),
@@ -465,6 +467,9 @@ if TK_AVAILABLE:
             tk.Checkbutton(self.body, text="New vehicle",
                            variable=self.new_vehicle_var).pack(anchor="w", pady=6)
             self.new_vehicle_var.set(bool(v.is_new))
+            # Decision 33: the facts the buyer's ZIP fees may need.
+            if zip_preset_ui.store_has_table(self.session.preset):
+                zip_preset_ui.build_facts(tk, ttk, self.body, self.session, self.var)
 
         def _collect_vehicle(self) -> None:
             vehicle = Vehicle(
@@ -480,9 +485,15 @@ if TK_AVAILABLE:
             )
             if vehicle != self.session.lease.vehicle:
                 self.session.set_vehicle(vehicle)
+            if zip_preset_ui.store_has_table(self.session.preset):
+                zip_preset_ui.collect_facts(self.session, self._text)
 
         def _step_worksheet(self) -> None:
             self._scrolling_body()
+            # Decision 33: the buyer's ZIP fills the license fee line.
+            zip_preset = self.session.apply_zip_preset()
+            if self.session.zip_preset_applies(zip_preset):
+                self._note("\n".join(zip_preset_ui.fee_lines_text(zip_preset)))
             text = lease_entry_text(self.session.lease)
             for block, fields in LEASE_WORKSHEET_BLOCKS:
                 self._heading(block)
@@ -563,6 +574,10 @@ if TK_AVAILABLE:
                 for warning in result.warnings:
                     self._note("WARNING: " + warning, color="#a00000")
             can_certify = has_permission(self.user, ACTION_CERTIFY_DEAL)
+            if can_certify:
+                # Decision 33: the certifier confirms or overrides each item.
+                zip_preset_ui.build_alerts(tk, self.body, session, self.user,
+                                           self._show_step)
             self.certify_btn = tk.Button(
                 self.body, text=f"Certify as {self.user.display_name} ({self.user.role})",
                 command=self._on_certify, state="normal" if can_certify else "disabled",

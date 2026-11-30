@@ -1,0 +1,141 @@
+{
+ "state": "HI",
+ "name": "Hawaii",
+ "good_from": "2024-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "tag_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "4.712",
+ "state_rate_source": "hi_county_surcharge",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "hi_tax_facts_37_1",
+   "title": "Hawaii Department of Taxation, Tax Facts 37-1, General Excise Tax (Revised May 2025): \"Hawaii does not have a sales tax\"; \"Businesses must pay GET whether or not they charge their customers for it\"; selling retail goods 4.5%, \"The 4.5% rate includes a 0.5% county surcharge\"; \"if the sales price is $100\" the maximum rate a business can charge is \"4.712%\", \"$4.71\", because \"businesses are taxed on their gross receipts including GET that is charged to customers\"; \"Consumer protection laws prohibit businesses from charging customers more GET than the business will pay\"; businesses \"must tell their customers if they plan to visibly pass on GET and customers must agree to pay it\"",
+   "url": "https://files.hawaii.gov/tax/legal/taxfacts/tf2025-37-1.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "hi_county_surcharge",
+   "title": "Hawaii Department of Taxation, County Surcharge on General Excise and Use Tax: Honolulu 0.5% (2007 to 2030), Kauai 0.5% (2019 to 2030), Hawaii County 0.5% (2020 to 2030), Maui 0.5% (January 1, 2024 to December 31, 2030); \"Maximum Pass-On Rates\": Honolulu, Hawaii County, Kauai and Maui each \"4.7120%\"; \"Businesses may choose to pass on the GET and any applicable county surcharge to its customers but are not required to do so\"; sourcing under HAR 18-237-8.6-01 to 8.6-10",
+   "url": "https://tax.hawaii.gov/geninfo/countysurcharge/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "hi_har_8_6",
+   "title": "Hawaii Administrative Rules 18-237-8.6-02 (unofficial compilation as of 12/31/2025): \"the gross income and gross proceeds of sale derived from a taxpayer's sale of tangible personal property shall be allocated to the taxation district where the property is delivered, regardless of where the title to the property passes\"",
+   "url": "https://files.hawaii.gov/tax/legal/har/har_237.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "hi_g45_instructions",
+   "title": "Hawaii Department of Taxation, General Instructions for Filing the General Excise/Use Tax Returns, Forms G-45/G-49 (Rev. 2025): \"Trade-Ins: For trade-ins, a merchant reduces the price of the new article by the amount of the trade-in allowance. The trade-in allowance is considered a price adjustment and is subtracted from the new article's sales price and the net amount is reported\" (Section 237-3(b))",
+   "url": "https://files.hawaii.gov/tax/forms/current/g45ins.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "hi_honolulu_dealer",
+   "title": "City and County of Honolulu, Customer Services, Dealer Resources: \"Effective June 1, 2026, the Highway Beautification Fee increased from $7.00 to $10.00 as approved under Ordinance 25-37\"",
+   "url": "https://www.honolulu.gov/csd/dealer-resources/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "hrs_249_31",
+   "title": "Hawaii Revised Statutes 249-31 (current compilation): all vehicles \"shall be subject to a $46 annual vehicle registration fee\"; \"The respective counties shall collect this fee together with the vehicle registration tax collected for the county\"",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0249/HRS_0249-0031.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "hrs_249_33",
+   "title": "Hawaii Revised Statutes 249-33 (current compilation): annual state vehicle weight tax \"at the rate of 1.75 cents a pound according to the net weight ... up to and including four thousand pounds net weight; vehicles over four thousand pounds and up to and including seven thousand pounds net weight shall be taxed at the rate of 2.00 cents a pound; vehicles over seven thousand pounds and up to and including ten thousand pounds net weight shall be taxed at the rate of 2.25 cents a pound; vehicles over ten thousand pounds net weight shall be taxed at a flat rate of $300\"; collected by the county director of finance with the county fee",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0249/HRS_0249-0033.htm",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "get_not_sales_tax": "Hawaii has no sales tax. The general excise tax (GET) is the dealer's own tax on its gross receipts, and passing it on to the buyer is the dealer's choice (Tax Facts 37-1). The built-in rate is the 4.712% maximum pass-on rate, which recovers the 4.5% GET including the tax on the tax. The buyer must be told and agree. A dealer that passes on less, or none, overrides the figure.",
+  "county_uniform": "Every county levies the 0.5% surcharge through 2030, so the 4.712% maximum is the same statewide (Department of Taxation). A sale is allocated to the district where the vehicle is delivered (HAR 18-237-8.6-02), which does not change the rate today.",
+  "rebate_unsourced": "No Department source was found on a manufacturer's rebate in a vehicle sale. The built-in sheet does not take the rebate off the price before tax, because the GET falls on the dealer's gross receipts. Confirm it.",
+  "products_unsourced": "The built-in sheet leaves optional products untaxed. Every dealer receipt is subject to GET, including commissions on products sold as an agent, at rates the Department sets by activity. Add the GET a store passes on for a product.",
+  "government_fees": "Registration fees and weight taxes collected for the county are not taxed in the built-in sheet. Confirm with the Department how the store reports them.",
+  "county_fees": "Each county also charges its own registration fee and its own weight tax per pound, set by county ordinance. They are not built in: the county codes and fee pages could not be read for this table. Type them from the county's fee notice. Honolulu's Bill 47 (2026) would cut its weight tax only from July 1, 2027, if enacted, so it does not change a 2026 deal.",
+  "plates_stay": "Hawaii collects these fees each year with the county registration. A used vehicle bought with current Hawaii registration keeps it until renewal: answer that the buyer transfers a plate, and the registration lines drop off.",
+  "weight_over_10000": "A vehicle over 10,000 pounds net weight owes a flat $300 state weight tax (HRS 249-33). Type it.",
+  "net_weight": "Hawaii weight taxes use the net (empty) weight in pounds. Type the net weight."
+ },
+ "trade_nuances": [],
+ "nuances": [
+  "get_not_sales_tax",
+  "county_uniform",
+  "rebate_unsourced",
+  "products_unsourced",
+  "government_fees",
+  "county_fees"
+ ],
+ "fees": [
+  {
+   "key": "state_registration",
+   "name": "State vehicle registration fee",
+   "kind": "flat",
+   "amount": "46.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "hrs_249_31",
+   "unverified": "plates_stay"
+  },
+  {
+   "key": "state_weight_tax",
+   "name": "State vehicle weight tax (per pound of net weight)",
+   "kind": "per_pound",
+   "when": [
+    "new_plate"
+   ],
+   "source": "hrs_249_33",
+   "unverified": "net_weight",
+   "schedule": [
+    {
+     "low": "0",
+     "high": "4000",
+     "amount": "0.0175"
+    },
+    {
+     "low": "4001",
+     "high": "7000",
+     "amount": "0.02"
+    },
+    {
+     "low": "7001",
+     "high": "10000",
+     "amount": "0.0225"
+    }
+   ]
+  },
+  {
+   "key": "beautification",
+   "name": "Highway beautification fee (Honolulu)",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "new_plate"
+   ],
+   "source": "hi_honolulu_dealer",
+   "by_county": {
+    "Honolulu": {
+     "amount": "10.00"
+    }
+   }
+  }
+ ]
+}

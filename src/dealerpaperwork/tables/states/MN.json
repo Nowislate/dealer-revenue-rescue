@@ -1,0 +1,320 @@
+{
+ "state": "MN",
+ "name": "Minnesota",
+ "good_from": "2026-11-30",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories"
+  ],
+  "lease_tax": "upfront_total"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.875",
+ "state_rate_source": "mn_dor_mvs",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "mn_dor_mvs",
+   "title": "Minnesota Department of Revenue, Motor Vehicle Sales: \"The tax rate is 6.875% of the taxable vehicle sales price\"; \"Local sales tax does not apply to sales of vehicles. Instead, a local vehicle excise tax may apply\"; \"The taxable sales price is determined by subtracting any rebates and trade-in allowance from the vehicle sales price\"; a motor vehicle traded for a motor vehicle is taxed on \"The purchase price after subtracting the trade-in allowance\"; businesses selling motor vehicles in a county or city with a vehicle excise tax \"must collect a $20 tax on each vehicle\"",
+   "url": "https://www.revenue.state.mn.us/book/export/html/19231",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mn_dvs_fees",
+   "title": "Minnesota DVS, Vehicle fees: title filing fee $12, technology surcharge $2.25, title fee $8.25, Public Safety Vehicle fee $3.50, transfer tax $10, grant of security interest (lien) $2, passenger vehicle plate fees $15.50 (double plates); wheelage tax varies by county; electric ($150) and plug-in hybrid ($75) surcharges",
+   "url": "https://dps.mn.gov/divisions/dvs/vehicle/vehicle-fees",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mn_168_013",
+   "title": "Minnesota Statutes 168.013, subd. 1a: for a passenger automobile initially registered on or after November 16, 2020, the registration tax is \"$10 plus\" \"1.575 percent of the manufacturer's suggested retail price of the vehicle\", \"during the first year of vehicle life, upon 100 percent of the price\", then 95, 90, 80, 70, 60, 50, 40, 25 and 10 percent; $20 from the 11th year; no destination charge or separately added options",
+   "url": "https://www.revisor.mn.gov/statutes/cite/168.013",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mn_dvs_wheelage",
+   "title": "Minnesota DVS, Vehicle wheelage tax: \"Wheelage tax is due at the time of vehicle registration\"; \"The following counties impose a wheelage tax as of January 1, 2026\" with each county's amount ($10, $15 or $20); \"Dakota, Isanti and Mower counties' wheelage tax will increase to $20 for registration periods beginning Jan. 1, 2027\"",
+   "url": "https://dps.mn.gov/divisions/dvs/vehicle/vehicle-fees/vehicle-wheelage-tax",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "local_excise": "A dealer in a county or city with a vehicle excise tax collects $20 on each vehicle (Department of Revenue). It turns on the dealer's location, not the buyer's ZIP, so it is not built in.",
+  "used_registration": "A used vehicle's registration tax is a share of its original MSRP by year of life (Minn. Stat. 168.013) and cannot exceed the smallest amount paid before. The app does not know the original MSRP, so no used figure is built in. Type it.",
+  "registration_term": "The built-in registration tax is the first-year figure: $10 plus 1.575% of MSRP (no destination or added options). Minnesota may prorate a first registration to the plate's expiry month.",
+  "wheelage": "The county wheelage tax follows the county where the vehicle is kept (DVS list as of January 1, 2026). It is built in with the new-vehicle registration. A used vehicle that registers at the sale owes it too. Dakota, Isanti and Mower rise from $10 to $20 for registrations from January 1, 2027.",
+  "ev_surcharge": "Electric ($150) and plug-in hybrid ($75) vehicles owe a surcharge, or more by age and MSRP (DVS). The deal does not say the fuel type yet.",
+  "dealer_fee_taxed": "The built-in sheet leaves the dealer's documentary fee untaxed. No Minnesota source in this table proves it yet.",
+  "plates_stay": "Minnesota plates stay with the vehicle, so a used vehicle normally keeps its plates. The built-in plate fee is for a new vehicle."
+ },
+ "nuances": [
+  "local_excise",
+  "used_registration",
+  "ev_surcharge",
+  "dealer_fee_taxed"
+ ],
+ "fees": [
+  {
+   "key": "title_filing",
+   "name": "Title filing fee",
+   "kind": "flat",
+   "source": "mn_dvs_fees",
+   "amount": "12.00"
+  },
+  {
+   "key": "technology",
+   "name": "Technology surcharge",
+   "kind": "flat",
+   "source": "mn_dvs_fees",
+   "amount": "2.25"
+  },
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "source": "mn_dvs_fees",
+   "amount": "8.25"
+  },
+  {
+   "key": "public_safety",
+   "name": "Public Safety Vehicle fee",
+   "kind": "flat",
+   "source": "mn_dvs_fees",
+   "amount": "3.50"
+  },
+  {
+   "key": "transfer_tax",
+   "name": "Transfer tax",
+   "kind": "flat",
+   "source": "mn_dvs_fees",
+   "amount": "10.00"
+  },
+  {
+   "key": "lien",
+   "name": "Grant of security interest (lien)",
+   "kind": "flat",
+   "source": "mn_dvs_fees",
+   "when": [
+    "financed"
+   ],
+   "amount": "2.00"
+  },
+  {
+   "key": "plates",
+   "name": "Passenger vehicle plates (double)",
+   "kind": "flat",
+   "source": "mn_dvs_fees",
+   "when": [
+    "new"
+   ],
+   "amount": "15.50",
+   "unverified": "plates_stay"
+  },
+  {
+   "key": "registration_base",
+   "name": "Registration tax, fixed part",
+   "kind": "flat",
+   "source": "mn_168_013",
+   "when": [
+    "new"
+   ],
+   "amount": "10.00",
+   "unverified": "registration_term"
+  },
+  {
+   "key": "registration_value",
+   "name": "Registration tax, 1.575% of MSRP (first year)",
+   "kind": "value",
+   "source": "mn_168_013",
+   "when": [
+    "new"
+   ],
+   "percent": "1.575",
+   "value_of": "msrp",
+   "unverified": "registration_term"
+  },
+  {
+   "key": "wheelage",
+   "name": "County wheelage tax",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "new"
+   ],
+   "source": "mn_dvs_wheelage",
+   "unverified": "wheelage",
+   "by_county": {
+    "Benton": {
+     "amount": "20.00"
+    },
+    "Big Stone": {
+     "amount": "10.00"
+    },
+    "Brown": {
+     "amount": "20.00"
+    },
+    "Carlton": {
+     "amount": "15.00"
+    },
+    "Carver": {
+     "amount": "20.00"
+    },
+    "Chippewa": {
+     "amount": "10.00"
+    },
+    "Chisago": {
+     "amount": "20.00"
+    },
+    "Clay": {
+     "amount": "10.00"
+    },
+    "Cottonwood": {
+     "amount": "10.00"
+    },
+    "Dakota": {
+     "amount": "10.00"
+    },
+    "Dodge": {
+     "amount": "20.00"
+    },
+    "Faribault": {
+     "amount": "10.00"
+    },
+    "Fillmore": {
+     "amount": "20.00"
+    },
+    "Freeborn": {
+     "amount": "20.00"
+    },
+    "Goodhue": {
+     "amount": "20.00"
+    },
+    "Hennepin": {
+     "amount": "20.00"
+    },
+    "Houston": {
+     "amount": "20.00"
+    },
+    "Isanti": {
+     "amount": "10.00"
+    },
+    "Itasca": {
+     "amount": "10.00"
+    },
+    "Jackson": {
+     "amount": "10.00"
+    },
+    "Kanabec": {
+     "amount": "10.00"
+    },
+    "Kandiyohi": {
+     "amount": "10.00"
+    },
+    "Lac qui Parle": {
+     "amount": "10.00"
+    },
+    "Le Sueur": {
+     "amount": "10.00"
+    },
+    "Lincoln": {
+     "amount": "10.00"
+    },
+    "Lyon": {
+     "amount": "10.00"
+    },
+    "Marshall": {
+     "amount": "10.00"
+    },
+    "Martin": {
+     "amount": "10.00"
+    },
+    "Mille Lacs": {
+     "amount": "20.00"
+    },
+    "Mower": {
+     "amount": "10.00"
+    },
+    "Murray": {
+     "amount": "10.00"
+    },
+    "Nicollet": {
+     "amount": "20.00"
+    },
+    "Nobles": {
+     "amount": "10.00"
+    },
+    "Norman": {
+     "amount": "10.00"
+    },
+    "Olmsted": {
+     "amount": "20.00"
+    },
+    "Otter Tail": {
+     "amount": "20.00"
+    },
+    "Pennington": {
+     "amount": "10.00"
+    },
+    "Pipestone": {
+     "amount": "15.00"
+    },
+    "Pope": {
+     "amount": "20.00"
+    },
+    "Ramsey": {
+     "amount": "20.00"
+    },
+    "Redwood": {
+     "amount": "20.00"
+    },
+    "Renville": {
+     "amount": "10.00"
+    },
+    "Rice": {
+     "amount": "20.00"
+    },
+    "Rock": {
+     "amount": "10.00"
+    },
+    "Scott": {
+     "amount": "10.00"
+    },
+    "Sherburne": {
+     "amount": "20.00"
+    },
+    "Sibley": {
+     "amount": "10.00"
+    },
+    "Stearns": {
+     "amount": "10.00"
+    },
+    "Steele": {
+     "amount": "20.00"
+    },
+    "Stevens": {
+     "amount": "15.00"
+    },
+    "Swift": {
+     "amount": "10.00"
+    },
+    "Wabasha": {
+     "amount": "20.00"
+    },
+    "Waseca": {
+     "amount": "20.00"
+    },
+    "Washington": {
+     "amount": "20.00"
+    },
+    "Watonwan": {
+     "amount": "15.00"
+    }
+   }
+  }
+ ]
+}

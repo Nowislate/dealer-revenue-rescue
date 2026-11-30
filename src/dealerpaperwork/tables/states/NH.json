@@ -1,0 +1,126 @@
+{
+ "state": "NH",
+ "name": "New Hampshire",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "none",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [],
+  "lease_tax": "none"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "0",
+ "state_rate_source": "nh_dra",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "nh_dra",
+   "title": "New Hampshire Department of Revenue Administration, FAQ General Information: no general sales tax on goods. (The page returns 403 to automated fetches; the wording was taken from the search listing, not read by us.)",
+   "url": "https://www.revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsa_261_141",
+   "title": "RSA 261:141 III(g): \"For all motor vehicles other than those in RSA 261:141, I: 0-3000 lbs. $42 ($3.50 per month); 3001-5000 lbs. $48 ($4 per month); 5001-8000 lbs. $66 ($5.50 per month)\"; VII(b): $10 to transfer a registration to another vehicle; 2025, 141:234-236, 239, eff. Jan. 1, 2026",
+   "url": "https://www.gc.nh.gov/rsa/html/XXI/261/261-141.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsa_261_20",
+   "title": "RSA 261:20, I: title after a transfer and first certificate of title $35 (was $25 before Jan. 1, 2026); filing a notice of security interest $20 (read through the fetch tool's summary of the page)",
+   "url": "https://www.gc.nh.gov/rsa/html/XXI/261/261-20.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsa_261_153",
+   "title": "RSA 261:153: municipal permit fee \"a fee equal to a mill rate applied to the vehicle's manufacturer's list price\", 18 mills for the current model year, never less than $5; collected by the city treasurer or town clerk",
+   "url": "https://www.gc.nh.gov/rsa/html/XXI/261/261-153.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rsa_261_4",
+   "title": "RSA 261:4, IV: \"a town clerk shall be paid a fee of $2 by the owner of each application\"; a dealer that prepares the forms \"may charge a maximum fee of $2\"",
+   "url": "https://www.gc.nh.gov/rsa/html/XXI/261/261-4.htm",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "no_sales_tax": "New Hampshire has no general sales tax, so no tax is figured on the price, the dealer fee or the trade. A trade-in changes nothing here.",
+  "town_permit": "The town or city also charges a municipal permit fee at registration: a mill rate times the manufacturer's list price (18 mills for the current model year, 15, 12, 9, 6, then 3), at least $5, plus small town add-ons (RSA 261:153). It is a local tax and is not built in. The clerk figures it.",
+  "town_clerk_fee": "The town clerk's $2 application fee and a dealer's capped $2 form-preparation charge (RSA 261:4) are not built in.",
+  "proration": "The registration fee is for 12 months. New Hampshire prorates it by the owner's birth month (RSA 261:141 IV and V), so the first registration can cost more or less. The app does not know the buyer's birth month. The New Hampshire statute pages (RSA 261:20 and 261:141) and the DMV fee pages could not be opened from the build machine. These figures come from a reading of the statute that was not copied word for word. Check the amount against the DMV's current fee schedule.",
+  "weight_basis": "The state fee tier uses the vehicle's registered weight, which for a passenger vehicle is its actual weight plus 150 pounds per adult seat (RSA 261:142, from a search result, not read). The app uses the weight typed on the deal.",
+  "plate_fee": "The DMV lists an $8 one-time fee for new plates, but the DMV page could not be read here, so no plate fee is built in. Add it if the DMV charges it.",
+  "title_date": "The $35 title fee took effect January 1, 2026. Before that it was $25. The New Hampshire statute pages (RSA 261:20 and 261:141) and the DMV fee pages could not be opened from the build machine. These figures come from a reading of the statute that was not copied word for word. Check the amount against the DMV's current fee schedule.",
+  "statute_text": "The New Hampshire statute pages (RSA 261:20 and 261:141) and the DMV fee pages could not be opened from the build machine. These figures come from a reading of the statute that was not copied word for word. Check the amount against the DMV's current fee schedule."
+ },
+ "nuances": [
+  "no_sales_tax",
+  "town_permit",
+  "town_clerk_fee",
+  "proration",
+  "weight_basis",
+  "plate_fee"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee (first certificate of title)",
+   "kind": "flat",
+   "amount": "35.00",
+   "source": "rsa_261_20",
+   "unverified": "title_date"
+  },
+  {
+   "key": "lien",
+   "name": "Notice of security interest (lien) filing",
+   "kind": "flat",
+   "amount": "20.00",
+   "when": [
+    "financed"
+   ],
+   "source": "rsa_261_20",
+   "unverified": "statute_text"
+  },
+  {
+   "key": "registration",
+   "name": "State registration fee, 12 months (by weight)",
+   "kind": "weight",
+   "source": "rsa_261_141",
+   "unverified": "proration",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "3000",
+      "amount": "42.00"
+     },
+     {
+      "low": "3001",
+      "high": "5000",
+      "amount": "48.00"
+     },
+     {
+      "low": "5001",
+      "high": "8000",
+      "amount": "66.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Transfer of registration to another vehicle",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "rsa_261_141",
+   "unverified": "statute_text"
+  }
+ ]
+}

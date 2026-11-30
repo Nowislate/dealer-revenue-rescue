@@ -1,0 +1,92 @@
+{
+ "state": "NC",
+ "name": "North Carolina",
+ "good_from": "2024-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "3",
+ "state_rate_source": "gs_105_187_3",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "gs_105_187_3",
+   "title": "N.C. G.S. 105-187.3 (highway-use tax): \"the tax ... is applied to the sum of the retail value of a motor vehicle for which a certificate of title is issued and any fee regulated by G.S. 20-101.1\"; \"The tax does not apply to the sales price of a service contract\"; \"The tax rate is three percent (3%)\"; retail value on a retailer's sale \"is the sales price of the motor vehicle, including all accessories attached to the vehicle when it is delivered to the purchaser, less the amount of any allowance given by the retailer for a motor vehicle taken in trade\"",
+   "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-187.3.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "gs_20_85",
+   "title": "N.C. G.S. 20-85(a): \"Each application for certificate of title $66.75\"; \"Each transfer of registration 25.00\"; \"Each application for recording supplementary lien 25.00\"",
+   "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-85.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "gs_20_87",
+   "title": "N.C. G.S. 20-87(5): \"Private passenger vehicles of not more than fifteen passengers $46.25\" annually; (13) a plug-in electric vehicle pays \"two hundred fourteen dollars and fifty cents ($214.50) in addition to any other required registration fees\"",
+   "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-87.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ncdmv_hut",
+   "title": "NCDMV, Highway-Use Tax: \"North Carolina generally collects what's known as the highway-use tax – instead of sales tax – on vehicles whenever a title is transferred. Vehicles are also subject to property taxes, which the N.C. Division of Motor Vehicles collects, as defined by law, on behalf of counties.\"",
+   "url": "https://www.ncdot.gov/dmv/title-registration/taxes/Pages/default.aspx",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "rebate": "The statute taxes the sales price less the trade. It does not say whether a manufacturer rebate reduces it; the app taxes the price before the rebate.",
+  "trade_retailer": "The trade-in credit is the allowance the retailer gives for a motor vehicle taken in trade (G.S. 105-187.3(b)).",
+  "county_property_tax": "NCDMV collects the county vehicle property tax and any local registration fees with the tag. They are not built in.",
+  "ev_fee": "A plug-in electric vehicle owes $214.50 more at registration. The deal does not say the fuel type yet.",
+  "registration_term": "The $46.25 private passenger fee is annual. Local and regional fees may be added at the tag office."
+ },
+ "trade_nuances": [
+  "trade_retailer"
+ ],
+ "nuances": [
+  "rebate",
+  "county_property_tax",
+  "ev_fee"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Certificate of title",
+   "kind": "flat",
+   "amount": "66.75",
+   "source": "gs_20_85"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, private passenger, one year",
+   "kind": "flat",
+   "amount": "46.25",
+   "when": [
+    "new_plate"
+   ],
+   "source": "gs_20_87",
+   "unverified": "registration_term"
+  },
+  {
+   "key": "transfer_registration",
+   "name": "Transfer of registration",
+   "kind": "flat",
+   "amount": "25.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "gs_20_85"
+  }
+ ]
+}

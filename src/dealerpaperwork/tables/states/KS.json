@@ -1,0 +1,165 @@
+{
+ "state": "KS",
+ "name": "Kansas",
+ "good_from": "2026-10-01",
+ "good_through": "2027-03-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "products"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.5",
+ "state_rate_source": "ksa_79_3603",
+ "local_rates": "place",
+ "local_rates_file": "ks_local_rates.json",
+ "zip_areas_file": "ks_zip_areas.json",
+ "sources": [
+  {
+   "key": "ksa_79_3603",
+   "title": "K.S.A. 79-3603: \"there is hereby levied and there shall be collected and paid a tax at the rate of 6.5%\"",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_036_0003.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ks_1526",
+   "title": "Kansas DOR Pub. KS-1526, Business Taxes for Motor Vehicle Transactions (Rev. 7-29-25): \"the dealer will collect the full rate of state and local sales tax in effect at the dealer's location\"; if the buyer's rate is higher, \"the customer pays the difference to the County Treasurer when the vehicle is registered\"; taxed whether or not separately stated: \"Administrative & handling fees\", \"All warranties, maintenance or service agreements\"; not taxed when separately stated: \"Guaranteed Auto Protection (GAP) insurance\"; \"When a leased/rented vehicle is traded ... no sales tax trade-in deduction is allowed\"",
+   "url": "https://www.ksrevenue.gov/pdf/pub1526.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ksa_12_199",
+   "title": "K.S.A. 12-199: the buyer's local use tax is \"the difference between the aggregate rate of all local retailers' sales tax rates ... of the situs of such vehicle less the aggregate rate ... of the situs of the purchase\", collected \"by the county treasurer at the time the vehicle is registered\"",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch12/012_001_0099.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ksa_79_3602",
+   "title": "K.S.A. 79-3602(ll)(3): sales price does not include \"(D) the amount equal to the allowance given for the trade-in of property, if separately stated\" or \"(E) cash rebates granted by a manufacturer to a purchaser or lessee of a new motor vehicle if paid directly to the retailer\"",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_036_0002.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ks_1700",
+   "title": "Kansas DOR Pub. KS-1700, city, county and special jurisdiction sales tax rates effective October 1, 2026 and January 1, 2027",
+   "url": "https://ksrevenue.gov/salesratechanges.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ksa_8_135",
+   "title": "K.S.A. 8-135(c): \"The fee for each original certificate of title shall be $10\"; \"a $1.50 service fee for processing and mailing a copy of the title application to the lienholder\"; a plate moves to another vehicle \"upon application and payment of a fee of $1.50, if such other vehicle does not require a higher license fee\"",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch08/008_001_0035.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ksa_8_143",
+   "title": "K.S.A. 8-143: passenger vehicles \"(A) For those having a gross weight of 4,500 pounds or less, $30; (B) ... more than 4,500 pounds, $40\"; trucks \"For a gross weight of 12,000 lbs. or less unless otherwise provided $40\"; hybrid and electric vehicles pay more",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch08/008_001_0043.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ksa_8_1176",
+   "title": "K.S.A. 8-1,176 and 8-1,177: \"a nonrefundable Kansas highway patrol staffing and training surcharge in the amount of $2 for each vehicle being registered\" and \"a nonrefundable surcharge in the amount of $1.25 for each vehicle being registered\"",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch08/008_001_0176.html",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "dealer_area": "A Kansas dealer collects the local rate at the dealership (Pub. KS-1526). The store names its own jurisdiction code at setup.",
+  "buyer_top_up": "When the buyer's registration address has a higher local rate than the dealership, the buyer pays the difference to the county treasurer at registration (K.S.A. 12-199). A lower rate earns no refund. That difference is not on the dealer's invoice.",
+  "trade_conditions": "The trade credit is capped at the price. There is no credit for a leased trade, a trade titled to someone other than the buyer (family exceptions apply), or a trade outside the same transaction. The allowance must be separately stated (Pub. KS-1526).",
+  "rebate_new_paid_to_dealer": "A manufacturer rebate comes off the taxed price only on a new vehicle and only when paid directly to the dealer. A rebate check paid to the buyer does not (K.S.A. 79-3602(ll)(3)(E)).",
+  "gap_untaxed": "Warranties and service agreements are taxed, but GAP is not taxed when separately stated (Pub. KS-1526). The built-in sheet taxes all optional products; take GAP out of that amount.",
+  "freight": "A separately stated delivery charge that is a true cost is not taxed since July 1, 2023 (K.S.A. 79-3602(ll)(3)(F)); KS-1526's vehicle examples still tax freight.",
+  "fees_at_treasurer": "Kansas title and registration fees are paid at the county treasurer. A county may add its own service fees, and vehicle property tax is billed there; neither is built in. The $4 DMV modernization surcharge some treasurers list is not built in either.",
+  "hybrid_ev_registration": "Hybrid, plug-in hybrid and electric vehicles pay a higher registration ($70, $100 or $165 for a car; $125 or $200 for a truck).",
+  "plate_transfer_difference": "A transferred plate pays $1.50, plus the difference when the new vehicle needs a higher registration fee.",
+  "registration_months": "A plate moved from a trade may keep its registration period; a new registration runs 12 months."
+ },
+ "nuances": [
+  "dealer_area",
+  "buyer_top_up",
+  "rebate_new_paid_to_dealer",
+  "gap_untaxed",
+  "freight",
+  "fees_at_treasurer",
+  "registration_months"
+ ],
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "source": "ksa_8_135"
+  },
+  {
+   "key": "lien",
+   "name": "Lienholder service fee",
+   "kind": "flat",
+   "amount": "1.50",
+   "when": [
+    "financed"
+   ],
+   "source": "ksa_8_135"
+  },
+  {
+   "key": "registration",
+   "name": "Registration fee",
+   "kind": "weight",
+   "when": [
+    "new_plate"
+   ],
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "high": "4500",
+      "amount": "30.00"
+     },
+     {
+      "low": "4500.01",
+      "amount": "40.00"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "12000",
+      "amount": "40.00"
+     }
+    ]
+   },
+   "source": "ksa_8_143",
+   "unverified": "hybrid_ev_registration"
+  },
+  {
+   "key": "surcharges",
+   "name": "Highway patrol and law enforcement training surcharges",
+   "kind": "flat",
+   "amount": "3.25",
+   "source": "ksa_8_1176"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "Plate transfer fee",
+   "kind": "flat",
+   "amount": "1.50",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "ksa_8_135",
+   "unverified": "plate_transfer_difference"
+  }
+ ]
+}

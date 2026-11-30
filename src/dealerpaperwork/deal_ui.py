@@ -49,6 +49,8 @@ except Exception:  # pragma: no cover - exercised only without Tk
     TK_AVAILABLE = False
 
 from . import county_field
+from . import zip_preset_ui
+from .zip_preset_deal import store_state as zp_store_state
 from .audit import AuditLog
 from .deal_flow import (
     DEFAULT_DEALS_DIR,
@@ -370,7 +372,7 @@ if TK_AVAILABLE:
                     co_buyer_name=s("co_buyer") or None,
                     street_address=s("buyer_street"),
                     city=s("buyer_city"),
-                    state=s("buyer_state") or "FL",
+                    state=s("buyer_state") or zp_store_state(self.session.preset),
                     zip_code=s("buyer_zip"),
                     residence_county=s("buyer_county"),
                     phone=s("buyer_phone"),
@@ -410,6 +412,9 @@ if TK_AVAILABLE:
                              values=names, state="readonly", width=34).pack(side="left")
                 tk.Label(self.body, anchor="w", fg="#444444",
                          text="Blank is the standard state rate.").pack(fill="x")
+            # Decision 33: the facts the buyer's ZIP fees may need.
+            if zip_preset_ui.store_has_table(preset):
+                zip_preset_ui.build_facts(tk, ttk, self.body, self.session, self.var)
             if rules.value_rule != sr.VALUE_PRICE:
                 self._field("State value $", "veh_state_value",
                             "" if v.state_value is None else str(v.state_value))
@@ -440,6 +445,8 @@ if TK_AVAILABLE:
                                  if self._text("veh_state_value") else None),
                 )
             )
+            if zip_preset_ui.store_has_table(self.session.preset):
+                zip_preset_ui.collect_facts(self.session, self._text)
 
         def _text(self, name: str) -> str:
             var = self.vars.get(name)
@@ -536,6 +543,8 @@ if TK_AVAILABLE:
 
         def _step_worksheet(self) -> None:
             try:
+                # Decision 33: the buyer's ZIP fills the government fees.
+                zip_preset = self.session.apply_zip_preset()
                 result = self.session.compute_worksheet()
             except Exception as exc:
                 tk.Label(
@@ -551,6 +560,10 @@ if TK_AVAILABLE:
                     f"{label:<46} {amount:>12}"
                     for label, amount in self.session.financing.lines
                 ]
+            if self.session.out_of_state() is not None:
+                lines += [""] + zip_preset_ui.oos_lines_text(self.session)
+            elif self.session.zip_preset_applies(zip_preset):
+                lines += [""] + zip_preset_ui.fee_lines_text(zip_preset)
             text = tk.Text(self.body, height=24, width=76)
             text.pack(fill="both", expand=True)
             text.insert("1.0", "\n".join(lines))
@@ -609,6 +622,10 @@ if TK_AVAILABLE:
             can_certify = bool(
                 self.user and has_permission(self.user, ACTION_CERTIFY_DEAL)
             )
+            if can_certify:
+                # Decision 33: the certifier confirms or overrides each item.
+                zip_preset_ui.build_alerts(tk, self.body, session, self.user,
+                                           self._show_step)
             self.certify_btn = tk.Button(
                 self.body,
                 text=(

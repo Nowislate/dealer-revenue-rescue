@@ -1,0 +1,2617 @@
+{
+ "state": "LA",
+ "name": "Louisiana",
+ "good_from": "2026-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5",
+ "state_rate_source": "ldr_rib_25_007",
+ "local_rates": "place",
+ "local_rates_file": "la_local_rates.json",
+ "zip_areas_file": "la_zip_areas.json",
+ "sources": [
+  {
+   "key": "ldr_rib_25_007",
+   "title": "Louisiana Department of Revenue, RIB 25-007: \"beginning on January 1, 2025, the Louisiana state sales tax rate is 5%\"; R.S. 47:321.1 levies the added 0.55% \"through December 31, 2029\"",
+   "url": "https://dam.ldr.la.gov/lawspolicies/RIB%2025-007%20-%20State%20Sales%20Tax%20Rate.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rs_47_303",
+   "title": "R.S. 47:303(B)(1): the tax on a vehicle \"shall be paid to the vehicle commissioner as the agent of the collector of revenue at the time of application for a certificate of title\"; (B)(3)(b)(ii)(bb): a vehicle sale is a retail sale \"In the political subdivision of the principal residence of the purchaser if the vehicle is purchased for private use\"; (B)(2): \"All labor parts, accessories, and other equipment which are attached to the vehicle at the time of sale and which are included in the sale price are to be considered a part of the vehicle\"",
+   "url": "https://www.legis.la.gov/Legis/LawPrint.aspx?d=101870",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rs_47_301",
+   "title": "R.S. 47:301(13)(a): \"'Sales price' means the total amount for which tangible personal property ... [is] sold, less the market value of any article traded in\"; (13)(b): \"shall not include any amount designated as a cash discount or a rebate by the vendor or manufacturer of any new vehicle\"",
+   "url": "https://legis.la.gov/legis/LawPrint.aspx?d=101815",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "omv_trade",
+   "title": "Louisiana OMV Policy 47.01, Trade-ins (rev. 08/25/2025): \"The credit allowed for trade-in cannot exceed the sales price of the vehicle being purchased\"; \"The certificate of title to the trade-in vehicle must be in the name of, or jointly in the name of, the purchaser of the new vehicle\"",
+   "url": "https://public.powerdms.com/ladpsc/documents/1063751",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "omv_tax_table",
+   "title": "Louisiana OMV, Parish & Municipality Tax Table (data file https://taxes.mfn.dps.la.gov/data.json): local rates by four-digit domicile code; \"The content of this site does not include applicable State Taxes\"",
+   "url": "https://taxes.mfn.dps.la.gov/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "omv_new_title",
+   "title": "Louisiana OMV, New Title & Registration: \"$68.50 title fee\"; \"$15.00 lien recordation fee for UCC-1 financing statements or $10.00 lien recordation fee for other security agreement documents\"; \"$8.00 handling fee\"; \"$8.00 local fee (may apply and will not exceed $8)\"; \"Sales use tax will be based on the domicile of the vehicle and will be assessed on the sales prices of the vehicle minus any qualifying trade vehicle and rebate\"",
+   "url": "https://expresslane.la.gov/omv/vehicles/title-and-registration/new-title-registration",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "omv_fees",
+   "title": "Louisiana OMV, Registration, Title & Plate Fees: \"Title Fee $68.50\"; \"Record Mortgage with UCC $15.00\"; \"License Transfer $3.00\"; \"Handling Fee $8.00\"; automobile plates \"based upon the selling price of the vehicle. The current rate is .1% of the value of the vehicle per year, with a minimum base of $10,000. The license plates are sold in two-year increments\"; \"Trucks (up to 6,000 lbs GVW) $40.00 4 years\"",
+   "url": "https://expresslane.la.gov/omv/vehicles/vehicle-registration-title-plate-fees",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "rs_47_463",
+   "title": "R.S. 47:463(A): license tax \"collected each two years in advance\"; \"For an automobile having an actual value of ten thousand dollars or less, the annual license tax shall be ten dollars\"; above that, \"one dollar per each one thousand dollars\" of value over $10,000, where \"any amount of five hundred dollars or more shall be rounded off to the next highest thousand dollars\"",
+   "url": "https://legis.la.gov/Legis/LawPrint.aspx?d=102143",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ldr_tt_2002",
+   "title": "Louisiana Department of Revenue, Tax Topics Vol. 22 (July 2002): a service agreement that obligates the selling dealer to perform repairs at its own expense \"is taxable\"; one where a third party bears the repairs \"is considered the same as an insurance policy and is not taxable at the time of its sale\"",
+   "url": "https://dam.ldr.la.gov/publications/tt(07_02).pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "lmvc_pta_fee",
+   "title": "Louisiana Motor Vehicle Commission Bulletin B-2026-006 (Aug 7, 2026): Act 925 of 2026 raises the public tag agent convenience fee to \"twenty-seven dollars per authorized transaction\", effective August 1, 2026",
+   "url": "https://www.lmvc.la.gov/wp-content/uploads/2026/08/LMVC-Bulletin-B-2026-006-Convenience-Fee-1.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "buyer_pays_omv": "Louisiana buyers pay state and local sales tax to the Office of Motor Vehicles when the car is titled, within 40 days of the sale (R.S. 47:303(B)). A dealer that processes the title may take the money and remit it. The figure here is what the buyer owes.",
+  "domicile_pick": "The local rate follows the buyer's domicile: the parish, city or special district of the principal residence. OMV publishes no ZIP file, so the ZIP's domiciles come from Census land overlaps. Economic development and other special districts never appear in a ZIP's list; pick one from OMV's table when the buyer lives in it.",
+  "left_out_domiciles": "OMV's table gives no rate, or 0%, for Ascension Parish (0300), Cameron Parish (1200) and ten special districts. They are not built in; type the rate from OMV's Parish & Municipality Tax Table.",
+  "trade_conditions": "The trade credit cannot exceed the price of the vehicle bought. The trade's title must be in the buyer's name (or jointly, or a spouse's with an affidavit or act of donation), ownership must pass to the dealer by delivery, and the trade value must be agreed within 10 days of delivery (OMV Policy 47.01). OMV may adjust a value that does not look reasonable.",
+  "rebate_new_only": "A manufacturer or dealer rebate comes off the taxed price only on a new vehicle and only when the buyer assigns it to the dealer. A rebate taken as cash does not (R.S. 47:301(13)(b)).",
+  "doc_fee": "No Louisiana source names the documentary fee. OMV taxes the price plus \"the applicable, taxable items listed on the dealer invoice\", and LDR's rule taxes a seller's costs of bringing the product to market. The built-in sheet taxes it.",
+  "service_contract": "A service agreement where the selling dealer does the repairs at its own expense is taxable; one backed by the manufacturer or a third party is not (LDR, 2002). The built-in sheet leaves optional products untaxed.",
+  "gap": "No Louisiana source names GAP. The built-in sheet leaves it untaxed.",
+  "lien_kind": "The lien fee is $15.00 for a UCC-1 financing statement and $10.00 for other security agreements. The built-in figure is the UCC-1 fee.",
+  "plate_value": "A car's plate is 0.1% of its value a year, two years in advance, $20.00 minimum (R.S. 47:463). The built-in figure uses the selling price; OMV sets the value and does not say whether a trade comes off. A truck up to 6,000 lb GVW pays $40.00 for four years, and 6,001 to 10,000 lb pays $112.00.",
+  "plate_transfer_difference": "A transferred plate pays $3.00. OMV may also charge the difference in license tax for a higher-value vehicle.",
+  "local_fee": "OMV says a local fee of up to $8.00 may apply. It is not built in.",
+  "pta_fee": "A public tag agent may charge a convenience fee of up to $27.00 per transaction since August 1, 2026. The dealer may pass it on but not keep it. It is not built in.",
+  "state_rate_sunset": "The 5% state rate runs through December 31, 2029; R.S. 47:321.1 then lowers it to 4.75%."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "buyer_pays_omv",
+  "domicile_pick",
+  "left_out_domiciles",
+  "rebate_new_only",
+  "doc_fee",
+  "service_contract",
+  "gap",
+  "local_fee",
+  "pta_fee",
+  "state_rate_sunset"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "68.50",
+   "source": "omv_fees"
+  },
+  {
+   "key": "handling",
+   "name": "Handling fee",
+   "kind": "flat",
+   "amount": "8.00",
+   "source": "omv_fees"
+  },
+  {
+   "key": "lien",
+   "name": "Lien recordation fee (UCC-1)",
+   "kind": "flat",
+   "amount": "15.00",
+   "when": [
+    "financed"
+   ],
+   "source": "omv_new_title",
+   "unverified": "lien_kind"
+  },
+  {
+   "key": "plate",
+   "name": "License plate (two years, by value)",
+   "kind": "value",
+   "value_of": "price",
+   "schedule": [
+    {
+     "low": "0",
+     "high": "10499.99",
+     "amount": "20.00"
+    },
+    {
+     "low": "10500",
+     "high": "11499.99",
+     "amount": "22.00"
+    },
+    {
+     "low": "11500",
+     "high": "12499.99",
+     "amount": "24.00"
+    },
+    {
+     "low": "12500",
+     "high": "13499.99",
+     "amount": "26.00"
+    },
+    {
+     "low": "13500",
+     "high": "14499.99",
+     "amount": "28.00"
+    },
+    {
+     "low": "14500",
+     "high": "15499.99",
+     "amount": "30.00"
+    },
+    {
+     "low": "15500",
+     "high": "16499.99",
+     "amount": "32.00"
+    },
+    {
+     "low": "16500",
+     "high": "17499.99",
+     "amount": "34.00"
+    },
+    {
+     "low": "17500",
+     "high": "18499.99",
+     "amount": "36.00"
+    },
+    {
+     "low": "18500",
+     "high": "19499.99",
+     "amount": "38.00"
+    },
+    {
+     "low": "19500",
+     "high": "20499.99",
+     "amount": "40.00"
+    },
+    {
+     "low": "20500",
+     "high": "21499.99",
+     "amount": "42.00"
+    },
+    {
+     "low": "21500",
+     "high": "22499.99",
+     "amount": "44.00"
+    },
+    {
+     "low": "22500",
+     "high": "23499.99",
+     "amount": "46.00"
+    },
+    {
+     "low": "23500",
+     "high": "24499.99",
+     "amount": "48.00"
+    },
+    {
+     "low": "24500",
+     "high": "25499.99",
+     "amount": "50.00"
+    },
+    {
+     "low": "25500",
+     "high": "26499.99",
+     "amount": "52.00"
+    },
+    {
+     "low": "26500",
+     "high": "27499.99",
+     "amount": "54.00"
+    },
+    {
+     "low": "27500",
+     "high": "28499.99",
+     "amount": "56.00"
+    },
+    {
+     "low": "28500",
+     "high": "29499.99",
+     "amount": "58.00"
+    },
+    {
+     "low": "29500",
+     "high": "30499.99",
+     "amount": "60.00"
+    },
+    {
+     "low": "30500",
+     "high": "31499.99",
+     "amount": "62.00"
+    },
+    {
+     "low": "31500",
+     "high": "32499.99",
+     "amount": "64.00"
+    },
+    {
+     "low": "32500",
+     "high": "33499.99",
+     "amount": "66.00"
+    },
+    {
+     "low": "33500",
+     "high": "34499.99",
+     "amount": "68.00"
+    },
+    {
+     "low": "34500",
+     "high": "35499.99",
+     "amount": "70.00"
+    },
+    {
+     "low": "35500",
+     "high": "36499.99",
+     "amount": "72.00"
+    },
+    {
+     "low": "36500",
+     "high": "37499.99",
+     "amount": "74.00"
+    },
+    {
+     "low": "37500",
+     "high": "38499.99",
+     "amount": "76.00"
+    },
+    {
+     "low": "38500",
+     "high": "39499.99",
+     "amount": "78.00"
+    },
+    {
+     "low": "39500",
+     "high": "40499.99",
+     "amount": "80.00"
+    },
+    {
+     "low": "40500",
+     "high": "41499.99",
+     "amount": "82.00"
+    },
+    {
+     "low": "41500",
+     "high": "42499.99",
+     "amount": "84.00"
+    },
+    {
+     "low": "42500",
+     "high": "43499.99",
+     "amount": "86.00"
+    },
+    {
+     "low": "43500",
+     "high": "44499.99",
+     "amount": "88.00"
+    },
+    {
+     "low": "44500",
+     "high": "45499.99",
+     "amount": "90.00"
+    },
+    {
+     "low": "45500",
+     "high": "46499.99",
+     "amount": "92.00"
+    },
+    {
+     "low": "46500",
+     "high": "47499.99",
+     "amount": "94.00"
+    },
+    {
+     "low": "47500",
+     "high": "48499.99",
+     "amount": "96.00"
+    },
+    {
+     "low": "48500",
+     "high": "49499.99",
+     "amount": "98.00"
+    },
+    {
+     "low": "49500",
+     "high": "50499.99",
+     "amount": "100.00"
+    },
+    {
+     "low": "50500",
+     "high": "51499.99",
+     "amount": "102.00"
+    },
+    {
+     "low": "51500",
+     "high": "52499.99",
+     "amount": "104.00"
+    },
+    {
+     "low": "52500",
+     "high": "53499.99",
+     "amount": "106.00"
+    },
+    {
+     "low": "53500",
+     "high": "54499.99",
+     "amount": "108.00"
+    },
+    {
+     "low": "54500",
+     "high": "55499.99",
+     "amount": "110.00"
+    },
+    {
+     "low": "55500",
+     "high": "56499.99",
+     "amount": "112.00"
+    },
+    {
+     "low": "56500",
+     "high": "57499.99",
+     "amount": "114.00"
+    },
+    {
+     "low": "57500",
+     "high": "58499.99",
+     "amount": "116.00"
+    },
+    {
+     "low": "58500",
+     "high": "59499.99",
+     "amount": "118.00"
+    },
+    {
+     "low": "59500",
+     "high": "60499.99",
+     "amount": "120.00"
+    },
+    {
+     "low": "60500",
+     "high": "61499.99",
+     "amount": "122.00"
+    },
+    {
+     "low": "61500",
+     "high": "62499.99",
+     "amount": "124.00"
+    },
+    {
+     "low": "62500",
+     "high": "63499.99",
+     "amount": "126.00"
+    },
+    {
+     "low": "63500",
+     "high": "64499.99",
+     "amount": "128.00"
+    },
+    {
+     "low": "64500",
+     "high": "65499.99",
+     "amount": "130.00"
+    },
+    {
+     "low": "65500",
+     "high": "66499.99",
+     "amount": "132.00"
+    },
+    {
+     "low": "66500",
+     "high": "67499.99",
+     "amount": "134.00"
+    },
+    {
+     "low": "67500",
+     "high": "68499.99",
+     "amount": "136.00"
+    },
+    {
+     "low": "68500",
+     "high": "69499.99",
+     "amount": "138.00"
+    },
+    {
+     "low": "69500",
+     "high": "70499.99",
+     "amount": "140.00"
+    },
+    {
+     "low": "70500",
+     "high": "71499.99",
+     "amount": "142.00"
+    },
+    {
+     "low": "71500",
+     "high": "72499.99",
+     "amount": "144.00"
+    },
+    {
+     "low": "72500",
+     "high": "73499.99",
+     "amount": "146.00"
+    },
+    {
+     "low": "73500",
+     "high": "74499.99",
+     "amount": "148.00"
+    },
+    {
+     "low": "74500",
+     "high": "75499.99",
+     "amount": "150.00"
+    },
+    {
+     "low": "75500",
+     "high": "76499.99",
+     "amount": "152.00"
+    },
+    {
+     "low": "76500",
+     "high": "77499.99",
+     "amount": "154.00"
+    },
+    {
+     "low": "77500",
+     "high": "78499.99",
+     "amount": "156.00"
+    },
+    {
+     "low": "78500",
+     "high": "79499.99",
+     "amount": "158.00"
+    },
+    {
+     "low": "79500",
+     "high": "80499.99",
+     "amount": "160.00"
+    },
+    {
+     "low": "80500",
+     "high": "81499.99",
+     "amount": "162.00"
+    },
+    {
+     "low": "81500",
+     "high": "82499.99",
+     "amount": "164.00"
+    },
+    {
+     "low": "82500",
+     "high": "83499.99",
+     "amount": "166.00"
+    },
+    {
+     "low": "83500",
+     "high": "84499.99",
+     "amount": "168.00"
+    },
+    {
+     "low": "84500",
+     "high": "85499.99",
+     "amount": "170.00"
+    },
+    {
+     "low": "85500",
+     "high": "86499.99",
+     "amount": "172.00"
+    },
+    {
+     "low": "86500",
+     "high": "87499.99",
+     "amount": "174.00"
+    },
+    {
+     "low": "87500",
+     "high": "88499.99",
+     "amount": "176.00"
+    },
+    {
+     "low": "88500",
+     "high": "89499.99",
+     "amount": "178.00"
+    },
+    {
+     "low": "89500",
+     "high": "90499.99",
+     "amount": "180.00"
+    },
+    {
+     "low": "90500",
+     "high": "91499.99",
+     "amount": "182.00"
+    },
+    {
+     "low": "91500",
+     "high": "92499.99",
+     "amount": "184.00"
+    },
+    {
+     "low": "92500",
+     "high": "93499.99",
+     "amount": "186.00"
+    },
+    {
+     "low": "93500",
+     "high": "94499.99",
+     "amount": "188.00"
+    },
+    {
+     "low": "94500",
+     "high": "95499.99",
+     "amount": "190.00"
+    },
+    {
+     "low": "95500",
+     "high": "96499.99",
+     "amount": "192.00"
+    },
+    {
+     "low": "96500",
+     "high": "97499.99",
+     "amount": "194.00"
+    },
+    {
+     "low": "97500",
+     "high": "98499.99",
+     "amount": "196.00"
+    },
+    {
+     "low": "98500",
+     "high": "99499.99",
+     "amount": "198.00"
+    },
+    {
+     "low": "99500",
+     "high": "100499.99",
+     "amount": "200.00"
+    },
+    {
+     "low": "100500",
+     "high": "101499.99",
+     "amount": "202.00"
+    },
+    {
+     "low": "101500",
+     "high": "102499.99",
+     "amount": "204.00"
+    },
+    {
+     "low": "102500",
+     "high": "103499.99",
+     "amount": "206.00"
+    },
+    {
+     "low": "103500",
+     "high": "104499.99",
+     "amount": "208.00"
+    },
+    {
+     "low": "104500",
+     "high": "105499.99",
+     "amount": "210.00"
+    },
+    {
+     "low": "105500",
+     "high": "106499.99",
+     "amount": "212.00"
+    },
+    {
+     "low": "106500",
+     "high": "107499.99",
+     "amount": "214.00"
+    },
+    {
+     "low": "107500",
+     "high": "108499.99",
+     "amount": "216.00"
+    },
+    {
+     "low": "108500",
+     "high": "109499.99",
+     "amount": "218.00"
+    },
+    {
+     "low": "109500",
+     "high": "110499.99",
+     "amount": "220.00"
+    },
+    {
+     "low": "110500",
+     "high": "111499.99",
+     "amount": "222.00"
+    },
+    {
+     "low": "111500",
+     "high": "112499.99",
+     "amount": "224.00"
+    },
+    {
+     "low": "112500",
+     "high": "113499.99",
+     "amount": "226.00"
+    },
+    {
+     "low": "113500",
+     "high": "114499.99",
+     "amount": "228.00"
+    },
+    {
+     "low": "114500",
+     "high": "115499.99",
+     "amount": "230.00"
+    },
+    {
+     "low": "115500",
+     "high": "116499.99",
+     "amount": "232.00"
+    },
+    {
+     "low": "116500",
+     "high": "117499.99",
+     "amount": "234.00"
+    },
+    {
+     "low": "117500",
+     "high": "118499.99",
+     "amount": "236.00"
+    },
+    {
+     "low": "118500",
+     "high": "119499.99",
+     "amount": "238.00"
+    },
+    {
+     "low": "119500",
+     "high": "120499.99",
+     "amount": "240.00"
+    },
+    {
+     "low": "120500",
+     "high": "121499.99",
+     "amount": "242.00"
+    },
+    {
+     "low": "121500",
+     "high": "122499.99",
+     "amount": "244.00"
+    },
+    {
+     "low": "122500",
+     "high": "123499.99",
+     "amount": "246.00"
+    },
+    {
+     "low": "123500",
+     "high": "124499.99",
+     "amount": "248.00"
+    },
+    {
+     "low": "124500",
+     "high": "125499.99",
+     "amount": "250.00"
+    },
+    {
+     "low": "125500",
+     "high": "126499.99",
+     "amount": "252.00"
+    },
+    {
+     "low": "126500",
+     "high": "127499.99",
+     "amount": "254.00"
+    },
+    {
+     "low": "127500",
+     "high": "128499.99",
+     "amount": "256.00"
+    },
+    {
+     "low": "128500",
+     "high": "129499.99",
+     "amount": "258.00"
+    },
+    {
+     "low": "129500",
+     "high": "130499.99",
+     "amount": "260.00"
+    },
+    {
+     "low": "130500",
+     "high": "131499.99",
+     "amount": "262.00"
+    },
+    {
+     "low": "131500",
+     "high": "132499.99",
+     "amount": "264.00"
+    },
+    {
+     "low": "132500",
+     "high": "133499.99",
+     "amount": "266.00"
+    },
+    {
+     "low": "133500",
+     "high": "134499.99",
+     "amount": "268.00"
+    },
+    {
+     "low": "134500",
+     "high": "135499.99",
+     "amount": "270.00"
+    },
+    {
+     "low": "135500",
+     "high": "136499.99",
+     "amount": "272.00"
+    },
+    {
+     "low": "136500",
+     "high": "137499.99",
+     "amount": "274.00"
+    },
+    {
+     "low": "137500",
+     "high": "138499.99",
+     "amount": "276.00"
+    },
+    {
+     "low": "138500",
+     "high": "139499.99",
+     "amount": "278.00"
+    },
+    {
+     "low": "139500",
+     "high": "140499.99",
+     "amount": "280.00"
+    },
+    {
+     "low": "140500",
+     "high": "141499.99",
+     "amount": "282.00"
+    },
+    {
+     "low": "141500",
+     "high": "142499.99",
+     "amount": "284.00"
+    },
+    {
+     "low": "142500",
+     "high": "143499.99",
+     "amount": "286.00"
+    },
+    {
+     "low": "143500",
+     "high": "144499.99",
+     "amount": "288.00"
+    },
+    {
+     "low": "144500",
+     "high": "145499.99",
+     "amount": "290.00"
+    },
+    {
+     "low": "145500",
+     "high": "146499.99",
+     "amount": "292.00"
+    },
+    {
+     "low": "146500",
+     "high": "147499.99",
+     "amount": "294.00"
+    },
+    {
+     "low": "147500",
+     "high": "148499.99",
+     "amount": "296.00"
+    },
+    {
+     "low": "148500",
+     "high": "149499.99",
+     "amount": "298.00"
+    },
+    {
+     "low": "149500",
+     "high": "150499.99",
+     "amount": "300.00"
+    },
+    {
+     "low": "150500",
+     "high": "151499.99",
+     "amount": "302.00"
+    },
+    {
+     "low": "151500",
+     "high": "152499.99",
+     "amount": "304.00"
+    },
+    {
+     "low": "152500",
+     "high": "153499.99",
+     "amount": "306.00"
+    },
+    {
+     "low": "153500",
+     "high": "154499.99",
+     "amount": "308.00"
+    },
+    {
+     "low": "154500",
+     "high": "155499.99",
+     "amount": "310.00"
+    },
+    {
+     "low": "155500",
+     "high": "156499.99",
+     "amount": "312.00"
+    },
+    {
+     "low": "156500",
+     "high": "157499.99",
+     "amount": "314.00"
+    },
+    {
+     "low": "157500",
+     "high": "158499.99",
+     "amount": "316.00"
+    },
+    {
+     "low": "158500",
+     "high": "159499.99",
+     "amount": "318.00"
+    },
+    {
+     "low": "159500",
+     "high": "160499.99",
+     "amount": "320.00"
+    },
+    {
+     "low": "160500",
+     "high": "161499.99",
+     "amount": "322.00"
+    },
+    {
+     "low": "161500",
+     "high": "162499.99",
+     "amount": "324.00"
+    },
+    {
+     "low": "162500",
+     "high": "163499.99",
+     "amount": "326.00"
+    },
+    {
+     "low": "163500",
+     "high": "164499.99",
+     "amount": "328.00"
+    },
+    {
+     "low": "164500",
+     "high": "165499.99",
+     "amount": "330.00"
+    },
+    {
+     "low": "165500",
+     "high": "166499.99",
+     "amount": "332.00"
+    },
+    {
+     "low": "166500",
+     "high": "167499.99",
+     "amount": "334.00"
+    },
+    {
+     "low": "167500",
+     "high": "168499.99",
+     "amount": "336.00"
+    },
+    {
+     "low": "168500",
+     "high": "169499.99",
+     "amount": "338.00"
+    },
+    {
+     "low": "169500",
+     "high": "170499.99",
+     "amount": "340.00"
+    },
+    {
+     "low": "170500",
+     "high": "171499.99",
+     "amount": "342.00"
+    },
+    {
+     "low": "171500",
+     "high": "172499.99",
+     "amount": "344.00"
+    },
+    {
+     "low": "172500",
+     "high": "173499.99",
+     "amount": "346.00"
+    },
+    {
+     "low": "173500",
+     "high": "174499.99",
+     "amount": "348.00"
+    },
+    {
+     "low": "174500",
+     "high": "175499.99",
+     "amount": "350.00"
+    },
+    {
+     "low": "175500",
+     "high": "176499.99",
+     "amount": "352.00"
+    },
+    {
+     "low": "176500",
+     "high": "177499.99",
+     "amount": "354.00"
+    },
+    {
+     "low": "177500",
+     "high": "178499.99",
+     "amount": "356.00"
+    },
+    {
+     "low": "178500",
+     "high": "179499.99",
+     "amount": "358.00"
+    },
+    {
+     "low": "179500",
+     "high": "180499.99",
+     "amount": "360.00"
+    },
+    {
+     "low": "180500",
+     "high": "181499.99",
+     "amount": "362.00"
+    },
+    {
+     "low": "181500",
+     "high": "182499.99",
+     "amount": "364.00"
+    },
+    {
+     "low": "182500",
+     "high": "183499.99",
+     "amount": "366.00"
+    },
+    {
+     "low": "183500",
+     "high": "184499.99",
+     "amount": "368.00"
+    },
+    {
+     "low": "184500",
+     "high": "185499.99",
+     "amount": "370.00"
+    },
+    {
+     "low": "185500",
+     "high": "186499.99",
+     "amount": "372.00"
+    },
+    {
+     "low": "186500",
+     "high": "187499.99",
+     "amount": "374.00"
+    },
+    {
+     "low": "187500",
+     "high": "188499.99",
+     "amount": "376.00"
+    },
+    {
+     "low": "188500",
+     "high": "189499.99",
+     "amount": "378.00"
+    },
+    {
+     "low": "189500",
+     "high": "190499.99",
+     "amount": "380.00"
+    },
+    {
+     "low": "190500",
+     "high": "191499.99",
+     "amount": "382.00"
+    },
+    {
+     "low": "191500",
+     "high": "192499.99",
+     "amount": "384.00"
+    },
+    {
+     "low": "192500",
+     "high": "193499.99",
+     "amount": "386.00"
+    },
+    {
+     "low": "193500",
+     "high": "194499.99",
+     "amount": "388.00"
+    },
+    {
+     "low": "194500",
+     "high": "195499.99",
+     "amount": "390.00"
+    },
+    {
+     "low": "195500",
+     "high": "196499.99",
+     "amount": "392.00"
+    },
+    {
+     "low": "196500",
+     "high": "197499.99",
+     "amount": "394.00"
+    },
+    {
+     "low": "197500",
+     "high": "198499.99",
+     "amount": "396.00"
+    },
+    {
+     "low": "198500",
+     "high": "199499.99",
+     "amount": "398.00"
+    },
+    {
+     "low": "199500",
+     "high": "200499.99",
+     "amount": "400.00"
+    },
+    {
+     "low": "200500",
+     "high": "201499.99",
+     "amount": "402.00"
+    },
+    {
+     "low": "201500",
+     "high": "202499.99",
+     "amount": "404.00"
+    },
+    {
+     "low": "202500",
+     "high": "203499.99",
+     "amount": "406.00"
+    },
+    {
+     "low": "203500",
+     "high": "204499.99",
+     "amount": "408.00"
+    },
+    {
+     "low": "204500",
+     "high": "205499.99",
+     "amount": "410.00"
+    },
+    {
+     "low": "205500",
+     "high": "206499.99",
+     "amount": "412.00"
+    },
+    {
+     "low": "206500",
+     "high": "207499.99",
+     "amount": "414.00"
+    },
+    {
+     "low": "207500",
+     "high": "208499.99",
+     "amount": "416.00"
+    },
+    {
+     "low": "208500",
+     "high": "209499.99",
+     "amount": "418.00"
+    },
+    {
+     "low": "209500",
+     "high": "210499.99",
+     "amount": "420.00"
+    },
+    {
+     "low": "210500",
+     "high": "211499.99",
+     "amount": "422.00"
+    },
+    {
+     "low": "211500",
+     "high": "212499.99",
+     "amount": "424.00"
+    },
+    {
+     "low": "212500",
+     "high": "213499.99",
+     "amount": "426.00"
+    },
+    {
+     "low": "213500",
+     "high": "214499.99",
+     "amount": "428.00"
+    },
+    {
+     "low": "214500",
+     "high": "215499.99",
+     "amount": "430.00"
+    },
+    {
+     "low": "215500",
+     "high": "216499.99",
+     "amount": "432.00"
+    },
+    {
+     "low": "216500",
+     "high": "217499.99",
+     "amount": "434.00"
+    },
+    {
+     "low": "217500",
+     "high": "218499.99",
+     "amount": "436.00"
+    },
+    {
+     "low": "218500",
+     "high": "219499.99",
+     "amount": "438.00"
+    },
+    {
+     "low": "219500",
+     "high": "220499.99",
+     "amount": "440.00"
+    },
+    {
+     "low": "220500",
+     "high": "221499.99",
+     "amount": "442.00"
+    },
+    {
+     "low": "221500",
+     "high": "222499.99",
+     "amount": "444.00"
+    },
+    {
+     "low": "222500",
+     "high": "223499.99",
+     "amount": "446.00"
+    },
+    {
+     "low": "223500",
+     "high": "224499.99",
+     "amount": "448.00"
+    },
+    {
+     "low": "224500",
+     "high": "225499.99",
+     "amount": "450.00"
+    },
+    {
+     "low": "225500",
+     "high": "226499.99",
+     "amount": "452.00"
+    },
+    {
+     "low": "226500",
+     "high": "227499.99",
+     "amount": "454.00"
+    },
+    {
+     "low": "227500",
+     "high": "228499.99",
+     "amount": "456.00"
+    },
+    {
+     "low": "228500",
+     "high": "229499.99",
+     "amount": "458.00"
+    },
+    {
+     "low": "229500",
+     "high": "230499.99",
+     "amount": "460.00"
+    },
+    {
+     "low": "230500",
+     "high": "231499.99",
+     "amount": "462.00"
+    },
+    {
+     "low": "231500",
+     "high": "232499.99",
+     "amount": "464.00"
+    },
+    {
+     "low": "232500",
+     "high": "233499.99",
+     "amount": "466.00"
+    },
+    {
+     "low": "233500",
+     "high": "234499.99",
+     "amount": "468.00"
+    },
+    {
+     "low": "234500",
+     "high": "235499.99",
+     "amount": "470.00"
+    },
+    {
+     "low": "235500",
+     "high": "236499.99",
+     "amount": "472.00"
+    },
+    {
+     "low": "236500",
+     "high": "237499.99",
+     "amount": "474.00"
+    },
+    {
+     "low": "237500",
+     "high": "238499.99",
+     "amount": "476.00"
+    },
+    {
+     "low": "238500",
+     "high": "239499.99",
+     "amount": "478.00"
+    },
+    {
+     "low": "239500",
+     "high": "240499.99",
+     "amount": "480.00"
+    },
+    {
+     "low": "240500",
+     "high": "241499.99",
+     "amount": "482.00"
+    },
+    {
+     "low": "241500",
+     "high": "242499.99",
+     "amount": "484.00"
+    },
+    {
+     "low": "242500",
+     "high": "243499.99",
+     "amount": "486.00"
+    },
+    {
+     "low": "243500",
+     "high": "244499.99",
+     "amount": "488.00"
+    },
+    {
+     "low": "244500",
+     "high": "245499.99",
+     "amount": "490.00"
+    },
+    {
+     "low": "245500",
+     "high": "246499.99",
+     "amount": "492.00"
+    },
+    {
+     "low": "246500",
+     "high": "247499.99",
+     "amount": "494.00"
+    },
+    {
+     "low": "247500",
+     "high": "248499.99",
+     "amount": "496.00"
+    },
+    {
+     "low": "248500",
+     "high": "249499.99",
+     "amount": "498.00"
+    },
+    {
+     "low": "249500",
+     "high": "250499.99",
+     "amount": "500.00"
+    },
+    {
+     "low": "250500",
+     "high": "251499.99",
+     "amount": "502.00"
+    },
+    {
+     "low": "251500",
+     "high": "252499.99",
+     "amount": "504.00"
+    },
+    {
+     "low": "252500",
+     "high": "253499.99",
+     "amount": "506.00"
+    },
+    {
+     "low": "253500",
+     "high": "254499.99",
+     "amount": "508.00"
+    },
+    {
+     "low": "254500",
+     "high": "255499.99",
+     "amount": "510.00"
+    },
+    {
+     "low": "255500",
+     "high": "256499.99",
+     "amount": "512.00"
+    },
+    {
+     "low": "256500",
+     "high": "257499.99",
+     "amount": "514.00"
+    },
+    {
+     "low": "257500",
+     "high": "258499.99",
+     "amount": "516.00"
+    },
+    {
+     "low": "258500",
+     "high": "259499.99",
+     "amount": "518.00"
+    },
+    {
+     "low": "259500",
+     "high": "260499.99",
+     "amount": "520.00"
+    },
+    {
+     "low": "260500",
+     "high": "261499.99",
+     "amount": "522.00"
+    },
+    {
+     "low": "261500",
+     "high": "262499.99",
+     "amount": "524.00"
+    },
+    {
+     "low": "262500",
+     "high": "263499.99",
+     "amount": "526.00"
+    },
+    {
+     "low": "263500",
+     "high": "264499.99",
+     "amount": "528.00"
+    },
+    {
+     "low": "264500",
+     "high": "265499.99",
+     "amount": "530.00"
+    },
+    {
+     "low": "265500",
+     "high": "266499.99",
+     "amount": "532.00"
+    },
+    {
+     "low": "266500",
+     "high": "267499.99",
+     "amount": "534.00"
+    },
+    {
+     "low": "267500",
+     "high": "268499.99",
+     "amount": "536.00"
+    },
+    {
+     "low": "268500",
+     "high": "269499.99",
+     "amount": "538.00"
+    },
+    {
+     "low": "269500",
+     "high": "270499.99",
+     "amount": "540.00"
+    },
+    {
+     "low": "270500",
+     "high": "271499.99",
+     "amount": "542.00"
+    },
+    {
+     "low": "271500",
+     "high": "272499.99",
+     "amount": "544.00"
+    },
+    {
+     "low": "272500",
+     "high": "273499.99",
+     "amount": "546.00"
+    },
+    {
+     "low": "273500",
+     "high": "274499.99",
+     "amount": "548.00"
+    },
+    {
+     "low": "274500",
+     "high": "275499.99",
+     "amount": "550.00"
+    },
+    {
+     "low": "275500",
+     "high": "276499.99",
+     "amount": "552.00"
+    },
+    {
+     "low": "276500",
+     "high": "277499.99",
+     "amount": "554.00"
+    },
+    {
+     "low": "277500",
+     "high": "278499.99",
+     "amount": "556.00"
+    },
+    {
+     "low": "278500",
+     "high": "279499.99",
+     "amount": "558.00"
+    },
+    {
+     "low": "279500",
+     "high": "280499.99",
+     "amount": "560.00"
+    },
+    {
+     "low": "280500",
+     "high": "281499.99",
+     "amount": "562.00"
+    },
+    {
+     "low": "281500",
+     "high": "282499.99",
+     "amount": "564.00"
+    },
+    {
+     "low": "282500",
+     "high": "283499.99",
+     "amount": "566.00"
+    },
+    {
+     "low": "283500",
+     "high": "284499.99",
+     "amount": "568.00"
+    },
+    {
+     "low": "284500",
+     "high": "285499.99",
+     "amount": "570.00"
+    },
+    {
+     "low": "285500",
+     "high": "286499.99",
+     "amount": "572.00"
+    },
+    {
+     "low": "286500",
+     "high": "287499.99",
+     "amount": "574.00"
+    },
+    {
+     "low": "287500",
+     "high": "288499.99",
+     "amount": "576.00"
+    },
+    {
+     "low": "288500",
+     "high": "289499.99",
+     "amount": "578.00"
+    },
+    {
+     "low": "289500",
+     "high": "290499.99",
+     "amount": "580.00"
+    },
+    {
+     "low": "290500",
+     "high": "291499.99",
+     "amount": "582.00"
+    },
+    {
+     "low": "291500",
+     "high": "292499.99",
+     "amount": "584.00"
+    },
+    {
+     "low": "292500",
+     "high": "293499.99",
+     "amount": "586.00"
+    },
+    {
+     "low": "293500",
+     "high": "294499.99",
+     "amount": "588.00"
+    },
+    {
+     "low": "294500",
+     "high": "295499.99",
+     "amount": "590.00"
+    },
+    {
+     "low": "295500",
+     "high": "296499.99",
+     "amount": "592.00"
+    },
+    {
+     "low": "296500",
+     "high": "297499.99",
+     "amount": "594.00"
+    },
+    {
+     "low": "297500",
+     "high": "298499.99",
+     "amount": "596.00"
+    },
+    {
+     "low": "298500",
+     "high": "299499.99",
+     "amount": "598.00"
+    },
+    {
+     "low": "299500",
+     "high": "300499.99",
+     "amount": "600.00"
+    },
+    {
+     "low": "300500",
+     "high": "301499.99",
+     "amount": "602.00"
+    },
+    {
+     "low": "301500",
+     "high": "302499.99",
+     "amount": "604.00"
+    },
+    {
+     "low": "302500",
+     "high": "303499.99",
+     "amount": "606.00"
+    },
+    {
+     "low": "303500",
+     "high": "304499.99",
+     "amount": "608.00"
+    },
+    {
+     "low": "304500",
+     "high": "305499.99",
+     "amount": "610.00"
+    },
+    {
+     "low": "305500",
+     "high": "306499.99",
+     "amount": "612.00"
+    },
+    {
+     "low": "306500",
+     "high": "307499.99",
+     "amount": "614.00"
+    },
+    {
+     "low": "307500",
+     "high": "308499.99",
+     "amount": "616.00"
+    },
+    {
+     "low": "308500",
+     "high": "309499.99",
+     "amount": "618.00"
+    },
+    {
+     "low": "309500",
+     "high": "310499.99",
+     "amount": "620.00"
+    },
+    {
+     "low": "310500",
+     "high": "311499.99",
+     "amount": "622.00"
+    },
+    {
+     "low": "311500",
+     "high": "312499.99",
+     "amount": "624.00"
+    },
+    {
+     "low": "312500",
+     "high": "313499.99",
+     "amount": "626.00"
+    },
+    {
+     "low": "313500",
+     "high": "314499.99",
+     "amount": "628.00"
+    },
+    {
+     "low": "314500",
+     "high": "315499.99",
+     "amount": "630.00"
+    },
+    {
+     "low": "315500",
+     "high": "316499.99",
+     "amount": "632.00"
+    },
+    {
+     "low": "316500",
+     "high": "317499.99",
+     "amount": "634.00"
+    },
+    {
+     "low": "317500",
+     "high": "318499.99",
+     "amount": "636.00"
+    },
+    {
+     "low": "318500",
+     "high": "319499.99",
+     "amount": "638.00"
+    },
+    {
+     "low": "319500",
+     "high": "320499.99",
+     "amount": "640.00"
+    },
+    {
+     "low": "320500",
+     "high": "321499.99",
+     "amount": "642.00"
+    },
+    {
+     "low": "321500",
+     "high": "322499.99",
+     "amount": "644.00"
+    },
+    {
+     "low": "322500",
+     "high": "323499.99",
+     "amount": "646.00"
+    },
+    {
+     "low": "323500",
+     "high": "324499.99",
+     "amount": "648.00"
+    },
+    {
+     "low": "324500",
+     "high": "325499.99",
+     "amount": "650.00"
+    },
+    {
+     "low": "325500",
+     "high": "326499.99",
+     "amount": "652.00"
+    },
+    {
+     "low": "326500",
+     "high": "327499.99",
+     "amount": "654.00"
+    },
+    {
+     "low": "327500",
+     "high": "328499.99",
+     "amount": "656.00"
+    },
+    {
+     "low": "328500",
+     "high": "329499.99",
+     "amount": "658.00"
+    },
+    {
+     "low": "329500",
+     "high": "330499.99",
+     "amount": "660.00"
+    },
+    {
+     "low": "330500",
+     "high": "331499.99",
+     "amount": "662.00"
+    },
+    {
+     "low": "331500",
+     "high": "332499.99",
+     "amount": "664.00"
+    },
+    {
+     "low": "332500",
+     "high": "333499.99",
+     "amount": "666.00"
+    },
+    {
+     "low": "333500",
+     "high": "334499.99",
+     "amount": "668.00"
+    },
+    {
+     "low": "334500",
+     "high": "335499.99",
+     "amount": "670.00"
+    },
+    {
+     "low": "335500",
+     "high": "336499.99",
+     "amount": "672.00"
+    },
+    {
+     "low": "336500",
+     "high": "337499.99",
+     "amount": "674.00"
+    },
+    {
+     "low": "337500",
+     "high": "338499.99",
+     "amount": "676.00"
+    },
+    {
+     "low": "338500",
+     "high": "339499.99",
+     "amount": "678.00"
+    },
+    {
+     "low": "339500",
+     "high": "340499.99",
+     "amount": "680.00"
+    },
+    {
+     "low": "340500",
+     "high": "341499.99",
+     "amount": "682.00"
+    },
+    {
+     "low": "341500",
+     "high": "342499.99",
+     "amount": "684.00"
+    },
+    {
+     "low": "342500",
+     "high": "343499.99",
+     "amount": "686.00"
+    },
+    {
+     "low": "343500",
+     "high": "344499.99",
+     "amount": "688.00"
+    },
+    {
+     "low": "344500",
+     "high": "345499.99",
+     "amount": "690.00"
+    },
+    {
+     "low": "345500",
+     "high": "346499.99",
+     "amount": "692.00"
+    },
+    {
+     "low": "346500",
+     "high": "347499.99",
+     "amount": "694.00"
+    },
+    {
+     "low": "347500",
+     "high": "348499.99",
+     "amount": "696.00"
+    },
+    {
+     "low": "348500",
+     "high": "349499.99",
+     "amount": "698.00"
+    },
+    {
+     "low": "349500",
+     "high": "350499.99",
+     "amount": "700.00"
+    },
+    {
+     "low": "350500",
+     "high": "351499.99",
+     "amount": "702.00"
+    },
+    {
+     "low": "351500",
+     "high": "352499.99",
+     "amount": "704.00"
+    },
+    {
+     "low": "352500",
+     "high": "353499.99",
+     "amount": "706.00"
+    },
+    {
+     "low": "353500",
+     "high": "354499.99",
+     "amount": "708.00"
+    },
+    {
+     "low": "354500",
+     "high": "355499.99",
+     "amount": "710.00"
+    },
+    {
+     "low": "355500",
+     "high": "356499.99",
+     "amount": "712.00"
+    },
+    {
+     "low": "356500",
+     "high": "357499.99",
+     "amount": "714.00"
+    },
+    {
+     "low": "357500",
+     "high": "358499.99",
+     "amount": "716.00"
+    },
+    {
+     "low": "358500",
+     "high": "359499.99",
+     "amount": "718.00"
+    },
+    {
+     "low": "359500",
+     "high": "360499.99",
+     "amount": "720.00"
+    },
+    {
+     "low": "360500",
+     "high": "361499.99",
+     "amount": "722.00"
+    },
+    {
+     "low": "361500",
+     "high": "362499.99",
+     "amount": "724.00"
+    },
+    {
+     "low": "362500",
+     "high": "363499.99",
+     "amount": "726.00"
+    },
+    {
+     "low": "363500",
+     "high": "364499.99",
+     "amount": "728.00"
+    },
+    {
+     "low": "364500",
+     "high": "365499.99",
+     "amount": "730.00"
+    },
+    {
+     "low": "365500",
+     "high": "366499.99",
+     "amount": "732.00"
+    },
+    {
+     "low": "366500",
+     "high": "367499.99",
+     "amount": "734.00"
+    },
+    {
+     "low": "367500",
+     "high": "368499.99",
+     "amount": "736.00"
+    },
+    {
+     "low": "368500",
+     "high": "369499.99",
+     "amount": "738.00"
+    },
+    {
+     "low": "369500",
+     "high": "370499.99",
+     "amount": "740.00"
+    },
+    {
+     "low": "370500",
+     "high": "371499.99",
+     "amount": "742.00"
+    },
+    {
+     "low": "371500",
+     "high": "372499.99",
+     "amount": "744.00"
+    },
+    {
+     "low": "372500",
+     "high": "373499.99",
+     "amount": "746.00"
+    },
+    {
+     "low": "373500",
+     "high": "374499.99",
+     "amount": "748.00"
+    },
+    {
+     "low": "374500",
+     "high": "375499.99",
+     "amount": "750.00"
+    },
+    {
+     "low": "375500",
+     "high": "376499.99",
+     "amount": "752.00"
+    },
+    {
+     "low": "376500",
+     "high": "377499.99",
+     "amount": "754.00"
+    },
+    {
+     "low": "377500",
+     "high": "378499.99",
+     "amount": "756.00"
+    },
+    {
+     "low": "378500",
+     "high": "379499.99",
+     "amount": "758.00"
+    },
+    {
+     "low": "379500",
+     "high": "380499.99",
+     "amount": "760.00"
+    },
+    {
+     "low": "380500",
+     "high": "381499.99",
+     "amount": "762.00"
+    },
+    {
+     "low": "381500",
+     "high": "382499.99",
+     "amount": "764.00"
+    },
+    {
+     "low": "382500",
+     "high": "383499.99",
+     "amount": "766.00"
+    },
+    {
+     "low": "383500",
+     "high": "384499.99",
+     "amount": "768.00"
+    },
+    {
+     "low": "384500",
+     "high": "385499.99",
+     "amount": "770.00"
+    },
+    {
+     "low": "385500",
+     "high": "386499.99",
+     "amount": "772.00"
+    },
+    {
+     "low": "386500",
+     "high": "387499.99",
+     "amount": "774.00"
+    },
+    {
+     "low": "387500",
+     "high": "388499.99",
+     "amount": "776.00"
+    },
+    {
+     "low": "388500",
+     "high": "389499.99",
+     "amount": "778.00"
+    },
+    {
+     "low": "389500",
+     "high": "390499.99",
+     "amount": "780.00"
+    },
+    {
+     "low": "390500",
+     "high": "391499.99",
+     "amount": "782.00"
+    },
+    {
+     "low": "391500",
+     "high": "392499.99",
+     "amount": "784.00"
+    },
+    {
+     "low": "392500",
+     "high": "393499.99",
+     "amount": "786.00"
+    },
+    {
+     "low": "393500",
+     "high": "394499.99",
+     "amount": "788.00"
+    },
+    {
+     "low": "394500",
+     "high": "395499.99",
+     "amount": "790.00"
+    },
+    {
+     "low": "395500",
+     "high": "396499.99",
+     "amount": "792.00"
+    },
+    {
+     "low": "396500",
+     "high": "397499.99",
+     "amount": "794.00"
+    },
+    {
+     "low": "397500",
+     "high": "398499.99",
+     "amount": "796.00"
+    },
+    {
+     "low": "398500",
+     "high": "399499.99",
+     "amount": "798.00"
+    },
+    {
+     "low": "399500",
+     "high": "400499.99",
+     "amount": "800.00"
+    },
+    {
+     "low": "400500",
+     "high": "401499.99",
+     "amount": "802.00"
+    },
+    {
+     "low": "401500",
+     "high": "402499.99",
+     "amount": "804.00"
+    },
+    {
+     "low": "402500",
+     "high": "403499.99",
+     "amount": "806.00"
+    },
+    {
+     "low": "403500",
+     "high": "404499.99",
+     "amount": "808.00"
+    },
+    {
+     "low": "404500",
+     "high": "405499.99",
+     "amount": "810.00"
+    },
+    {
+     "low": "405500",
+     "high": "406499.99",
+     "amount": "812.00"
+    },
+    {
+     "low": "406500",
+     "high": "407499.99",
+     "amount": "814.00"
+    },
+    {
+     "low": "407500",
+     "high": "408499.99",
+     "amount": "816.00"
+    },
+    {
+     "low": "408500",
+     "high": "409499.99",
+     "amount": "818.00"
+    },
+    {
+     "low": "409500",
+     "high": "410499.99",
+     "amount": "820.00"
+    },
+    {
+     "low": "410500",
+     "high": "411499.99",
+     "amount": "822.00"
+    },
+    {
+     "low": "411500",
+     "high": "412499.99",
+     "amount": "824.00"
+    },
+    {
+     "low": "412500",
+     "high": "413499.99",
+     "amount": "826.00"
+    },
+    {
+     "low": "413500",
+     "high": "414499.99",
+     "amount": "828.00"
+    },
+    {
+     "low": "414500",
+     "high": "415499.99",
+     "amount": "830.00"
+    },
+    {
+     "low": "415500",
+     "high": "416499.99",
+     "amount": "832.00"
+    },
+    {
+     "low": "416500",
+     "high": "417499.99",
+     "amount": "834.00"
+    },
+    {
+     "low": "417500",
+     "high": "418499.99",
+     "amount": "836.00"
+    },
+    {
+     "low": "418500",
+     "high": "419499.99",
+     "amount": "838.00"
+    },
+    {
+     "low": "419500",
+     "high": "420499.99",
+     "amount": "840.00"
+    },
+    {
+     "low": "420500",
+     "high": "421499.99",
+     "amount": "842.00"
+    },
+    {
+     "low": "421500",
+     "high": "422499.99",
+     "amount": "844.00"
+    },
+    {
+     "low": "422500",
+     "high": "423499.99",
+     "amount": "846.00"
+    },
+    {
+     "low": "423500",
+     "high": "424499.99",
+     "amount": "848.00"
+    },
+    {
+     "low": "424500",
+     "high": "425499.99",
+     "amount": "850.00"
+    },
+    {
+     "low": "425500",
+     "high": "426499.99",
+     "amount": "852.00"
+    },
+    {
+     "low": "426500",
+     "high": "427499.99",
+     "amount": "854.00"
+    },
+    {
+     "low": "427500",
+     "high": "428499.99",
+     "amount": "856.00"
+    },
+    {
+     "low": "428500",
+     "high": "429499.99",
+     "amount": "858.00"
+    },
+    {
+     "low": "429500",
+     "high": "430499.99",
+     "amount": "860.00"
+    },
+    {
+     "low": "430500",
+     "high": "431499.99",
+     "amount": "862.00"
+    },
+    {
+     "low": "431500",
+     "high": "432499.99",
+     "amount": "864.00"
+    },
+    {
+     "low": "432500",
+     "high": "433499.99",
+     "amount": "866.00"
+    },
+    {
+     "low": "433500",
+     "high": "434499.99",
+     "amount": "868.00"
+    },
+    {
+     "low": "434500",
+     "high": "435499.99",
+     "amount": "870.00"
+    },
+    {
+     "low": "435500",
+     "high": "436499.99",
+     "amount": "872.00"
+    },
+    {
+     "low": "436500",
+     "high": "437499.99",
+     "amount": "874.00"
+    },
+    {
+     "low": "437500",
+     "high": "438499.99",
+     "amount": "876.00"
+    },
+    {
+     "low": "438500",
+     "high": "439499.99",
+     "amount": "878.00"
+    },
+    {
+     "low": "439500",
+     "high": "440499.99",
+     "amount": "880.00"
+    },
+    {
+     "low": "440500",
+     "high": "441499.99",
+     "amount": "882.00"
+    },
+    {
+     "low": "441500",
+     "high": "442499.99",
+     "amount": "884.00"
+    },
+    {
+     "low": "442500",
+     "high": "443499.99",
+     "amount": "886.00"
+    },
+    {
+     "low": "443500",
+     "high": "444499.99",
+     "amount": "888.00"
+    },
+    {
+     "low": "444500",
+     "high": "445499.99",
+     "amount": "890.00"
+    },
+    {
+     "low": "445500",
+     "high": "446499.99",
+     "amount": "892.00"
+    },
+    {
+     "low": "446500",
+     "high": "447499.99",
+     "amount": "894.00"
+    },
+    {
+     "low": "447500",
+     "high": "448499.99",
+     "amount": "896.00"
+    },
+    {
+     "low": "448500",
+     "high": "449499.99",
+     "amount": "898.00"
+    },
+    {
+     "low": "449500",
+     "high": "450499.99",
+     "amount": "900.00"
+    },
+    {
+     "low": "450500",
+     "high": "451499.99",
+     "amount": "902.00"
+    },
+    {
+     "low": "451500",
+     "high": "452499.99",
+     "amount": "904.00"
+    },
+    {
+     "low": "452500",
+     "high": "453499.99",
+     "amount": "906.00"
+    },
+    {
+     "low": "453500",
+     "high": "454499.99",
+     "amount": "908.00"
+    },
+    {
+     "low": "454500",
+     "high": "455499.99",
+     "amount": "910.00"
+    },
+    {
+     "low": "455500",
+     "high": "456499.99",
+     "amount": "912.00"
+    },
+    {
+     "low": "456500",
+     "high": "457499.99",
+     "amount": "914.00"
+    },
+    {
+     "low": "457500",
+     "high": "458499.99",
+     "amount": "916.00"
+    },
+    {
+     "low": "458500",
+     "high": "459499.99",
+     "amount": "918.00"
+    },
+    {
+     "low": "459500",
+     "high": "460499.99",
+     "amount": "920.00"
+    },
+    {
+     "low": "460500",
+     "high": "461499.99",
+     "amount": "922.00"
+    },
+    {
+     "low": "461500",
+     "high": "462499.99",
+     "amount": "924.00"
+    },
+    {
+     "low": "462500",
+     "high": "463499.99",
+     "amount": "926.00"
+    },
+    {
+     "low": "463500",
+     "high": "464499.99",
+     "amount": "928.00"
+    },
+    {
+     "low": "464500",
+     "high": "465499.99",
+     "amount": "930.00"
+    },
+    {
+     "low": "465500",
+     "high": "466499.99",
+     "amount": "932.00"
+    },
+    {
+     "low": "466500",
+     "high": "467499.99",
+     "amount": "934.00"
+    },
+    {
+     "low": "467500",
+     "high": "468499.99",
+     "amount": "936.00"
+    },
+    {
+     "low": "468500",
+     "high": "469499.99",
+     "amount": "938.00"
+    },
+    {
+     "low": "469500",
+     "high": "470499.99",
+     "amount": "940.00"
+    },
+    {
+     "low": "470500",
+     "high": "471499.99",
+     "amount": "942.00"
+    },
+    {
+     "low": "471500",
+     "high": "472499.99",
+     "amount": "944.00"
+    },
+    {
+     "low": "472500",
+     "high": "473499.99",
+     "amount": "946.00"
+    },
+    {
+     "low": "473500",
+     "high": "474499.99",
+     "amount": "948.00"
+    },
+    {
+     "low": "474500",
+     "high": "475499.99",
+     "amount": "950.00"
+    },
+    {
+     "low": "475500",
+     "high": "476499.99",
+     "amount": "952.00"
+    },
+    {
+     "low": "476500",
+     "high": "477499.99",
+     "amount": "954.00"
+    },
+    {
+     "low": "477500",
+     "high": "478499.99",
+     "amount": "956.00"
+    },
+    {
+     "low": "478500",
+     "high": "479499.99",
+     "amount": "958.00"
+    },
+    {
+     "low": "479500",
+     "high": "480499.99",
+     "amount": "960.00"
+    },
+    {
+     "low": "480500",
+     "high": "481499.99",
+     "amount": "962.00"
+    },
+    {
+     "low": "481500",
+     "high": "482499.99",
+     "amount": "964.00"
+    },
+    {
+     "low": "482500",
+     "high": "483499.99",
+     "amount": "966.00"
+    },
+    {
+     "low": "483500",
+     "high": "484499.99",
+     "amount": "968.00"
+    },
+    {
+     "low": "484500",
+     "high": "485499.99",
+     "amount": "970.00"
+    },
+    {
+     "low": "485500",
+     "high": "486499.99",
+     "amount": "972.00"
+    },
+    {
+     "low": "486500",
+     "high": "487499.99",
+     "amount": "974.00"
+    },
+    {
+     "low": "487500",
+     "high": "488499.99",
+     "amount": "976.00"
+    },
+    {
+     "low": "488500",
+     "high": "489499.99",
+     "amount": "978.00"
+    },
+    {
+     "low": "489500",
+     "high": "490499.99",
+     "amount": "980.00"
+    },
+    {
+     "low": "490500",
+     "high": "491499.99",
+     "amount": "982.00"
+    },
+    {
+     "low": "491500",
+     "high": "492499.99",
+     "amount": "984.00"
+    },
+    {
+     "low": "492500",
+     "high": "493499.99",
+     "amount": "986.00"
+    },
+    {
+     "low": "493500",
+     "high": "494499.99",
+     "amount": "988.00"
+    },
+    {
+     "low": "494500",
+     "high": "495499.99",
+     "amount": "990.00"
+    },
+    {
+     "low": "495500",
+     "high": "496499.99",
+     "amount": "992.00"
+    },
+    {
+     "low": "496500",
+     "high": "497499.99",
+     "amount": "994.00"
+    },
+    {
+     "low": "497500",
+     "high": "498499.99",
+     "amount": "996.00"
+    },
+    {
+     "low": "498500",
+     "high": "499499.99",
+     "amount": "998.00"
+    }
+   ],
+   "when": [
+    "new_plate"
+   ],
+   "source": "rs_47_463",
+   "unverified": "plate_value"
+  },
+  {
+   "key": "plate_transfer",
+   "name": "License transfer fee",
+   "kind": "flat",
+   "amount": "3.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "omv_fees",
+   "unverified": "plate_transfer_difference"
+  }
+ ]
+}

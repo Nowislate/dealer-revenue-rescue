@@ -1,0 +1,163 @@
+{
+ "state": "WI",
+ "name": "Wisconsin",
+ "good_from": "2025-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "products"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5",
+ "state_rate_source": "wi_dor_rates",
+ "local_rates": "county",
+ "local_rates_file": "wi_local_rates.json",
+ "sources": [
+  {
+   "key": "wi_dor_rates",
+   "title": "Wisconsin Department of Revenue, Sales and Use Tax Rates: state tax rate 5%; county tax 0.5% in seventy counties, Milwaukee County 0.9% and the City of Milwaukee 2% from January 1, 2024; a retailer collects county and city tax when it \"Sells a motor vehicle ... that will be customarily kept in a county that adopted the county tax or a city that adopted a city tax\"",
+   "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wi_pub202",
+   "title": "Wisconsin Publication 202, Sales and Use Tax Information for Motor Vehicle Sales, Leases, and Repairs: \"If the sale of a motor vehicle and the trade-in are one transaction, the sales price ... does not include the amount allowed for the trade-in\"; the sales price includes dealer \"service fees\" and \"charges for extended warranties or service contracts\"; dealer fees for electronic title applications are not taxed; \"The amount of a manufacturer's rebate applied against the sales price of a vehicle does not reduce the\" sales price",
+   "url": "https://www.revenue.wi.gov/DOR%20Publications/pb202.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wisdot_fees",
+   "title": "WisDOT, DMV fees: \"Title - Original or transfer of title $214.50\"; Security interest (lien) new listing $10; \"All license plates are subject to a $6 per plate issuance fee\"; hybrid ($75) and electric ($175) vehicle surcharges",
+   "url": "https://wisconsindot.gov/pages/dmv/vehicles/title-plates/dmv-fees.aspx",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wisdot_chart",
+   "title": "WisDOT, Fee schedule: \"Automobile = $85\" (annual); wheel tax \"based on where the vehicle is customarily kept\"",
+   "url": "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/fee-chart.aspx",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "wisdot_wheel",
+   "title": "WisDOT, Municipal or county vehicle registration fee (wheel tax): WisDOT \"collects the wheel tax at the time of first registration and at each registration renewal\" for vehicles kept in the jurisdiction (automobiles, and trucks 8,000 lbs. or less); counties: Crawford $20, Dane $40, Dunn $20, Eau Claire $30, Green $25, Iowa $25, Langlade $15, Marathon $25, Milwaukee $30, Pierce $35, Portage $30, Richland $20, St. Croix $20, Vernon $25; plus a list of cities, villages and towns with their own wheel tax",
+   "url": "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/wheeltax.aspx",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "milwaukee": "Milwaukee County has no built-in rate: the county tax is 0.9% and City of Milwaukee residents add 2%. Type the buyer's rate. The City of Milwaukee also reaches into Washington and Waukesha counties; a buyer there owes the 2% city tax on top of the built-in county rate.",
+  "wheel_tax": "A city, village or town can add its own wheel tax on top of the county's, based on where the vehicle is kept (WisDOT list, for example Milwaukee city $41, Madison $40, Eau Claire city $50, Green Bay $25). Only the county wheel tax is built in. Add the municipal wheel tax for the buyer's municipality.",
+  "ev_surcharge": "Hybrid ($75) and electric ($175) vehicles owe a yearly surcharge (WisDOT). The deal does not say the fuel type yet.",
+  "two_plates": "The plate issuance fee is $6 per plate. The built-in $12 is two plates for an automobile.",
+  "plate_transfer": "No Wisconsin plate transfer fee is built in yet. Type it on a deal where the buyer transfers plates."
+ },
+ "nuances": [
+  "milwaukee",
+  "wheel_tax",
+  "ev_surcharge",
+  "plate_transfer"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee (original or transfer)",
+   "kind": "flat",
+   "source": "wisdot_fees",
+   "amount": "214.50"
+  },
+  {
+   "key": "lien",
+   "name": "Security interest (lien) new listing",
+   "kind": "flat",
+   "source": "wisdot_fees",
+   "when": [
+    "financed"
+   ],
+   "amount": "10.00"
+  },
+  {
+   "key": "registration",
+   "name": "Automobile registration, one year",
+   "kind": "flat",
+   "source": "wisdot_chart",
+   "when": [
+    "new_plate"
+   ],
+   "amount": "85.00"
+  },
+  {
+   "key": "plate",
+   "name": "Plate issuance fee",
+   "kind": "flat",
+   "source": "wisdot_fees",
+   "when": [
+    "new_plate"
+   ],
+   "amount": "12.00",
+   "unverified": "two_plates"
+  },
+  {
+   "key": "county_wheel_tax",
+   "name": "County wheel tax, one year",
+   "kind": "flat",
+   "amount": "0",
+   "when": [
+    "new_plate"
+   ],
+   "source": "wisdot_wheel",
+   "unverified": "wheel_tax",
+   "by_county": {
+    "Crawford": {
+     "amount": "20.00"
+    },
+    "Dane": {
+     "amount": "40.00"
+    },
+    "Dunn": {
+     "amount": "20.00"
+    },
+    "Eau Claire": {
+     "amount": "30.00"
+    },
+    "Green": {
+     "amount": "25.00"
+    },
+    "Iowa": {
+     "amount": "25.00"
+    },
+    "Langlade": {
+     "amount": "15.00"
+    },
+    "Marathon": {
+     "amount": "25.00"
+    },
+    "Milwaukee": {
+     "amount": "30.00"
+    },
+    "Pierce": {
+     "amount": "35.00"
+    },
+    "Portage": {
+     "amount": "30.00"
+    },
+    "Richland": {
+     "amount": "20.00"
+    },
+    "St. Croix": {
+     "amount": "20.00"
+    },
+    "Vernon": {
+     "amount": "25.00"
+    }
+   }
+  }
+ ]
+}

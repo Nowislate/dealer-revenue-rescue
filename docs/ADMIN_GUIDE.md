@@ -2,7 +2,7 @@
 
 Print your deal paperwork when the DMS, CRM or internet is down.
 
-Current as of November 24, 2026 (version 1.2.0). This one guide replaces
+Current as of November 30, 2026 (version 1.3.0). This one guide replaces
 the earlier versioned guides (`ADMIN_GUIDE-native-safety-v1*.md` and
 `ADMIN_GUIDE-native-form-images-v1*.md`); git history keeps them.
 
@@ -70,7 +70,9 @@ Step 0.6 picks the store's tax and tag rules (decision 22). Florida's
 rules are built in and cannot be edited. A store in another US state
 answers the rule sheet: what tax the state charges on a vehicle sale,
 whose address picks the local rate, any limit on the local tax or on the
-whole tax, the trade-in credit (full, none, or up to a dollar limit),
+whole tax, the trade-in credit (full, none, up to a dollar limit, or new vehicle
+only, and optionally only on part of the rate, as Oklahoma's 1.25% sales
+tax),
 whether the rebate comes off before tax, which charges are taxed, and
 how a lease is taxed. Questions 13 to 17 (decision 30) are optional and
 apply to retail deals: an extra state tax on a dollar range of the

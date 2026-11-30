@@ -1,0 +1,136 @@
+{
+ "state": "MD",
+ "name": "Maryland",
+ "good_from": "2025-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.5",
+ "state_rate_source": "mva_manual",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "mva_manual",
+   "title": "Maryland MVA, Interactive Title and Registration Manual for Dealers and Title Services: \"Excise tax is 6.5% of the price certified by the dealer, less trade-in allowance, with no allowance for down payment or manufacturer's rebate\"; the processing fee is taxable; extended warranties and electronic registration fees are not; title fee $200; lien filing fee $40; new tags pay the two-year registration fee; tag transfer fee $15; COMAR 11.15.33 (reprinted): one traded-in vehicle per sale, ownership rules, and $0 tax when the trade covers the price",
+   "url": "https://mva.maryland.gov/media/216",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mva_term_bulletin",
+   "title": "Maryland MVA business bulletin, New Vehicle Registration Fees and Term (HB 352, July 2025): excise tax 6.5% for non-rental vehicles; minimum based on a $640 price",
+   "url": "https://mva.maryland.gov/your-mva-guide/businesses/bulletins-businesses/new-vehicle-registration-fees-and-term",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mva_fees",
+   "title": "Maryland MVA, Fees and Payment Options: Class A and M registration by shipping weight, one year, including the $40 EMS surcharge; titling tax minimum $41.60; security interest filing $40; ZEV and PHEV surcharges; Class E trucks, one year including the $40 EMS surcharge: \"Trucks (3,500 lbs or less GVW) $133.75\", \"(3,501 - 5,000 lbs GVW) $138.75\", \"(5,001 - 7,000 lbs GVW) $178.75\"; trucks of 10,000 lbs. and more by the 1,000 lbs.",
+   "url": "https://mva.maryland.gov/title-registration/fees-payment-options",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "two_year_amount": "Maryland new tags pay the two-year registration fee. The built-in figure is two times the one-year fee on the MVA fee page; the MVA does not print the two-year amount.",
+  "weight_3500": "The MVA fee page lists 3,500 lb in two Class A rows (\"3,500 lbs or less\" and \"3,500 lbs - 3,700 lbs\"). A car of exactly 3,500 lb takes the lower row here.",
+  "short_transfer": "A transferred tag valid for less than a year also owes a year's registration fee and surcharge. The app does not know the old tag's expiry.",
+  "ev_surcharge": "Electric ($125) and plug-in hybrid ($100) vehicles owe a yearly surcharge. The deal does not say the fuel type yet.",
+  "book_value": "Maryland may ask for papers when the price is $500 or more under the used-car guide value. The tax is still on the dealer's certified price.",
+  "old_vehicle_minimum": "A vehicle seven or more model years old is taxed on the greater of its price or $640 (at least $41.60). When the trade-in covers the whole price, the tax is $0 (COMAR 11.15.33). The engine does not apply the $640 floor; check it on an older vehicle.",
+  "trade_conditions": "Maryland's trade-in credit needs the trade's owner to be the buyer, a co-owner, or a listed relative, and only one trade counts per sale (COMAR 11.15.33).",
+  "truck_gvw": "Class E trucks register by gross vehicle weight (GVW), not shipping weight. Type the GVW for a truck. The MVA page lists no Class E amount from 7,001 to 9,999 lb; a truck of 10,000 lb or more pays by the 1,000 lb plus a $75 increase and the EMS surcharge. Type those."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "old_vehicle_minimum",
+  "ev_surcharge",
+  "book_value",
+  "truck_gvw"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "200.00",
+   "source": "mva_manual"
+  },
+  {
+   "key": "lien",
+   "name": "Lien filing fee",
+   "kind": "flat",
+   "amount": "40.00",
+   "when": [
+    "financed"
+   ],
+   "source": "mva_manual"
+  },
+  {
+   "key": "tag_transfer",
+   "name": "Tag transfer fee",
+   "kind": "flat",
+   "amount": "15.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "mva_manual",
+   "unverified": "short_transfer"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, two years, with EMS surcharge (Class A or M by shipping weight; Class E truck by GVW)",
+   "kind": "weight",
+   "when": [
+    "new_plate"
+   ],
+   "source": "mva_fees",
+   "unverified": "two_year_amount",
+   "schedule": {
+    "auto": [
+     {
+      "low": "0",
+      "high": "3500",
+      "amount": "241.00"
+     },
+     {
+      "low": "3501",
+      "high": "3700",
+      "amount": "251.00"
+     },
+     {
+      "low": "3701",
+      "high": null,
+      "amount": "383.00"
+     }
+    ],
+    "truck": [
+     {
+      "low": "0",
+      "high": "3500",
+      "amount": "267.50"
+     },
+     {
+      "low": "3501",
+      "high": "5000",
+      "amount": "277.50"
+     },
+     {
+      "low": "5001",
+      "high": "7000",
+      "amount": "357.50"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,603 @@
+{
+ "state": "TX",
+ "name": "Texas",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories"
+  ],
+  "lease_tax": "upfront_price"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.25",
+ "state_rate_source": "cpa_sales_use",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "cpa_sales_use",
+   "title": "Texas Comptroller, Motor Vehicle Sales and Use Tax: \"Sales: 6.25 percent of sales price, minus any trade-in allowance.\"",
+   "url": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "tax_code_152",
+   "title": "Texas Tax Code Sec. 152.002(b): \"Total consideration\" does not include \"(5) the value of a motor vehicle taken by a seller as all or a part of the consideration for sale of another motor vehicle\"",
+   "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.152.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cpa_total_consideration",
+   "title": "Texas Comptroller, Motor Vehicle Tax Guide, Total Consideration: not taxable are \"separately stated manufacturer rebates\", \"separately stated charges for an extended service contract (warranty) or maintenance agreement\", \"separately stated charge for preparing and processing documents related to the transfer of a motor vehicle, usually called a documentary fee\", \"separately stated fees or charges prescribed by law\"; taxable: \"all accessories or attachments that are affixed to the motor vehicle at the time of sale\"",
+   "url": "https://comptroller.texas.gov/taxes/publications/96-254/total-consideration.php",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cpa_leases",
+   "title": "Texas Comptroller, Motor Vehicle Tax Guide, Leases: \"Tax is imposed on the leasing company's Texas purchase of a motor vehicle ... Tax is calculated on the leasing company's purchase price.\" \"No tax is due on the lease payments made by the lessee\"",
+   "url": "https://comptroller.texas.gov/taxes/publications/96-254/leases.php",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "txdmv_register",
+   "title": "TxDMV, Register Your Vehicle: \"The Texas registration fee is comprised of the base registration fee for your vehicle type and $1 for ... TexasSure\"; Inspection Replacement Fee $7.50; Inspection Replacement Fee (new two-year vehicles) $16.75; Emissions Inspection Fee $2.75; Processing and Handling Fee $4.75; local fees \"may range from $0 to $31.50 depending on your county of registration\"",
+   "url": "https://www.txdmv.gov/motorists/register-your-vehicle",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "txdmv_lien",
+   "title": "TxDMV, Add or Remove a Lien: \"The title fee is $28 or $33, depending on your county\"",
+   "url": "https://www.txdmv.gov/motorists/buying-or-selling-a-vehicle/add-remove-lien",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "txdmv_fee_chart",
+   "title": "TxDMV Fee Chart 1C, Texas Registration Fees, effective January 1, 2026, expires December 31, 2026: \"local fees collected with vehicle registration fees\" by county, for example Bexar $21.50, Cameron $21.50, El Paso $20, Hidalgo $20, Webb $20, Harris $11.50, Dallas $11.50, Travis $11.50, Tarrant $10, Kenedy $0; passenger vehicles and trucks 6,000 lbs. or less $50.75; 6,001 to 10,000 lbs. $54.00",
+   "url": "https://www.txdmv.gov/sites/default/files/body-files/FeeChart_1C.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "txdmv_title_manual",
+   "title": "TxDMV Motor Vehicle Title Manual (August 2026), Table 3-1 Title Application Fee: $33 for a purchaser in Bastrop, Bexar, Brazoria, Caldwell, Chambers, Collin, Comal, Dallas, Denton, Ellis, El Paso, Fort Bend, Galveston, Gregg, Guadalupe, Hardin, Harris, Harrison, Hays, Henderson, Hood, Hunt, Jefferson, Johnson, Kaufman, Liberty, Montgomery, Nueces, Orange, Parker, Rockwall, Rusk, San Patricio, Smith, Tarrant, Travis, Upshur, Victoria, Waller, Williamson, Wilson and Wise; \"All Other Counties in the State\" $28; assessed \"based on the purchaser's county of residence, regardless of the processing county\" (Transportation Code 501.138)",
+   "url": "https://www.txdmv.gov/sites/default/files/body-files/Motor_Vehicle_Title_Manual_Book_451.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_conditions": "Texas takes off the value of a motor vehicle taken in trade (Tax Code 152.002(b)(5)). A trade that is not a motor vehicle (a boat, a trailer, land) is part of the price, not a credit. The statute names no owner-match rule.",
+  "gross_weight": "Texas registration is by gross vehicle weight (empty weight plus the heaviest load carried). Type the gross weight, not the shipping weight.",
+  "inspection_fee": "The inspection replacement fee is $16.75 for a new vehicle's two-year first registration and $7.50 a year otherwise. A vehicle registered in an emissions county (Brazoria, Collin, Dallas, Denton, El Paso, Ellis, Fort Bend, Galveston, Harris, Johnson, Kaufman, Montgomery, Parker, Rockwall, Tarrant, Travis, Williamson) also pays the $2.75 emissions fee.",
+  "ev_fee": "A fully electric vehicle pays $400 at a new vehicle's two-year first registration, or $200 a year. The deal does not say the fuel type yet.",
+  "plate_stays": "Texas plates stay with the vehicle, so there is no plate transfer fee. A used vehicle bought with current Texas registration keeps its plates and sticker: answer that the buyer transfers a plate, and the registration lines drop off."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "ev_fee",
+  "plate_stays"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title application fee",
+   "kind": "flat",
+   "amount": "28.00",
+   "source": "txdmv_title_manual",
+   "by_county": {
+    "Bastrop": {
+     "amount": "33.00"
+    },
+    "Bexar": {
+     "amount": "33.00"
+    },
+    "Brazoria": {
+     "amount": "33.00"
+    },
+    "Caldwell": {
+     "amount": "33.00"
+    },
+    "Chambers": {
+     "amount": "33.00"
+    },
+    "Collin": {
+     "amount": "33.00"
+    },
+    "Comal": {
+     "amount": "33.00"
+    },
+    "Dallas": {
+     "amount": "33.00"
+    },
+    "Denton": {
+     "amount": "33.00"
+    },
+    "Ellis": {
+     "amount": "33.00"
+    },
+    "El Paso": {
+     "amount": "33.00"
+    },
+    "Fort Bend": {
+     "amount": "33.00"
+    },
+    "Galveston": {
+     "amount": "33.00"
+    },
+    "Gregg": {
+     "amount": "33.00"
+    },
+    "Guadalupe": {
+     "amount": "33.00"
+    },
+    "Hardin": {
+     "amount": "33.00"
+    },
+    "Harris": {
+     "amount": "33.00"
+    },
+    "Harrison": {
+     "amount": "33.00"
+    },
+    "Hays": {
+     "amount": "33.00"
+    },
+    "Henderson": {
+     "amount": "33.00"
+    },
+    "Hood": {
+     "amount": "33.00"
+    },
+    "Hunt": {
+     "amount": "33.00"
+    },
+    "Jefferson": {
+     "amount": "33.00"
+    },
+    "Johnson": {
+     "amount": "33.00"
+    },
+    "Kaufman": {
+     "amount": "33.00"
+    },
+    "Liberty": {
+     "amount": "33.00"
+    },
+    "Montgomery": {
+     "amount": "33.00"
+    },
+    "Nueces": {
+     "amount": "33.00"
+    },
+    "Orange": {
+     "amount": "33.00"
+    },
+    "Parker": {
+     "amount": "33.00"
+    },
+    "Rockwall": {
+     "amount": "33.00"
+    },
+    "Rusk": {
+     "amount": "33.00"
+    },
+    "San Patricio": {
+     "amount": "33.00"
+    },
+    "Smith": {
+     "amount": "33.00"
+    },
+    "Tarrant": {
+     "amount": "33.00"
+    },
+    "Travis": {
+     "amount": "33.00"
+    },
+    "Upshur": {
+     "amount": "33.00"
+    },
+    "Victoria": {
+     "amount": "33.00"
+    },
+    "Waller": {
+     "amount": "33.00"
+    },
+    "Williamson": {
+     "amount": "33.00"
+    },
+    "Wilson": {
+     "amount": "33.00"
+    },
+    "Wise": {
+     "amount": "33.00"
+    }
+   }
+  },
+  {
+   "key": "registration",
+   "name": "Registration (base fee by gross weight, plus $1 TexasSure)",
+   "kind": "weight",
+   "when": [
+    "new_plate"
+   ],
+   "source": "txdmv_fee_chart",
+   "unverified": "gross_weight",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "6000",
+      "amount": "51.75"
+     },
+     {
+      "low": "6001",
+      "high": "10000",
+      "amount": "55.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "local_fee",
+   "name": "County local registration fee",
+   "kind": "flat",
+   "amount": "10.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "txdmv_fee_chart",
+   "by_county": {
+    "Anderson": {
+     "amount": "11.50"
+    },
+    "Andrews": {
+     "amount": "7.00"
+    },
+    "Aransas": {
+     "amount": "11.50"
+    },
+    "Bastrop": {
+     "amount": "11.50"
+    },
+    "Bell": {
+     "amount": "11.50"
+    },
+    "Bexar": {
+     "amount": "21.50"
+    },
+    "Blanco": {
+     "amount": "11.50"
+    },
+    "Borden": {
+     "amount": "0.00"
+    },
+    "Brazos": {
+     "amount": "11.50"
+    },
+    "Briscoe": {
+     "amount": "11.50"
+    },
+    "Brooks": {
+     "amount": "11.50"
+    },
+    "Brown": {
+     "amount": "11.50"
+    },
+    "Burleson": {
+     "amount": "11.50"
+    },
+    "Burnet": {
+     "amount": "11.50"
+    },
+    "Caldwell": {
+     "amount": "11.50"
+    },
+    "Cameron": {
+     "amount": "21.50"
+    },
+    "Camp": {
+     "amount": "10.50"
+    },
+    "Cass": {
+     "amount": "11.50"
+    },
+    "Castro": {
+     "amount": "11.00"
+    },
+    "Chambers": {
+     "amount": "11.50"
+    },
+    "Collin": {
+     "amount": "11.50"
+    },
+    "Comal": {
+     "amount": "11.50"
+    },
+    "Comanche": {
+     "amount": "11.00"
+    },
+    "Cooke": {
+     "amount": "11.00"
+    },
+    "Crane": {
+     "amount": "1.50"
+    },
+    "Crockett": {
+     "amount": "5.00"
+    },
+    "Dallas": {
+     "amount": "11.50"
+    },
+    "Denton": {
+     "amount": "11.50"
+    },
+    "Dimmit": {
+     "amount": "11.50"
+    },
+    "Edwards": {
+     "amount": "11.00"
+    },
+    "El Paso": {
+     "amount": "20.00"
+    },
+    "Falls": {
+     "amount": "11.50"
+    },
+    "Fort Bend": {
+     "amount": "11.50"
+    },
+    "Franklin": {
+     "amount": "11.50"
+    },
+    "Frio": {
+     "amount": "11.50"
+    },
+    "Gillespie": {
+     "amount": "11.50"
+    },
+    "Goliad": {
+     "amount": "11.50"
+    },
+    "Gregg": {
+     "amount": "9.00"
+    },
+    "Guadalupe": {
+     "amount": "11.50"
+    },
+    "Harris": {
+     "amount": "11.50"
+    },
+    "Harrison": {
+     "amount": "11.50"
+    },
+    "Hidalgo": {
+     "amount": "20.00"
+    },
+    "Hopkins": {
+     "amount": "11.00"
+    },
+    "Howard": {
+     "amount": "11.50"
+    },
+    "Hunt": {
+     "amount": "11.00"
+    },
+    "Jackson": {
+     "amount": "10.50"
+    },
+    "Jeff Davis": {
+     "amount": "11.50"
+    },
+    "Jim Hogg": {
+     "amount": "11.50"
+    },
+    "Jim Wells": {
+     "amount": "11.50"
+    },
+    "Johnson": {
+     "amount": "11.50"
+    },
+    "Kaufman": {
+     "amount": "11.50"
+    },
+    "Kendall": {
+     "amount": "11.00"
+    },
+    "Kenedy": {
+     "amount": "0.00"
+    },
+    "Kent": {
+     "amount": "0.00"
+    },
+    "Kerr": {
+     "amount": "11.50"
+    },
+    "King": {
+     "amount": "0.00"
+    },
+    "Kinney": {
+     "amount": "11.50"
+    },
+    "La Salle": {
+     "amount": "11.50"
+    },
+    "Lampasas": {
+     "amount": "11.50"
+    },
+    "Llano": {
+     "amount": "11.50"
+    },
+    "Loving": {
+     "amount": "0.00"
+    },
+    "Mason": {
+     "amount": "11.50"
+    },
+    "Maverick": {
+     "amount": "11.50"
+    },
+    "McCulloch": {
+     "amount": "11.50"
+    },
+    "McLennan": {
+     "amount": "11.50"
+    },
+    "McMullen": {
+     "amount": "0.00"
+    },
+    "Menard": {
+     "amount": "11.50"
+    },
+    "Mills": {
+     "amount": "11.50"
+    },
+    "Montague": {
+     "amount": "11.50"
+    },
+    "Panola": {
+     "amount": "1.50"
+    },
+    "Parker": {
+     "amount": "11.50"
+    },
+    "Polk": {
+     "amount": "11.50"
+    },
+    "Potter": {
+     "amount": "11.50"
+    },
+    "Rains": {
+     "amount": "11.50"
+    },
+    "Randall": {
+     "amount": "11.50"
+    },
+    "Reeves": {
+     "amount": "11.50"
+    },
+    "Robertson": {
+     "amount": "11.50"
+    },
+    "Rockwall": {
+     "amount": "11.50"
+    },
+    "Rusk": {
+     "amount": "11.00"
+    },
+    "Sabine": {
+     "amount": "11.50"
+    },
+    "San Augustine": {
+     "amount": "11.50"
+    },
+    "San Jacinto": {
+     "amount": "11.50"
+    },
+    "San Patricio": {
+     "amount": "11.50"
+    },
+    "Shelby": {
+     "amount": "11.50"
+    },
+    "Smith": {
+     "amount": "11.50"
+    },
+    "Somervell": {
+     "amount": "11.50"
+    },
+    "Sterling": {
+     "amount": "0.00"
+    },
+    "Tom Green": {
+     "amount": "11.50"
+    },
+    "Travis": {
+     "amount": "11.50"
+    },
+    "Trinity": {
+     "amount": "11.50"
+    },
+    "Tyler": {
+     "amount": "11.00"
+    },
+    "Upshur": {
+     "amount": "11.00"
+    },
+    "Upton": {
+     "amount": "5.00"
+    },
+    "Val Verde": {
+     "amount": "11.50"
+    },
+    "Van Zandt": {
+     "amount": "11.50"
+    },
+    "Victoria": {
+     "amount": "11.50"
+    },
+    "Ward": {
+     "amount": "0.00"
+    },
+    "Webb": {
+     "amount": "20.00"
+    },
+    "Wichita": {
+     "amount": "11.50"
+    },
+    "Williamson": {
+     "amount": "11.50"
+    },
+    "Winkler": {
+     "amount": "7.50"
+    },
+    "Wood": {
+     "amount": "11.50"
+    },
+    "Zapata": {
+     "amount": "11.50"
+    },
+    "Zavala": {
+     "amount": "11.50"
+    }
+   }
+  },
+  {
+   "key": "processing",
+   "name": "Registration processing and handling fee",
+   "kind": "flat",
+   "amount": "4.75",
+   "when": [
+    "new_plate"
+   ],
+   "source": "txdmv_register"
+  },
+  {
+   "key": "inspection_new",
+   "name": "Inspection replacement fee (new vehicle, two years)",
+   "kind": "flat",
+   "amount": "16.75",
+   "when": [
+    "new",
+    "new_plate"
+   ],
+   "source": "txdmv_register",
+   "unverified": "inspection_fee"
+  },
+  {
+   "key": "inspection_used",
+   "name": "Inspection replacement fee",
+   "kind": "flat",
+   "amount": "7.50",
+   "when": [
+    "used",
+    "new_plate"
+   ],
+   "source": "txdmv_register",
+   "unverified": "inspection_fee"
+  }
+ ]
+}

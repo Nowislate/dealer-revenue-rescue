@@ -1,0 +1,150 @@
+{
+ "state": "NJ",
+ "name": "New Jersey",
+ "good_from": "2025-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "products"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "6.625",
+ "state_rate_source": "taxation_rate",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "taxation_rate",
+   "title": "NJ Division of Taxation, Sales and Use Tax: \"Sales Tax is to be charged at the rate of 6.625% on January 1, 2018\"",
+   "url": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "taxation_auto_guide",
+   "title": "NJ Division of Taxation, New Jersey Tax Guide, Motor Vehicle Purchases/Leases: the sales price includes \"Documentary service fees\", \"Charges for an extended warranty contract and service/maintenance agreement\", \"Charges for additional accessories or equipment\", and \"Any manufacturer's rebate or cash\"; it excludes \"The amount of any credit the dealership gives the purchaser for a trade-in, and actual costs imposed by the New Jersey Motor Vehicle Commission (MVC) for a motor vehicle title and registration\"; \"A trade-in credit is permitted only when\" the trade is a motor vehicle, traded \"to a registered motor vehicle dealership that takes the trade-in for resale\", and the purchase contract and trade-in \"are executed at\" the same time; more than one trade counts; \"A lessee may not trade in a leased motor vehicle\"",
+   "url": "https://nj.gov/treasury/taxation/documents/pdf/guides/New-Jersey-Consumer-Automotive-Tax-Guide.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "taxation_zev",
+   "title": "NJ Division of Taxation, zero emission vehicle notice: the ZEV rate is 3.3125% from October 1, 2024 to June 30, 2025 and 6.625% from July 1, 2025",
+   "url": "https://www.nj.gov/treasury/taxation/zevnotice.shtml",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mvc_lfis",
+   "title": "NJ MVC, Luxury and Fuel Inefficient Surcharge (LFIS): \"New car dealerships are responsible for collecting a 0.4% surcharge on the sale of new passenger vehicles, light trucks, SUVs, or vans\" when \"The gross sales/lease price of the new vehicle is $45,000 or greater, before trade-in, manufacturers rebates\" or the vehicle \"has an average EPA mile/gallon (city and highway) rating of less than 19\"",
+   "url": "https://www.nj.gov/mvc/business/lfis.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mvc_fees",
+   "title": "NJ MVC, Registration and Title Fees: basic automobile registration, class 7 \"within 2 years\" under 3,500 lbs $59.00, \"older than 2 years\" $46.50; class 8 over 3,500 lbs $84.00 within 2 years, $71.50 older than 2 years; \"Registration transfer fee $4.50, plus any prorated increase in the registration fee due to a change in weight class\"; \"Transfer of the title is $60 (or $85 with a lien)\"; ZEVs owe an added annual fee from July 1, 2024",
+   "url": "https://www.nj.gov/mvc/vehicles/regfees.htm",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "lfis": "A new vehicle priced at $45,000 or more before trade and rebates, or rated under 19 MPG, owes a 0.4% surcharge the dealer collects (MVC form). The app does not add it; add it on those deals.",
+  "trade_conditions": "New Jersey's trade-in credit needs a motor vehicle traded to the dealership for resale, with the trade and the purchase contract executed at the same time. More than one trade counts. A leased vehicle cannot be traded unless the lessee bought it out.",
+  "registration_age": "New Jersey's registration fee is by weight and whether the model is within 2 years. The app uses the within-2-years fee for a new vehicle and the older fee for a used one; a used vehicle within 2 model years pays the higher fee. Exactly 3,500 lb takes the lower class here.",
+  "zev_fee": "A zero emission vehicle owes an added annual registration fee (and years in advance on a four-year registration). The deal does not say the fuel type yet.",
+  "senior_discount": "Owners 65 and older and persons with a disability pay $7.00 less for passenger registration.",
+  "transfer_class": "A registration transfer pays $4.50 plus any prorated increase for a heavier weight class."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "lfis",
+  "zev_fee",
+  "senior_discount"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "60.00",
+   "source": "mvc_fees"
+  },
+  {
+   "key": "lien",
+   "name": "Lien (title with lien $85)",
+   "kind": "flat",
+   "amount": "25.00",
+   "when": [
+    "financed"
+   ],
+   "source": "mvc_fees"
+  },
+  {
+   "key": "registration_new",
+   "name": "Registration, passenger, within 2 model years (by weight)",
+   "kind": "weight",
+   "when": [
+    "new",
+    "new_plate"
+   ],
+   "source": "mvc_fees",
+   "unverified": "registration_age",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "3500",
+      "amount": "59.00"
+     },
+     {
+      "low": "3500.01",
+      "high": null,
+      "amount": "84.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "registration_used",
+   "name": "Registration, passenger, older than 2 years (by weight)",
+   "kind": "weight",
+   "when": [
+    "used",
+    "new_plate"
+   ],
+   "source": "mvc_fees",
+   "unverified": "registration_age",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "3500",
+      "amount": "46.50"
+     },
+     {
+      "low": "3500.01",
+      "high": null,
+      "amount": "71.50"
+     }
+    ]
+   }
+  },
+  {
+   "key": "transfer_registration",
+   "name": "Registration transfer fee",
+   "kind": "flat",
+   "amount": "4.50",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "mvc_fees",
+   "unverified": "transfer_class"
+  }
+ ]
+}

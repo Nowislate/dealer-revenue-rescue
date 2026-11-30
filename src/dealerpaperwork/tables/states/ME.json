@@ -1,0 +1,103 @@
+{
+ "state": "ME",
+ "name": "Maine",
+ "good_from": "2026-01-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5.5",
+ "state_rate_source": "mrs_1811",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "mrs_1811",
+   "title": "36 M.R.S. § 1811(1)(D): \"For sales occurring on or after October 1, 2019, the rate of tax is 5.5% on the value of all tangible personal property and taxable services\"",
+   "url": "https://legislature.maine.gov/statutes/36/title36sec1811.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mrs_1765",
+   "title": "36 M.R.S. § 1765, Trade-in credit: \"When one or more items in one of the following categories are traded in toward the sale price of another item in that same category, the tax imposed by this Part must be levied only upon the difference between the sale price of the purchased property and the trade-in allowance of the property taken in trade\"; \"1. Motor vehicles\"",
+   "url": "https://legislature.maine.gov/statutes/36/title36sec1765.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mrs_1752",
+   "title": "36 M.R.S. § 1752(14), Sale price: \"the total amount of a retail sale valued in money\"; does not include \"Discounts allowed and taken on sales\"; a lease of one year or more is taxed on \"the total monthly lease payment multiplied by the number of payments in the lease or rental, the amount of equity involved in any trade-in and the value of any cash down payment\"",
+   "url": "https://legislature.maine.gov/statutes/36/title36sec1752.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "bmv_passenger",
+   "title": "Maine BMV, Register a passenger vehicle, when purchased from a licensed Maine dealer: \"You must pay Excise (Municipal) Tax at your town office\"; \"You must pay Maine's sales tax (5.5%) on the purchase price of the vehicle\"; \"You must pay a title application fee ($33), on vehicle models 25 years old and newer\"",
+   "url": "https://www.maine.gov/sos/bmv/vehicles/register-a-passenger-vehicle",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "bmv_regfees",
+   "title": "Maine BMV, Registration fees by plate class: \"PC Passenger $35\"",
+   "url": "https://www.maine.gov/sos/bmv/registration/regfees.html",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "trade_same_category": "Maine's trade-in credit applies when a motor vehicle is traded toward another motor vehicle (36 M.R.S. § 1765).",
+  "rebate": "Maine leaves \"discounts allowed and taken\" out of the sale price. Whether a manufacturer rebate counts is not stated; the app taxes the price before the rebate.",
+  "dealer_fee_in_price": "Maine taxes the total amount of the sale. The app counts the dealer's doc fee and add-ons in it.",
+  "municipal_excise": "Maine's municipal excise tax is paid at the buyer's town office before registration and is not built in.",
+  "title_age": "The $33 title fee applies to models 25 years old and newer. The app counts age as the deal's year less the model year.",
+  "registration_plate": "The $35 passenger registration is the standard plate; specialty and vanity plates cost more. The fee page lists no plate transfer fee."
+ },
+ "trade_nuances": [
+  "trade_same_category"
+ ],
+ "nuances": [
+  "rebate",
+  "dealer_fee_in_price",
+  "municipal_excise"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title application fee (models 25 years old and newer)",
+   "kind": "age",
+   "source": "bmv_passenger",
+   "unverified": "title_age",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "25",
+      "amount": "33.00"
+     },
+     {
+      "low": "26",
+      "high": null,
+      "amount": "0.00"
+     }
+    ]
+   }
+  },
+  {
+   "key": "registration",
+   "name": "Registration, passenger plate",
+   "kind": "flat",
+   "amount": "35.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "bmv_regfees",
+   "unverified": "registration_plate"
+  }
+ ]
+}

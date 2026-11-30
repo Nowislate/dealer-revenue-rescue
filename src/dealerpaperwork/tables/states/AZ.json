@@ -1,0 +1,146 @@
+{
+ "state": "AZ",
+ "name": "Arizona",
+ "good_from": "2026-11-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "dealer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5.6",
+ "state_rate_source": "ador_rate_table",
+ "local_rates": "place",
+ "local_rates_file": "az_local_rates.json",
+ "zip_areas_file": "az_zip_areas.json",
+ "sources": [
+  {
+   "key": "ador_rate_table",
+   "title": "Arizona Department of Revenue, Transaction Privilege and Other Tax Rate Tables, Effective December 1, 2026 (Revised): Table 1 \"provides the tax rates which combine the state's transaction privilege tax rate of 5.6% and the county excise tax rate\"; Table 5 lists city rates and each city's county; \"Rate Change(s) Effective December 1, 2026: Palo District, Camp Verde, Winslow-Rate Sunset July, 2026 ... apply the 2% rate from July 1, 2026 to November 30, 2026\"; Yuma: \"Retail tax on portion of single item over $35,000 is taxed at zero\"",
+   "url": "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_12012026.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ador_rate_csv",
+   "title": "Arizona Department of Revenue, TPT rate table, All Business Classifications CSV, November 1, 2026: business code 017 RETAIL by region code, and each city's single-item retail codes (for example Phoenix 687 \"Retail Sales (Single Item Portion over $14338)\" at 2%)",
+   "url": "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_11012026.csv",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ars_42_5040",
+   "title": "A.R.S. 42-5040(A): \"retail sales of tangible personal property shall be sourced as follows: 1. To the seller's business location if the seller receives the order at a business location in this state\"",
+   "url": "https://www.azleg.gov/ars/42/05040.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "mctc_460",
+   "title": "Arizona Model City Tax Code 460(f): a retail sale where the order is received at a permanent business location of the seller \"shall be at the tax rate of the city or town of such seller's location\"; 460(d): \"when the gross income from the sale of a single item of tangible personal property exceeds ... dollars ... the ... percent tax rate shall apply to the first $... Above $..., the measure of tax shall be at a rate of ... percent\"",
+   "url": "https://azdor.gov/model-city-tax-code/articles-and-sections/retail-sales-measure-tax-burden-proof-exclusions",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ars_42_5001",
+   "title": "A.R.S. 42-5001: gross proceeds do not include \"the value of merchandise traded in on the purchase of new merchandise when the trade-in allowance is deducted from the sales price of the new merchandise before completion of the sale\"",
+   "url": "https://www.azleg.gov/ars/42/05001.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "tpr_96_1",
+   "title": "Arizona TPT Ruling TPR 96-1: A.A.C. R15-5-132(B) \"provides that the trade-in allowance is limited to the gross receipts on the sale\"; \"The presence of a lien on a vehicle being traded in ... does not affect the value of the trade-in\"; \"An automobile dealer's customer cannot trade-in a vehicle that the customer does not own. Therefore, to trade-in a vehicle that has been leased, the customer must exercise the option to purchase prior to the trade-in\"",
+   "url": "https://azdor.gov/sites/default/files/2023-03/RULINGS_TPT_1996_tpr96-1.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "tpr_97_2",
+   "title": "Arizona TPT Ruling TPR 97-2 (dealer documentary fees): \"A reasonable charge made for this service is not subject to tax if the charge is shown separately on the sales invoice and in the dealers' books\"",
+   "url": "https://azdor.gov/sites/default/files/2023-03/RULINGS_TPT_1997_tpr97-2.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ars_28_2003",
+   "title": "A.R.S. 28-2003(A): \"1. For each certificate of title ... $4\"; \"3. ... for the registration of a motor vehicle, $8, except that the fee for motorcycles is $9\"",
+   "url": "https://www.azleg.gov/ars/28/02003.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ars_49_551",
+   "title": "A.R.S. 49-551(A): a person registering a vehicle \"shall pay, in addition to the registration fee, an annual air quality fee at the time of vehicle registration of $1.50\"",
+   "url": "https://www.azleg.gov/ars/49/00551.htm",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ars_28_5801",
+   "title": "A.R.S. 28-5801(B): for the first twelve months after initial registration \"the value of the vehicle is sixty percent of the manufacturer's base retail price\", taxed per $100 of value at $1.26 + $.69 + $.16 + $.69 ($2.80); each later year the value is 16.25 percent less, at $2.89 per $100; \"The minimum amount of the vehicle license tax ... is $10 per year\"",
+   "url": "https://www.azleg.gov/ars/28/05801.htm",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "dealer_area": "Arizona taxes a dealer's retail sale at the county and city rates of the seller's business location (A.R.S. 42-5040, Model City Tax Code 460(f)). The store names its own area at setup. A store in a city with a single-item tier (Phoenix, Glendale, Avondale, Buckeye, Goodyear, Casa Grande and 23 others), in Yuma, on a reservation or in a special taxing district types its local rate; a portion tier can go on the rule sheet as a band.",
+  "palo_district": "From December 1, 2026, Mesa's Palo District (bounded roughly by Longmore, Southern Ave., Alma School Rd. and US 60) carries its own 7.30% combined retail rate (Table 4). A store there types its rate.",
+  "monthly_rates": "ADOR publishes its rate table monthly. The December rates are November's CSV carried forward with the changes the December table lists; ADOR had not posted a December CSV.",
+  "trade_conditions": "Arizona's trade credit has no dollar cap but cannot exceed the sale. A lien on the trade does not reduce it. A leased car is a trade only after the buyer exercises the purchase option. The statute speaks of merchandise traded on \"new merchandise\"; whether the credit applies when the car sold is used is not stated in the sources read.",
+  "rebate_taxed": "No ADOR ruling read says whether a manufacturer's rebate lowers the tax on a retail sale. The built-in sheet does not let it lower the taxed price.",
+  "doc_fee": "The documentary fee is untaxed only when reasonable and shown separately on the invoice and in the dealer's books (TPR 97-2).",
+  "service_contracts": "Separately stated service contracts and GAP are left untaxed. The rule that says so for service contracts (A.A.C. R15-5-138) could not be read; nothing read addresses GAP.",
+  "vlt_new": "The vehicle license tax is collected by the registering officer each year. The built-in figure is the first year's: 60% of the manufacturer's base retail price at $2.80 per $100 (1.68% of the MSRP). Whether ADOT uses the MSRP as the base retail price is not stated in the statute.",
+  "vlt_used": "A used car's vehicle license tax depends on its first registration year (16.25% less value each year, $2.89 per $100, $10 minimum). It is not built in.",
+  "lien": "No lien recording fee is named in A.R.S. 28-2003. ADOT's fee pages could not be read, so no lien fee is built in.",
+  "plates": "A standard plate carries no separate fee in the statute, and Arizona plates stay with the owner (A.R.S. 28-2356)."
+ },
+ "nuances": [
+  "dealer_area",
+  "palo_district",
+  "monthly_rates",
+  "rebate_taxed",
+  "doc_fee",
+  "service_contracts",
+  "vlt_used",
+  "lien",
+  "plates"
+ ],
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "4.00",
+   "source": "ars_28_2003"
+  },
+  {
+   "key": "registration",
+   "name": "Registration fee",
+   "kind": "flat",
+   "amount": "8.00",
+   "source": "ars_28_2003"
+  },
+  {
+   "key": "air_quality",
+   "name": "Air quality fee",
+   "kind": "flat",
+   "amount": "1.50",
+   "source": "ars_49_551"
+  },
+  {
+   "key": "vlt",
+   "name": "Vehicle license tax (first year)",
+   "kind": "value",
+   "value_of": "msrp",
+   "percent": "1.68",
+   "when": [
+    "new"
+   ],
+   "source": "ars_28_5801",
+   "unverified": "vlt_new"
+  }
+ ]
+}

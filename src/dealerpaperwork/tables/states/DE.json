@@ -1,0 +1,106 @@
+{
+ "state": "DE",
+ "name": "Delaware",
+ "good_from": "2025-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "none",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "5.25",
+ "state_rate_source": "dmv_dealer_notice",
+ "local_rates": "none",
+ "sources": [
+  {
+   "key": "dmv_dealer_notice",
+   "title": "Delaware DMV, Important Notice to all dealers (08/25/2025): \"the document fee for all motor vehicles, except mobile homes, will increase October 1, 2025, to $5.25 per each $100 (5.25%) of purchase price or any fraction thereof, rounded to the nearest dollar. The minimum document fees ($8.00 for a purchase price of $0 to $399 and $13.75 for a purchase price of $400 to $500) do not change.\"",
+   "url": "https://dealers.dmv.de.gov/Dealer/News/OpenFile?NewsID=171",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "del_code_3002",
+   "title": "Delaware Code Title 30, Chapter 30, §§ 3001-3002: \"where trade-ins or allowances are given in conjunction with the purchase of any motor vehicle, the purchase price shall be the gross purchase price less any trade-in or allowance\"; \"Credit shall be given for only 1 motor vehicle or trailer per application\"; fee \"$13.75\" for $400 to $500, then \"$5.25 per each additional $100 of purchase price or any fraction thereof, rounded to the nearest dollar\"",
+   "url": "https://delcode.delaware.gov/title30/c030/index.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "reg_2266",
+   "title": "Delaware Administrative Code 2 DE Admin. Code 2266, Vehicle Document Fee: \"4.1 Trade-in allowance for document fee computations will only be allowed for vehicles currently titled in Delaware\"; \"4.3 Trade-in allowance credit against document fees may not exceed the actual document fees paid on the trade-in vehicle at the time the trade-in vehicle was registered\"",
+   "url": "https://archive.regulations.delaware.gov/AdminCode/title2/2000/2200/Vehicle/2266.shtml",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "dmv_fees",
+   "title": "Delaware DMV, Motor Vehicle Fees (amounts from the page's fee script DMVFees.js): Registration Renewals (Yearly) Cars $40.00; Title with Lien $55.00; Title without Lien $35.00; Switch Tag Fee (per tag & title) $20.00; Document Fee 5.25% \"of purchase price or NADA book value, whichever is greater\"; $10,000 example result $525.00",
+   "url": "https://dmv.de.gov/Common/DMVFees/index.shtml",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "fee_steps": "Delaware's statute sets the document fee at $13.75 for the first $500, then $5.25 for each further $100 or part of $100, rounded to the nearest dollar. The DMV's fee page and notice figure it as 5.25% of the price (its $10,000 example is $525). The app uses 5.25% of the taxable amount; the statute's steps can differ by a few dollars.",
+  "trade_conditions": "Delaware counts one trade-in per sale, only a trade currently titled in Delaware (with two proof exceptions), and the credit may not exceed the document fee paid on the trade when it was registered (2 DE Admin. Code 2266). A car the buyer sold privately within 60 days may count as a trade.",
+  "book_value": "The DMV fee page says the fee is on the purchase price or NADA book value, whichever is greater.",
+  "dealer_fee_in_price": "Delaware's fee is on the purchase price, all consideration given. The app counts the dealer's doc fee and add-ons in it.",
+  "registration_first_year": "The DMV fee page lists $40 as the yearly car registration renewal. A new registration may be for more than one year.",
+  "switch_tag": "A switched tag pays $20 per tag and title; registration time left on the old tag may carry over or a new year may be due.",
+  "afv_fee": "Alternative fuel vehicles owe an extra yearly registration fee (21 Del.C. § 2151A). The deal does not say the fuel type yet."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "fee_steps",
+  "book_value",
+  "dealer_fee_in_price",
+  "afv_fee"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "35.00",
+   "source": "dmv_fees"
+  },
+  {
+   "key": "lien",
+   "name": "Title with lien (added over a title without lien)",
+   "kind": "flat",
+   "amount": "20.00",
+   "when": [
+    "financed"
+   ],
+   "source": "dmv_fees"
+  },
+  {
+   "key": "registration",
+   "name": "Registration, car, one year",
+   "kind": "flat",
+   "amount": "40.00",
+   "when": [
+    "new_plate"
+   ],
+   "source": "dmv_fees",
+   "unverified": "registration_first_year"
+  },
+  {
+   "key": "switch_tag",
+   "name": "Switch tag fee",
+   "kind": "flat",
+   "amount": "20.00",
+   "when": [
+    "plate_transfer"
+   ],
+   "source": "dmv_fees",
+   "unverified": "switch_tag"
+  }
+ ]
+}

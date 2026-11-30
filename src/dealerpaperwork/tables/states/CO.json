@@ -1,0 +1,609 @@
+{
+ "state": "CO",
+ "name": "Colorado",
+ "good_from": "2026-07-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": false,
+  "taxed": [
+   "accessories",
+   "dealer_fee"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "not_built",
+ "state_rate_percent": "2.9",
+ "state_rate_source": "crs_39_26_106",
+ "local_rates": "place",
+ "local_rates_file": "co_local_rates.json",
+ "zip_areas_file": "co_zip_areas.json",
+ "sources": [
+  {
+   "key": "crs_39_26_106",
+   "title": "C.R.S. 39-26-106(1)(a)(II): \"there is imposed upon all sales of commodities and services specified in section 39-26-104 a tax at the rate of two and ninety one-hundredths percent of the amount of the sale\"; DR 1002 January 2026: \"The state sales/use tax rate is 2.9%\"",
+   "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-39.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cdor_mv_sales",
+   "title": "Colorado DOR, Sales & Use Tax Topics: Motor Vehicle Sales: \"Which local taxes apply depends on the city, county, and special district(s) in which the vehicle will be registered, the purchaser's residence, and the location of the sale\"; \"the purchaser must pay any applicable use tax imposed by the city, county, and/or special district in which the vehicle is registered or required to be registered\"; \"Mandatory dealer fees that are not optional for the purchaser are included in the taxable purchase price\"; \"warranties, maintenance, and service contracts are not included in the taxable purchase price if they are optional for the purchaser and the price for the contract is stated separately on the invoice\"; \"Dealer discounts may reduce the taxable purchase price, but rebates and tax credits do not\"; \"the fair market value of the trade-in is excluded from the taxable purchase price, so long as the motor vehicle the purchaser trades in is subject to licensing, registration, or certification\"; \"The information in this publication does not apply to any city sales and use taxes administered by any self-collecting home-rule cities\"",
+   "url": "https://tax.colorado.gov/sales-use-tax-topics-motor-vehicle-sales",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cdor_dr1002",
+   "title": "Colorado DOR, DR 1002 Colorado Sales/Use Tax Rates (January 2026): \"The total tax rate for any jurisdiction must be computed by adding all taxes applicable to that jurisdiction\"; city and county tables give each \"Use Tax Rate\" and what the use tax \"applies to\" (\"Motor Vehicles\", \"General\"); a separate table lists \"Home Rule Cities For Which The State Does Not Collect Local Sales Tax\"",
+   "url": "https://spl.cde.state.co.us/artemis/revserials/rev914internet/rev914202601internet.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cdor_rate_changes",
+   "title": "Colorado DOR, \"Sales & Use Tax Rate Changes Effective July 01, 2026\" (updated June 01, 2026): Estes Park use tax 2.00%; Hugo 3.00% sales and use; Sanford new, 2.00% sales, no use tax; San Luis 4.00% sales, no use tax; new fire protection districts with no use tax; DR 1002 page: \"This publication is updated on January 1st and July 1st each year\"",
+   "url": "https://tax.colorado.gov/sales-tax-rate-changes",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "cdmv_fees",
+   "title": "Colorado DMV, Vehicle Taxes and Fees: \"Lien release and transfer of ownership title: $7.20\"; Specific Ownership Tax Class C \"Taxable Value: 85% of the original MSRP\", \"First Year 2.1% of Taxable Value\", second 1.5%, third 1.2%, fourth .9%, fifth to ninth .45%, \"Tenth Year $3.00\"; Road Safety Surcharge until August 31, 2027: \"2,000 lbs or less $12.30\", \"2,001 - 5,000 lbs $19.30\", \"5,001 - 10,000 lbs $24.30\"; Bridge Safety Surcharge: $13.00, $18.00, $23.00 for the same weights; age of vehicle fee \"Less than 7 years old $12\", \"7 to 9 years old $10\", \"10 years or older $7\", \"effective from July 1, 2026\"; \"Clerk Hire Fee - $4 on all registration transactions\"; Emissions Program County Area $0.70; Statewide Air Account $0.50; \"Emergency Medical Services - $2\"; \"Insurance Fee - This $0.50 fee\"; \"Peace Officer Standardized Training (POST) Fee - $1\"; \"Plug-In Electric Vehicle $63.05\"",
+   "url": "https://dmv.colorado.gov/taxes-and-fees",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "crs_42_3_306",
+   "title": "C.R.S. 42-3-306(2)(b)(I) (2024 printout), passenger cars: 2,000 lb or less $6; up to 4,500 lb \"six dollars plus twenty cents per one hundred pounds, or fraction thereof, of weight over two thousand pounds\"; over 4,500 lb \"twelve dollars and fifty cents plus sixty cents per one hundred pounds, or fraction thereof, of weight over forty-five hundred pounds\"",
+   "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-42.pdf",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "local_layers": "Colorado's local tax follows where the buyer registers. The built-in rate adds the use tax on a vehicle of the buyer's city, county and whole-county districts: what the buyer owes when the store sits elsewhere, paid to the county clerk or collected by the dealer on the DR 0024. When the store sits in the buyer's own city, county or district, that layer's sales tax applies instead, and a layer with no vehicle use tax (Adams County, for one) then adds its sales rate.",
+  "partial_districts": "Districts that cover part of a county are not built in: RTD's 1% in Adams, Arapahoe, Broomfield, Weld and most of Douglas County (Lone Tree and Parker are built in), Roaring Fork in the El Jebel area, and Confluence in southwest Eagle County. Pikes Peak RTA is built in for El Paso County except Fountain, Monument and Palmer Lake. Add a district the buyer's address lies in from DOR's address lookup.",
+  "home_rule": "Home-rule cities collect their own tax, and DOR's motor vehicle guidance does not cover them. Their DR 1002 use tax rates are built in. Greenwood Village, Lone Tree, Silverthorne and Craig note that motor vehicles are exempt from their sales tax, so their city layer is built in at 0. Black Hawk's note names automobile rentals.",
+  "rate_source": "DOR now shows the DR 1002 only as an online report. The built-in rates are the January 2026 DR 1002 with DOR's July 1, 2026 changes. Colorado changes local rates only on January 1 and July 1, so a deal after December 31, 2026 waits for the next table.",
+  "zip_areas": "DOR publishes no ZIP file. The ZIP candidates come from Census land overlaps, and a town with no city tax shows as its county's unincorporated area, which has the same rate.",
+  "rebate_taxed": "A manufacturer's rebate does not lower the taxed price. A dealer discount does.",
+  "products": "Optional warranties, service contracts, GAP and VIN etching stated separately are not taxed. Separately stated installation labor for dealer-installed equipment is not taxed.",
+  "sot": "Specific ownership tax is figured on 85% of the original MSRP by the vehicle's year of service. The built-in amount is the first year rate (2.1%) on a new vehicle. A used vehicle pays a lower rate by its age, figured by the county. Trucks may fall in another tax class.",
+  "registration_base": "The base registration fee follows the passenger car weight schedule in the 2024 statute printout. The truck schedule was not read, and the county figures the final fee.",
+  "county_fees": "The county may add the $1.50 emissions-area air fee, a county road and bridge fee, plate fees and an optional $29 Keep Colorado Wild pass. None is built in.",
+  "registration_ev": "A plug-in electric vehicle pays a $63.05 road usage fee. The built-in fees are the gasoline car fees.",
+  "lien": "A title that records a lien costs $7.20 plus the clerk's filing fee (C.R.S. 42-6-137(2)). No lien fee is built in.",
+  "trade_conditions": "Colorado excludes the fair market value of the trade, not only the allowance. The traded vehicle must be subject to licensing, registration or certification. No dollar cap was found."
+ },
+ "nuances": [
+  "local_layers",
+  "partial_districts",
+  "home_rule",
+  "rate_source",
+  "zip_areas",
+  "rebate_taxed",
+  "products",
+  "county_fees",
+  "lien"
+ ],
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "fees": [
+  {
+   "key": "title",
+   "name": "Title fee",
+   "kind": "flat",
+   "amount": "7.20",
+   "source": "cdmv_fees"
+  },
+  {
+   "key": "sot",
+   "name": "Specific ownership tax (first year)",
+   "kind": "value",
+   "value_of": "msrp",
+   "percent": "1.785",
+   "when": [
+    "new"
+   ],
+   "source": "cdmv_fees",
+   "unverified": "sot"
+  },
+  {
+   "key": "registration",
+   "name": "Registration fee",
+   "kind": "weight",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "2000",
+      "amount": "6.00"
+     },
+     {
+      "low": "2001",
+      "high": "2100",
+      "amount": "6.20"
+     },
+     {
+      "low": "2101",
+      "high": "2200",
+      "amount": "6.40"
+     },
+     {
+      "low": "2201",
+      "high": "2300",
+      "amount": "6.60"
+     },
+     {
+      "low": "2301",
+      "high": "2400",
+      "amount": "6.80"
+     },
+     {
+      "low": "2401",
+      "high": "2500",
+      "amount": "7.00"
+     },
+     {
+      "low": "2501",
+      "high": "2600",
+      "amount": "7.20"
+     },
+     {
+      "low": "2601",
+      "high": "2700",
+      "amount": "7.40"
+     },
+     {
+      "low": "2701",
+      "high": "2800",
+      "amount": "7.60"
+     },
+     {
+      "low": "2801",
+      "high": "2900",
+      "amount": "7.80"
+     },
+     {
+      "low": "2901",
+      "high": "3000",
+      "amount": "8.00"
+     },
+     {
+      "low": "3001",
+      "high": "3100",
+      "amount": "8.20"
+     },
+     {
+      "low": "3101",
+      "high": "3200",
+      "amount": "8.40"
+     },
+     {
+      "low": "3201",
+      "high": "3300",
+      "amount": "8.60"
+     },
+     {
+      "low": "3301",
+      "high": "3400",
+      "amount": "8.80"
+     },
+     {
+      "low": "3401",
+      "high": "3500",
+      "amount": "9.00"
+     },
+     {
+      "low": "3501",
+      "high": "3600",
+      "amount": "9.20"
+     },
+     {
+      "low": "3601",
+      "high": "3700",
+      "amount": "9.40"
+     },
+     {
+      "low": "3701",
+      "high": "3800",
+      "amount": "9.60"
+     },
+     {
+      "low": "3801",
+      "high": "3900",
+      "amount": "9.80"
+     },
+     {
+      "low": "3901",
+      "high": "4000",
+      "amount": "10.00"
+     },
+     {
+      "low": "4001",
+      "high": "4100",
+      "amount": "10.20"
+     },
+     {
+      "low": "4101",
+      "high": "4200",
+      "amount": "10.40"
+     },
+     {
+      "low": "4201",
+      "high": "4300",
+      "amount": "10.60"
+     },
+     {
+      "low": "4301",
+      "high": "4400",
+      "amount": "10.80"
+     },
+     {
+      "low": "4401",
+      "high": "4500",
+      "amount": "11.00"
+     },
+     {
+      "low": "4501",
+      "high": "4600",
+      "amount": "13.10"
+     },
+     {
+      "low": "4601",
+      "high": "4700",
+      "amount": "13.70"
+     },
+     {
+      "low": "4701",
+      "high": "4800",
+      "amount": "14.30"
+     },
+     {
+      "low": "4801",
+      "high": "4900",
+      "amount": "14.90"
+     },
+     {
+      "low": "4901",
+      "high": "5000",
+      "amount": "15.50"
+     },
+     {
+      "low": "5001",
+      "high": "5100",
+      "amount": "16.10"
+     },
+     {
+      "low": "5101",
+      "high": "5200",
+      "amount": "16.70"
+     },
+     {
+      "low": "5201",
+      "high": "5300",
+      "amount": "17.30"
+     },
+     {
+      "low": "5301",
+      "high": "5400",
+      "amount": "17.90"
+     },
+     {
+      "low": "5401",
+      "high": "5500",
+      "amount": "18.50"
+     },
+     {
+      "low": "5501",
+      "high": "5600",
+      "amount": "19.10"
+     },
+     {
+      "low": "5601",
+      "high": "5700",
+      "amount": "19.70"
+     },
+     {
+      "low": "5701",
+      "high": "5800",
+      "amount": "20.30"
+     },
+     {
+      "low": "5801",
+      "high": "5900",
+      "amount": "20.90"
+     },
+     {
+      "low": "5901",
+      "high": "6000",
+      "amount": "21.50"
+     },
+     {
+      "low": "6001",
+      "high": "6100",
+      "amount": "22.10"
+     },
+     {
+      "low": "6101",
+      "high": "6200",
+      "amount": "22.70"
+     },
+     {
+      "low": "6201",
+      "high": "6300",
+      "amount": "23.30"
+     },
+     {
+      "low": "6301",
+      "high": "6400",
+      "amount": "23.90"
+     },
+     {
+      "low": "6401",
+      "high": "6500",
+      "amount": "24.50"
+     },
+     {
+      "low": "6501",
+      "high": "6600",
+      "amount": "25.10"
+     },
+     {
+      "low": "6601",
+      "high": "6700",
+      "amount": "25.70"
+     },
+     {
+      "low": "6701",
+      "high": "6800",
+      "amount": "26.30"
+     },
+     {
+      "low": "6801",
+      "high": "6900",
+      "amount": "26.90"
+     },
+     {
+      "low": "6901",
+      "high": "7000",
+      "amount": "27.50"
+     },
+     {
+      "low": "7001",
+      "high": "7100",
+      "amount": "28.10"
+     },
+     {
+      "low": "7101",
+      "high": "7200",
+      "amount": "28.70"
+     },
+     {
+      "low": "7201",
+      "high": "7300",
+      "amount": "29.30"
+     },
+     {
+      "low": "7301",
+      "high": "7400",
+      "amount": "29.90"
+     },
+     {
+      "low": "7401",
+      "high": "7500",
+      "amount": "30.50"
+     },
+     {
+      "low": "7501",
+      "high": "7600",
+      "amount": "31.10"
+     },
+     {
+      "low": "7601",
+      "high": "7700",
+      "amount": "31.70"
+     },
+     {
+      "low": "7701",
+      "high": "7800",
+      "amount": "32.30"
+     },
+     {
+      "low": "7801",
+      "high": "7900",
+      "amount": "32.90"
+     },
+     {
+      "low": "7901",
+      "high": "8000",
+      "amount": "33.50"
+     },
+     {
+      "low": "8001",
+      "high": "8100",
+      "amount": "34.10"
+     },
+     {
+      "low": "8101",
+      "high": "8200",
+      "amount": "34.70"
+     },
+     {
+      "low": "8201",
+      "high": "8300",
+      "amount": "35.30"
+     },
+     {
+      "low": "8301",
+      "high": "8400",
+      "amount": "35.90"
+     },
+     {
+      "low": "8401",
+      "high": "8500",
+      "amount": "36.50"
+     },
+     {
+      "low": "8501",
+      "high": "8600",
+      "amount": "37.10"
+     },
+     {
+      "low": "8601",
+      "high": "8700",
+      "amount": "37.70"
+     },
+     {
+      "low": "8701",
+      "high": "8800",
+      "amount": "38.30"
+     },
+     {
+      "low": "8801",
+      "high": "8900",
+      "amount": "38.90"
+     },
+     {
+      "low": "8901",
+      "high": "9000",
+      "amount": "39.50"
+     },
+     {
+      "low": "9001",
+      "high": "9100",
+      "amount": "40.10"
+     },
+     {
+      "low": "9101",
+      "high": "9200",
+      "amount": "40.70"
+     },
+     {
+      "low": "9201",
+      "high": "9300",
+      "amount": "41.30"
+     },
+     {
+      "low": "9301",
+      "high": "9400",
+      "amount": "41.90"
+     },
+     {
+      "low": "9401",
+      "high": "9500",
+      "amount": "42.50"
+     },
+     {
+      "low": "9501",
+      "high": "9600",
+      "amount": "43.10"
+     },
+     {
+      "low": "9601",
+      "high": "9700",
+      "amount": "43.70"
+     },
+     {
+      "low": "9701",
+      "high": "9800",
+      "amount": "44.30"
+     },
+     {
+      "low": "9801",
+      "high": "9900",
+      "amount": "44.90"
+     },
+     {
+      "low": "9901",
+      "high": "10000",
+      "amount": "45.50"
+     }
+    ]
+   },
+   "source": "crs_42_3_306",
+   "unverified": "registration_base"
+  },
+  {
+   "key": "road_safety",
+   "name": "Road safety surcharge",
+   "kind": "weight",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "2000",
+      "amount": "12.30"
+     },
+     {
+      "low": "2001",
+      "high": "5000",
+      "amount": "19.30"
+     },
+     {
+      "low": "5001",
+      "high": "10000",
+      "amount": "24.30"
+     }
+    ]
+   },
+   "source": "cdmv_fees",
+   "unverified": "registration_ev"
+  },
+  {
+   "key": "bridge_safety",
+   "name": "Bridge safety surcharge",
+   "kind": "weight",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "2000",
+      "amount": "13.00"
+     },
+     {
+      "low": "2001",
+      "high": "5000",
+      "amount": "18.00"
+     },
+     {
+      "low": "5001",
+      "high": "10000",
+      "amount": "23.00"
+     }
+    ]
+   },
+   "source": "cdmv_fees"
+  },
+  {
+   "key": "age",
+   "name": "Age of vehicle fee",
+   "kind": "age",
+   "schedule": {
+    "any": [
+     {
+      "low": "0",
+      "high": "6",
+      "amount": "12.00"
+     },
+     {
+      "low": "7",
+      "high": "9",
+      "amount": "10.00"
+     },
+     {
+      "low": "10",
+      "amount": "7.00"
+     }
+    ]
+   },
+   "source": "cdmv_fees"
+  },
+  {
+   "key": "state_fees",
+   "name": "Clerk hire, EMS, POST, insurance and air fees",
+   "kind": "flat",
+   "amount": "8.70",
+   "source": "cdmv_fees"
+  }
+ ]
+}

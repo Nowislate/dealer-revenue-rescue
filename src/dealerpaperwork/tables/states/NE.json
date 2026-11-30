@@ -1,0 +1,128 @@
+{
+ "state": "NE",
+ "name": "Nebraska",
+ "good_from": "2026-10-01",
+ "good_through": "2026-12-31",
+ "rules": {
+  "tax_kind": "price",
+  "local_by": "buyer",
+  "trade_credit": "full",
+  "rebate_before_tax": true,
+  "taxed": [
+   "accessories",
+   "dealer_fee",
+   "products"
+  ],
+  "lease_tax": "monthly"
+ },
+ "lease": "built",
+ "state_rate_percent": "5.5",
+ "state_rate_source": "ne_77_2701_02",
+ "local_rates": "place",
+ "local_rates_file": "ne_local_rates.json",
+ "zip_areas_file": "ne_zip_areas.json",
+ "sources": [
+  {
+   "key": "ne_77_2701_02",
+   "title": "Neb. Rev. Stat. 77-2701.02(7): \"Commencing October 1, 2025, the rate of the sales tax levied pursuant to section 77-2703 shall be five and one-half percent.\"",
+   "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-2701.02",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_77_2703",
+   "title": "Neb. Rev. Stat. 77-2703(1)(i): tax on motor vehicles \"shall be the liability of the purchaser and ... collected by the county treasurer ... or by an approved licensed dealer participating in the electronic dealer services system\"; \"computed on the difference between the total sales price and the allowance for any trade-in\"; (1)(g) leases taxed \"on the rental or lease price\"",
+   "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-2703",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_77_2703_01",
+   "title": "Neb. Rev. Stat. 77-2703.01(11): \"The sale ... of a motor vehicle ... shall be sourced to the place of registration of the motor vehicle\"; (8) each periodic lease payment is sourced to the primary property location",
+   "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-2703.01",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_form6",
+   "title": "Nebraska DOR Form 6, Nebraska Sales/Use Tax and Tire Fee Statement for Motor Vehicle Sales: line 1 \"must include amounts for destination charges ... service and maintenance agreements, document processing charges ... and dealer-installed options\"; line 3 \"Less manufacturer's rebate assigned to dealer at time of sale\"; \"A vehicle that is used as a trade-in must be titled in the name of the purchaser, except for vehicles titled in the name of the purchaser's parent, guardian, or child\"; no trade-in allowance on a returned leased vehicle",
+   "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/f_6.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_treasurer_guide",
+   "title": "Nebraska DOR, Motor Vehicle Sales and Use Tax instructions for county treasurers (6-191): GAP waiver contracts, service agreements and document processing charges are in the sales price; \"Title and lien fees paid by a dealership to public officials\" are not; manufacturer rebates assigned to the dealer at the time of purchase are allowable deductions; two trade-ins toward one purchase are allowed",
+   "url": "https://revenue.nebraska.gov/sites/default/files/doc/info/6-191.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_reg_1_029",
+   "title": "Nebraska Sales and Use Tax Regulation 1-029.03: \"The deduction for the trade-in allowance cannot exceed the sales price of the property sold\"",
+   "url": "https://revenue.nebraska.gov/about/chapter-1-sales-and-use-tax",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_local_rates",
+   "title": "Nebraska DOR, Local Sales and Use Tax Rates effective July 1, 2026 (\"Effective July 1, 2026 - December 31, 2026\"): city rates; \"Dakota County rate of 0.5% is only added ... when the location is outside of a municipality that imposes a local sales and use tax rate\"",
+   "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2026/salestax/slstax_rates_07-01-2026.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "sst_files",
+   "title": "Streamlined Sales Tax Governing Board, Nebraska rate file NER2026Q4AUG21 and boundary file NEB2026Q4NOV10 (every address, ZIP+4 and ZIP to its county and city)",
+   "url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_60_154",
+   "title": "Neb. Rev. Stat. 60-154(1)(a): \"For each original certificate of title issued by a county for a motor vehicle or trailer, the fee shall be ten dollars.\"",
+   "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-154",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_60_155",
+   "title": "Neb. Rev. Stat. 60-155(1): \"For each notation of a lien by a county, the fee shall be seven dollars.\"",
+   "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-155",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_dmv_fees",
+   "title": "Nebraska DMV, Registration Fees and Taxes: \"$15.00 - Registration fee for passenger and leased vehicles\"; \".50 - Emergency Medical System Operation Fund\"; \"$2.00 - Department of Motor Vehicles Cash Fund\"; \"$1.50 - State Recreation Road Fund\"; \"$1.50 - County General Fund\"; \"$4.10 - Plate Fee per plate assessed whenever new, duplicate or replacement plates are issued\"",
+   "url": "https://dmv.nebraska.gov/dvr/reg/registration-fees-and-taxes",
+   "checked": "2026-11-30"
+  },
+  {
+   "key": "ne_81_15_162",
+   "title": "Neb. Rev. Stat. 81-15,162(1): \"a fee of one dollar on each tire of every new motor vehicle ... sold at retail in this state. Such fee shall be collected by the county treasurer at the time of registration\"",
+   "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=81-15,162",
+   "checked": "2026-11-30"
+  }
+ ],
+ "unverified": {
+  "treasurer_collects": "In Nebraska the buyer pays the sales tax, title, registration and the motor vehicle tax to the county treasurer at registration. A dealer in the state's electronic dealer services (EDS) program may collect them for the county (statutes 77-2703 and 60-1507). An older rule (Reg 1-020.03, 1998) says the dealer may not collect the tax.",
+  "trade_conditions": "Nebraska's trade-in credit cannot exceed the sale price. The trade must be taken in trade at the time of the sale and titled to the buyer, or to the buyer's parent, guardian or child. A returned leased vehicle earns no credit unless the lessee bought it out and paid tax on the buyout (Form 6).",
+  "rebate": "A manufacturer rebate lowers the taxed price only when it is assigned to the dealer at the time of sale. A rebate paid to the buyer after the sale does not (Form 6, Reg 1-020.08).",
+  "motor_vehicle_tax": "Nebraska's motor vehicle tax and motor vehicle fee (by value when new and age, statutes 60-3,187 and 60-3,190) are paid at registration. They are not built in: they need the state's MSRP for the vehicle.",
+  "tire_fee": "A new vehicle owes $1 per tire, spare included, at registration (statute 81-15,162). The tire count is not on the deal, so the fee is not built in.",
+  "plate_count": "The DMV charges $4.10 per plate. The built-in figure is two plates ($8.20); the number of plates for a passenger car is not confirmed.",
+  "plate_transfer": "No official plate transfer fee was found. A transferred plate's unused registration is credited at the treasurer.",
+  "zip_noise": "Nebraska's boundary file lists a few addresses in some ZIPs under a distant city (for example Omaha inside Hastings ZIP 68901). The areas are listed with the most addresses first; pick the area of the buyer's street address.",
+  "wheel_tax": "Some cities charge a wheel tax at registration ($10 to $370). It is not built in."
+ },
+ "trade_nuances": [
+  "trade_conditions"
+ ],
+ "nuances": [
+  "treasurer_collects",
+  "rebate",
+  "motor_vehicle_tax",
+  "tire_fee",
+  "plate_transfer",
+  "zip_noise",
+  "wheel_tax"
+ ],
+ "fees": [
+  {"key": "title", "name": "Title fee", "kind": "flat", "amount": "10.00", "source": "ne_60_154"},
+  {"key": "lien", "name": "Lien notation fee", "kind": "flat", "amount": "7.00", "when": ["financed"], "source": "ne_60_155"},
+  {"key": "registration", "name": "Registration fee (passenger vehicle)", "kind": "flat", "amount": "15.00", "source": "ne_dmv_fees"},
+  {"key": "registration_addons", "name": "Registration add-ons (EMS .50, DMV fund 2.00, recreation road 1.50, county 1.50)", "kind": "flat", "amount": "5.50", "source": "ne_dmv_fees"},
+  {"key": "plates", "name": "License plates (two at $4.10)", "kind": "flat", "amount": "8.20", "when": ["new_plate"], "source": "ne_dmv_fees", "unverified": "plate_count"}
+ ]
+}
